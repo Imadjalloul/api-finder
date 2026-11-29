@@ -3207,6 +3207,16 @@
         "discovered_at": "2026-09-28"
     },
     {
+        "name": "Floxolab",
+        "description": "Show HN: I built an open-source AI interview assistant for Windows",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Floyi",
         "description": "Show HN: Floyi, a topic-first content workflow for Google and AI search",
         "category": "AI & Machine Learning",
@@ -3445,6 +3455,16 @@
         "cors": "unknown",
         "url": "https://gatewai.studio/artifex",
         "discovered_at": "2026-08-15"
+    },
+    {
+        "name": "Geo",
+        "description": "Show HN: Free check of whether AI assistants recommend your brand",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://geo.modelfold.ai/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Geohot",
@@ -14382,6 +14402,16 @@
         "discovered_at": "2026-07-04"
     },
     {
+        "name": "Lmwarden",
+        "description": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://lmwarden.com/leanprompt/audits/",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Makermaker",
         "description": "Show HN: Inference business simulator – don't go broke, rent GPUs, serve tokens",
         "category": "Blockchain",
@@ -21651,6 +21681,16 @@
         "cors": "unknown",
         "url": "https://notebooker.ai/",
         "discovered_at": "2026-07-24"
+    },
+    {
+        "name": "Nuv1",
+        "description": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nuv1.com/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Oblien",
@@ -90769,6 +90809,16 @@
         "discovered_at": "2026-11-09"
     },
     {
+        "name": "Game-found",
+        "description": "Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://game-found.com/",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Gamefound",
         "description": "Show HN: Aether Summon – A New TCG",
         "category": "Entertainment",
@@ -90787,6 +90837,16 @@
         "cors": "unknown",
         "url": "https://gameplan.poker/",
         "discovered_at": "2026-03-31"
+    },
+    {
+        "name": "Games-fair",
+        "description": "Show HN: Games Fair, a collection of puzzles and games, all platforms, in Rust",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://games-fair.github.io/Games-Fair/en/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Gameswithtony",
@@ -91224,6 +91284,16 @@
         "cors": "unknown",
         "url": "https://onlymusic.ai",
         "discovered_at": "2026-08-26"
+    },
+    {
+        "name": "Orion-launcher",
+        "description": "Show HN: Orion game launcher, one app to rule them all",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://orion-launcher.com/en/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Otaku",
@@ -101253,6 +101323,16 @@
         "discovered_at": "2026-07-09"
     },
     {
+        "name": "3d-editor",
+        "description": "Show HN: A Blender-style 3D editor that runs in the browser",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.3d-editor.com",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "3dsvg",
         "description": "Show HN: I built a free open-source SVG to 3D tool",
         "category": "Other",
@@ -102581,6 +102661,16 @@
         "cors": "unknown",
         "url": "https://www.arcee.ai/blog/trinity-large-thinking",
         "discovered_at": "2026-04-02"
+    },
+    {
+        "name": "Archive95",
+        "description": "Show HN: Archive95, an independent archive of the early web",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://archive95.net/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Archiver",
@@ -105741,6 +105831,16 @@
         "cors": "unknown",
         "url": "https://devonzuegel.com/field-notes-culdesac",
         "discovered_at": "2026-05-01"
+    },
+    {
+        "name": "Devpack",
+        "description": "Show HN: Devpack – 450 free browser-based dev and everyday tools, no sign-up",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://devpack.app/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Devreel",
@@ -110383,6 +110483,16 @@
         "discovered_at": "2026-07-18"
     },
     {
+        "name": "Krishnapthm",
+        "description": "Show HN: Canopy – an open canvas for coding agents",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://krishnapthm.github.io/canopy/",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Kuber",
         "description": "All Software Is Open Source Now",
         "category": "Other",
@@ -110431,6 +110541,16 @@
         "cors": "unknown",
         "url": "http://kvark.github.io/ai/performance/2026/04/19/tales-from-the-inference-land.html",
         "discovered_at": "2026-04-21"
+    },
+    {
+        "name": "Kyivpost",
+        "description": "Rest in Peace – Or Live in Peace",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.kyivpost.com/opinion/91187",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Kyulauncher",
@@ -114123,6 +114243,16 @@
         "discovered_at": "2026-11-02"
     },
     {
+        "name": "Ph7builder",
+        "description": "Show HN: An open-source dating app foundation instead of building from scratch",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ph7builder.com/social-dating-features/",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Phulin",
         "description": "Reverse Engineering SimTower",
         "category": "Other",
@@ -117303,6 +117433,16 @@
         "discovered_at": "2026-09-09"
     },
     {
+        "name": "Spawn",
+        "description": "Show HN: A free browser backgammon club, gnubg's net under the hood",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.spawn.co/@ilkkah/the-velvet-point",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Spec2test-intelligence",
         "description": "Spect2test – Playwright Test Generation",
         "category": "Other",
@@ -117901,6 +118041,16 @@
         "cors": "unknown",
         "url": "https://sudoreport.com/",
         "discovered_at": "2026-08-28"
+    },
+    {
+        "name": "Suleymanibis",
+        "description": "Show HN: Kapsül – Open-source Windows desktop organizer using IFolderView2 zones",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://suleymanibis.dev/apps/kapsul",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Sunlight",
@@ -119131,6 +119281,16 @@
         "cors": "unknown",
         "url": "https://tronbrowser.dev/",
         "discovered_at": "2026-06-25"
+    },
+    {
+        "name": "Trost",
+        "description": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://trost.co/venndetta/",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Trunchbull",
@@ -132316,6 +132476,16 @@
         "discovered_at": "2026-07-14"
     },
     {
+        "name": "Calyban",
+        "description": "Show HN: Appstore for your AI (that also checks for malware)",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://calyban.com/",
+        "discovered_at": "2026-11-29"
+    },
+    {
         "name": "Capitalone",
         "description": "VulnHunter: Capital One's agentic AI code security tool",
         "category": "Security",
@@ -138209,6 +138379,16 @@
         "cors": "unknown",
         "url": "https://smooth.video/",
         "discovered_at": "2026-06-18"
+    },
+    {
+        "name": "Soundetch",
+        "description": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://soundetch.org",
+        "discovered_at": "2026-11-29"
     },
     {
         "name": "Spet",
