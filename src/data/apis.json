@@ -1460,6 +1460,16 @@
         "discovered_at": "2026-09-25"
     },
     {
+        "name": "Ben",
+        "description": "AI made open source fun again",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Benchmark-yourself",
         "description": "Test yourself against local open-source LLMs benchmark questions",
         "category": "AI & Machine Learning",
@@ -3185,6 +3195,16 @@
         "cors": "unknown",
         "url": "https://fleetlayer.ai/",
         "discovered_at": "2026-11-28"
+    },
+    {
+        "name": "Fleyaiweb",
+        "description": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fleyaiweb.netlify.app",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Flint",
@@ -14752,6 +14772,16 @@
         "discovered_at": "2026-07-30"
     },
     {
+        "name": "Wideband",
+        "description": "Show HN: Flat fee inference limited by speed, not tokens",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wideband.dev/app?promo=HACKERNEWS",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Withnative",
         "description": "Show HN: Markdown is 40× more token-efficient with SQLite",
         "category": "Blockchain",
@@ -22391,6 +22421,16 @@
         "discovered_at": "2026-11-27"
     },
     {
+        "name": "Blueping",
+        "description": "Show HN: Secure email infra for AI agents",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://blueping.dev/",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Boilerroom",
         "description": "Show HN: Boilerroom: dialer, call recording, and managed follow-up",
         "category": "Communication",
@@ -22429,6 +22469,16 @@
         "cors": "unknown",
         "url": "https://ccmarvin.com",
         "discovered_at": "2026-06-26"
+    },
+    {
+        "name": "Chauhankiran",
+        "description": "Show HN: Kavtaut – Locally Only GUI API Client",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://chauhankiran.blogspot.com/p/kavtaut.html",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Clarity",
@@ -22889,6 +22939,16 @@
         "cors": "unknown",
         "url": "https://kaflow-search.whsoul-tools.com/",
         "discovered_at": "2026-09-17"
+    },
+    {
+        "name": "Keen",
+        "description": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://keen.cloud",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Keepscreenon",
@@ -61773,6 +61833,16 @@
         "discovered_at": "2026-10-16"
     },
     {
+        "name": "Gitto",
+        "description": "Show HN: Gitto. A desktop Git client in Rust, with repos over SSH",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://gitto.app/",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Gitvelocity",
         "description": "Show HN: We scored 50k PRs with AI – what we learned about code complexity",
         "category": "Development",
@@ -66676,6 +66746,16 @@
         "cors": "unknown",
         "url": "https://www.nyc.gov/mayors-office/news/2026/07/mayor-mamdani-launches--public-interest-technology--pit--crew--t",
         "discovered_at": "2026-07-14"
+    },
+    {
+        "name": "Nylon",
+        "description": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nylon.grandtheorem.com/",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Obsidian Mcp Actor",
@@ -71714,6 +71794,16 @@
         "cors": "unknown",
         "url": "https://apify.com/room_js/toon-to-json-converter",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Toots",
+        "description": "Show HN: Shine fixed-point MP3 encoder feat. LLM-extracted psychoacoustic model",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://toots.github.io/shine/",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Top Reality Scraper",
@@ -94814,6 +94904,16 @@
         "discovered_at": "2026-07-29"
     },
     {
+        "name": "Pippin",
+        "description": "Show HN: Pippin – Message your agents from any device",
+        "category": "IoT & Hardware",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pippin.chat",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Piqt",
         "description": "Show HN: Piqt (iOS) – on device photo and video curator",
         "category": "IoT & Hardware",
@@ -98102,6 +98202,16 @@
         "cors": "unknown",
         "url": "https://newsroom.usra.edu/usra-contributes-planetary-science-expertise-to-nasa-ibm-lunar-foundation-model/",
         "discovered_at": "2026-09-19"
+    },
+    {
+        "name": "Non-ai-hacker-news",
+        "description": "Show HN: AI-filtered Hacker News feed for the anxious-minded",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://non-ai-hacker-news.maxharrison.me",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Oruk",
@@ -103993,6 +104103,16 @@
         "discovered_at": "2026-09-04"
     },
     {
+        "name": "Brokenbox",
+        "description": "Show HN: Brokenbox-a local environment to practice troubleshooting",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://brokenbox.org",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Browse2api",
         "description": "Show HN: Browse2API – Turn any website into an API",
         "category": "Other",
@@ -108441,6 +108561,16 @@
         "cors": "unknown",
         "url": "https://golden.sendafun.com/",
         "discovered_at": "2026-09-07"
+    },
+    {
+        "name": "Goldprice",
+        "description": "Show HN: The S&P 500 hasn't gained since 1961",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://goldprice.cafe/",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Golemui",
@@ -119323,6 +119453,16 @@
         "discovered_at": "2026-10-28"
     },
     {
+        "name": "Try",
+        "description": "Show HN: Add opencommerce to Muse and get Cyber Monday deals in seconds",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://try.opencommerce.sh",
+        "discovered_at": "2026-11-30"
+    },
+    {
         "name": "Tryairlock",
         "description": "AI-free phonebooth for guaranteed human interviews",
         "category": "Other",
@@ -119691,6 +119831,16 @@
         "cors": "unknown",
         "url": "https://www.usemojo.app/en/blog/test-a-new-class-time-slot",
         "discovered_at": "2026-08-14"
+    },
+    {
+        "name": "Useonclip",
+        "description": "Show HN: OnClip – a Mac clipboard manager that never keeps API keys readable",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://useonclip.app/",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Usepablo",
@@ -120861,6 +121011,16 @@
         "cors": "unknown",
         "url": "https://www.zerofs.net/blog/linux-filesystem-module-in-rust/",
         "discovered_at": "2026-08-01"
+    },
+    {
+        "name": "Zeroquarry",
+        "description": "Show HN: Teaching agents your secure development practices over MCP",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://zeroquarry.com/research/skills-over-mcp/",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Zeroroot",
@@ -135514,6 +135674,16 @@
         "cors": "unknown",
         "url": "https://arespass.net/assets/arespassv1.0-openapi.yaml",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Autodidacts",
+        "description": "Open Source, Local, Speech-to-Speech Language Tutor in ~46 Lines of Bash",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/",
+        "discovered_at": "2026-11-30"
     },
     {
         "name": "Bielik",
