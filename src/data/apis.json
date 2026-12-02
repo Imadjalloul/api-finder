@@ -260,6 +260,16 @@
         "discovered_at": "2026-08-20"
     },
     {
+        "name": "Agentlayover",
+        "description": "Show HN: I was hired by an AI agent to make a website",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agentlayover.io",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Agentledco",
         "description": "How to Build Open Source for AI Agents",
         "category": "AI & Machine Learning",
@@ -1940,6 +1950,16 @@
         "discovered_at": "2026-11-05"
     },
     {
+        "name": "Cbash",
+        "description": "Cbash – Rust POSIX Hub, 2FA Vault, and Scoped SDK for AI CLIs and GPUs",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://cbash.ai",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Cc",
         "description": "Show HN: Command Center, the AI coding env for people who care about quality",
         "category": "AI & Machine Learning",
@@ -2637,6 +2657,16 @@
         "discovered_at": "2026-05-27"
     },
     {
+        "name": "Dial",
+        "description": "Show HN: Dial AI Coding Agent",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dial.rootatlas.dev/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Diffforge",
         "description": "Show HN: Call to Control AI Agents via the Web",
         "category": "AI & Machine Learning",
@@ -3125,6 +3155,16 @@
         "cors": "unknown",
         "url": "https://www.feynman.is/",
         "discovered_at": "2026-04-07"
+    },
+    {
+        "name": "Fiberfs",
+        "description": "AI should be free",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fiberfs.io/blog/ai_should_be_free",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Find-best-job",
@@ -3725,6 +3765,16 @@
         "cors": "unknown",
         "url": "https://go-micro.dev/blog/11",
         "discovered_at": "2026-06-04"
+    },
+    {
+        "name": "Gomodel",
+        "description": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://gomodel.enterpilot.io/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Goodbyewatermark",
@@ -5164,6 +5214,16 @@
         "discovered_at": "2026-10-20"
     },
     {
+        "name": "Maccus",
+        "description": "Michael Nielsen takes down his free AI textbook after 13 years",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://maccus.fr/en/michael-nielsen-deep-learning-book/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Magertron",
         "description": "Show HN: Magertron – AI Orchestrator for agents' tools, APIs, LLMs and streams",
         "category": "AI & Machine Learning",
@@ -6031,6 +6091,16 @@
         "cors": "unknown",
         "url": "https://noxscan.io/",
         "discovered_at": "2026-04-10"
+    },
+    {
+        "name": "Noxterminal",
+        "description": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://noxterminal.app/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Npr",
@@ -7801,6 +7871,16 @@
         "discovered_at": "2026-11-19"
     },
     {
+        "name": "Sidequestpays",
+        "description": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sidequestpays.com/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Sigmashake",
         "description": "Show HN: AI Coding Agent Guardrails enforced at runtime",
         "category": "AI & Machine Learning",
@@ -8338,6 +8418,16 @@
         "cors": "unknown",
         "url": "https://swarmsay.com",
         "discovered_at": "2026-09-23"
+    },
+    {
+        "name": "Swb",
+        "description": "Show HN: SwB, an open source switchboard for AI agents in their own apps",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://swb.one",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Swiftime",
@@ -9736,6 +9826,16 @@
         "cors": "unknown",
         "url": "https://www.zapcode.dev",
         "discovered_at": "2026-03-15"
+    },
+    {
+        "name": "Zarlent",
+        "description": "Show HN: Public Database of AI Training Data Deals",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://zarlent.com/data-sales-database/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Zenodo",
@@ -15207,6 +15307,16 @@
         "cors": "unknown",
         "url": "https://raw.githubusercontent.com/amadeus4dev/amadeus-open-api-specification/main/spec/json/HotelBooking_v1_swagger_specification.json",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Humandex",
+        "description": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://humandex.ai/hn",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Imagehost",
@@ -22062,6 +22172,16 @@
         "discovered_at": "2026-02-28"
     },
     {
+        "name": "Wavetinker",
+        "description": "Show HN: WaveTinker – 39 audio tools that run in the browser, nothing uploaded",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wavetinker.com/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Widefleet",
         "description": "Show HN: Widefleet Cloud - Deploy agent-built internal apps with SSO and storage",
         "category": "Cloud & Storage",
@@ -23328,6 +23448,16 @@
         "cors": "unknown",
         "url": "https://promptmatics.vercel.app/",
         "discovered_at": "2026-09-04"
+    },
+    {
+        "name": "Public",
+        "description": "Show HN: Aviran - Turn client docs and calls into integration plans for FDEs",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://public.aviran.dev/sign-in",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Publicemails",
@@ -62942,6 +63072,16 @@
         "discovered_at": "2026-05-09"
     },
     {
+        "name": "Howdunnit",
+        "description": "Show HN: Howdunnit – Live meeting answers from code, Git and Claude Code history",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://howdunnit.com/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "HR Websource Blog Scraper",
         "description": "HR Websource Blog Scraper (hrwebsource.com) lets you extract blog content in HTML, JSON, and plaintext. Get authors, create/update date, images, read time, RSS, titles, SEO titles, featured images &..",
         "category": "Development",
@@ -67246,6 +67386,16 @@
         "cors": "unknown",
         "url": "https://apify.com/making-data-meaningful/page-source-scraper",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Pagescms",
+        "description": "Show HN: Pages CMS 3.0 – Your repository is a CMS",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pagescms.org/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Pagespeed Insights Checker",
@@ -73934,6 +74084,16 @@
         "cors": "unknown",
         "url": "https://xaml.io/s/Samples/Newtonsoft",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "Xda-developers",
+        "description": "AI rewrite of Nvidia's Linux driver in Rust beat original unlocked clocks",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "XML to JSON Converter",
@@ -91635,6 +91795,16 @@
         "discovered_at": "2026-06-15"
     },
     {
+        "name": "Rjam",
+        "description": "Show HN: A music game where you play parts, earn gear, and write your own music",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rjam.app",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Rogmash",
         "description": "Interactive Screen Saver App / Game – have fun – free for all –>",
         "category": "Entertainment",
@@ -91929,6 +92099,16 @@
         "cors": "unknown",
         "url": "https://variety.com/2026/music/news/oliver-tree-dead-helicopter-crash-alien-boy-life-goes-on-1236780964/",
         "discovered_at": "2026-06-15"
+    },
+    {
+        "name": "Vexflow",
+        "description": "Show HN: VexFlow 5.11 released – Music notation rendering API",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vexflow.com",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Vidscio",
@@ -93340,6 +93520,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://developer.edamam.com/"
+    },
+    {
+        "name": "Eurekalert",
+        "description": "Scientists use AI to make alcohol-free beer, wine, and gin taste better",
+        "category": "Food & Drink",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.eurekalert.org/news-releases/1153788",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Groglog",
@@ -96210,6 +96400,16 @@
         "discovered_at": "2026-06-26"
     },
     {
+        "name": "Relayrunner",
+        "description": "Show HN: Route CI jobs across self-hosted, paid, and GitHub Actions runners",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://relayrunner.dev/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Remembermap",
         "description": "Show HN: RememberMap",
         "category": "Maps & Transport",
@@ -97469,6 +97669,16 @@
         "discovered_at": "2026-08-31"
     },
     {
+        "name": "Bignews",
+        "description": "Show HN: Big News Day – a news site that catalogs talking points like folktales",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bignews.day/motifs",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Bitbucket",
         "description": "News API Comparison 2026",
         "category": "News",
@@ -98004,6 +98214,16 @@
         "cors": "unknown",
         "url": "https://kitepod.com/",
         "discovered_at": "2026-10-31"
+    },
+    {
+        "name": "Laravel-news",
+        "description": "Laravel Rust",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://laravel-news.com/laravel-rust",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Middleeastainews",
@@ -102623,6 +102843,16 @@
         "discovered_at": "2026-11-24"
     },
     {
+        "name": "App",
+        "description": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://app.trykilter.com/demo/us",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Appdoesit",
         "description": "Show HN: AppDoesIt – 155 free browser tools, no sign-up, all client-side",
         "category": "Other",
@@ -102881,6 +103111,16 @@
         "cors": "unknown",
         "url": "https://artificialanalysis.ai/?intelligence=agentic-index",
         "discovered_at": "2026-08-07"
+    },
+    {
+        "name": "Artspark",
+        "description": "Show HN: Type anything, knit a real sweater",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://artspark.ai/knit",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Ascii",
@@ -105073,6 +105313,16 @@
         "discovered_at": "2026-09-29"
     },
     {
+        "name": "Contextpropagation",
+        "description": "Show HN: Context Propagation Test Harness",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://contextpropagation.io/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Contrapunk",
         "description": "Show HN: Contrapunk – Real-time counterpoint harmony from guitar input",
         "category": "Other",
@@ -106783,6 +107033,16 @@
         "discovered_at": "2026-08-24"
     },
     {
+        "name": "Endurance-rc",
+        "description": "Show HN: Zoom for R/C, Controller for R/C Animatronics",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.endurance-rc.com",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Engagemii",
         "description": "Show HN: Is your brand invisible to AI? We built a free visibility score",
         "category": "Other",
@@ -108133,6 +108393,16 @@
         "discovered_at": "2026-07-06"
     },
     {
+        "name": "Getdaywheel",
+        "description": "Show HN: DayWheel – Tiny offline Mac menu bar wheel of your app and site time",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.getdaywheel.com",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Getdevboard",
         "description": "Show HN: DevBoard – a simpler ClickUp for small dev teams, native apps and MCP",
         "category": "Other",
@@ -109161,6 +109431,16 @@
         "cors": "unknown",
         "url": "https://holoso.digital",
         "discovered_at": "2026-06-28"
+    },
+    {
+        "name": "Holystening",
+        "description": "Distraction free prayer habit app",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://holystening.org/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Homelabinator",
@@ -113753,6 +114033,16 @@
         "discovered_at": "2026-08-18"
     },
     {
+        "name": "Orbtorrent",
+        "description": "Show HN: OrbTorrent – A VPN-aware, open-source BitTorrent client for macOS",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://orbtorrent.com/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Orcabot",
         "description": "Show HN: Free Desktop OrcaBot for macOS",
         "category": "Other",
@@ -115983,6 +116273,16 @@
         "discovered_at": "2026-03-20"
     },
     {
+        "name": "Ripplefocus",
+        "description": "Show HN: Ripple – Free, local-only Android app blocker with a 15-min cooldown",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ripplefocus.github.io/en/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Rise-reforming",
         "description": "Launch HN: Rise Reforming (YC S26) – Turning Waste Gases into Valuable Chemicals",
         "category": "Other",
@@ -116061,6 +116361,16 @@
         "cors": "unknown",
         "url": "https://www.robw.fyi/2026/10/19/filing-my-taxes-for-free-with-ai/",
         "discovered_at": "2026-10-27"
+    },
+    {
+        "name": "Rockpapershotgun",
+        "description": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Rondb",
@@ -116591,6 +116901,16 @@
         "cors": "unknown",
         "url": "https://sdsentry.0xpi.com/hazcom-self-audit.html",
         "discovered_at": "2026-08-08"
+    },
+    {
+        "name": "Sealpaste",
+        "description": "Show HN: Sealpaste – browser dev tools that flag API keys in what you paste",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sealpaste.com/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Seam",
@@ -119571,6 +119891,26 @@
         "cors": "unknown",
         "url": "https://turso.tech/blog/what-happens-with-oss-in-the-age-of-ai",
         "discovered_at": "2026-03-23"
+    },
+    {
+        "name": "Turyon-tech-labs",
+        "description": "Show HN: WINQPen – Interactive WebGL 1 player at 45–50 FPS on a Samsung TV",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://turyon-tech-labs.github.io/winqpen/player.html?s=winqpen-architecture",
+        "discovered_at": "2026-12-02"
+    },
+    {
+        "name": "Tweakable",
+        "description": "Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tweakable.app",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Tweet-analyzer",
@@ -127835,6 +128175,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Open-todo",
+        "description": "Show HN: OpenTodo – free, open-source, self-hosted task manager",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://open-todo.app/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "OpenAI Vector Store Integration",
         "description": "This integration uploads data from Apify Actors to the OpenAI Vector Store linked to OpenAI Assistant.",
         "category": "Productivity",
@@ -135646,6 +135996,16 @@
         "discovered_at": "2026-06-07"
     },
     {
+        "name": "Almondpass",
+        "description": "Show HN: AlmondPass – a local-first password manager in one static executable",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://almondpass.com",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Anyvali",
         "description": "Show HN: AnyVali – Validation library that works the same across 10 languages",
         "category": "Text & Language",
@@ -137643,6 +138003,16 @@
         "discovered_at": "2026-08-27"
     },
     {
+        "name": "Callsantaclaus",
+        "description": "Show HN: Call Santa – open-source real-time video calls with an AI Santa",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://callsantaclaus.app/",
+        "discovered_at": "2026-12-02"
+    },
+    {
         "name": "Classicvideopoker",
         "description": "Show HN: Classic Video Poker v2",
         "category": "Video & Media",
@@ -137671,6 +138041,16 @@
         "cors": "unknown",
         "url": "https://cloakshare.dev/",
         "discovered_at": "2026-03-03"
+    },
+    {
+        "name": "Closemotion",
+        "description": "Show HN: CloseMotion – 120Hz Metal GPU window close animations for macOS",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://closemotion.madebyminh.app/",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Crabsoup",
@@ -138289,6 +138669,16 @@
         "cors": "unknown",
         "url": "https://networkshard.com/blog/netmirror-smuggled-video/",
         "discovered_at": "2026-11-17"
+    },
+    {
+        "name": "Noelist",
+        "description": "Show HN: Noelist – Christmas list and gift exchange platform and MCP server",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.noelist.com",
+        "discovered_at": "2026-12-02"
     },
     {
         "name": "Nosuggest",
