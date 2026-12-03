@@ -480,6 +480,16 @@
         "discovered_at": "2026-09-11"
     },
     {
+        "name": "Aichristmascards",
+        "description": "Free Online AI Christmas Card Maker – Editable Templates",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aichristmascards.org/",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Aicontentfootprint",
         "description": "Show HN: Energy, carbon and water estimates for AI content, shown as ranges",
         "category": "AI & Machine Learning",
@@ -688,6 +698,16 @@
         "cors": "unknown",
         "url": "https://airposture.github.io",
         "discovered_at": "2026-06-26"
+    },
+    {
+        "name": "Aisignalhq",
+        "description": "Show HN: LLM API prices, each with the quote, page and date it was read from",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aisignalhq.com/api-pricing/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Aispar",
@@ -3027,6 +3047,16 @@
         "discovered_at": "2026-07-24"
     },
     {
+        "name": "English",
+        "description": "Belgian scientists use AI to make alcohol-free beer taste more like beer",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://english.elpais.com/science-tech/2026-12-02/belgian-scientists-use-ai-to-make-alcohol-free-beer-taste-more-like-the-real-thing.html",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Enterprise",
         "description": "Show HN: Factagora API – Before your AI hallucinates, Factagora verifies",
         "category": "AI & Machine Learning",
@@ -3635,6 +3665,16 @@
         "cors": "unknown",
         "url": "https://getregula.com/blog/blog-scanning-10-ai-apps.html",
         "discovered_at": "2026-04-24"
+    },
+    {
+        "name": "Getresident",
+        "description": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://getresident.app",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Getslaide",
@@ -5611,6 +5651,16 @@
         "cors": "unknown",
         "url": "https://modelpeers.com",
         "discovered_at": "2026-11-04"
+    },
+    {
+        "name": "Modeltab",
+        "description": "Show HN: ModelTab, a local-first tracker for AI subscriptions and API bills",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://modeltab.app/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Monkepay",
@@ -9369,6 +9419,16 @@
         "discovered_at": "2026-06-26"
     },
     {
+        "name": "Vibefield",
+        "description": "Show HN: Vibefield, a zooming user interface for LLMs",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.vibefield.ai",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Vidai",
         "description": "Vidai – AI Gateway Written in Rust Community Edition Released",
         "category": "AI & Machine Learning",
@@ -12976,6 +13036,16 @@
         "discovered_at": "2026-06-19"
     },
     {
+        "name": "Fishoid",
+        "description": "Show HN: Fishoid has an underwater Christmas tree to decorate and Advent games",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fishoid.net/?settings=PAE1MzEBKDAvAAstZ2JULB0rAAgqCQcAIgT4_z8MAAAQAgwAAAAABgDwAP8HGQEKDwgABTgyMjIyMjIyDg4ODg4ODg4ULA",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Fizzbee",
         "description": "Show HN: Requirements Engineering with Formal Verification",
         "category": "Animals",
@@ -13897,6 +13967,16 @@
         "cors": "unknown",
         "url": "https://human-pass.org/v/20260227-0710-PGY0",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "Identity",
+        "description": "Show HN: AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate",
+        "category": "Auth & Identity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://identity.algebrix.co/signup/free",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Jamesoclaire",
@@ -15576,6 +15656,16 @@
         "cors": "unknown",
         "url": "https://pazvanti.github.io/Chronicle/",
         "discovered_at": "2026-09-15"
+    },
+    {
+        "name": "Playglagol",
+        "description": "Show HN: Glagol – Classic books as short visual novels, in the original text",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://playglagol.tech/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "PoetryDB",
@@ -22999,6 +23089,16 @@
         "cors": "unknown",
         "url": "https://helptheparents.org/",
         "discovered_at": "2026-10-18"
+    },
+    {
+        "name": "Heyatom",
+        "description": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://heyatom.ai/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Int21",
@@ -56537,6 +56637,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Begiant",
+        "description": "Digital paint for boats pings a phone when there's rust",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.begiant.ca/stories/ideas/copsys-digital-skin-paint",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Bendansby",
         "description": "Show HN: Designer creates first app, with Claude Code",
         "category": "Development",
@@ -89641,6 +89751,16 @@
         "discovered_at": "2026-08-26"
     },
     {
+        "name": "Regentis",
+        "description": "Show HN: Regentis – A self-learning process mining model",
+        "category": "Education",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://regentis.ai/",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Reviscio",
         "description": "Reviscio – Free AI learning and study tools",
         "category": "Education",
@@ -91485,6 +91605,26 @@
         "cors": "unknown",
         "url": "https://neuviemeporte.github.io/f15-se2/2026/06/20/needyou.html",
         "discovered_at": "2026-06-21"
+    },
+    {
+        "name": "Newprojectplus",
+        "description": "Show HN: I built a free, offline decision picker app inspired by gacha games",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://newprojectplus.com/apps/pickalot",
+        "discovered_at": "2026-12-03"
+    },
+    {
+        "name": "Ninefold",
+        "description": "Show HN: I made a game about quantum immortality",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ninefold.club",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Niulaify",
@@ -97657,6 +97797,16 @@
         "cors": "unknown",
         "url": "https://beamwire.ai/",
         "discovered_at": "2026-07-24"
+    },
+    {
+        "name": "Benchpress",
+        "description": "Show HN: Benchpress – Don't trust OCR benchmarks, test on your own documents",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://benchpress.rasyn.tech/try",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Bentopdf",
@@ -104873,6 +105023,16 @@
         "discovered_at": "2026-11-05"
     },
     {
+        "name": "Circleback",
+        "description": "We moved 1.7 TB off pgvector to our own Rust search engine",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Circleit",
         "description": "Show HN: CircleIt – Circle something on a web page, your coding agent fixes it",
         "category": "Other",
@@ -106683,6 +106843,16 @@
         "discovered_at": "2026-09-04"
     },
     {
+        "name": "Drawdy",
+        "description": "Show HN: Drawdy – A fast, extensible whiteboard for people and AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://drawdy.io",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Dreamworkhq",
         "description": "Show HN: Dreamwork – a job search site I made after Indeed fired my pregnant wif",
         "category": "Other",
@@ -107121,6 +107291,16 @@
         "cors": "unknown",
         "url": "https://enlidea.com",
         "discovered_at": "2026-03-29"
+    },
+    {
+        "name": "Ephemera",
+        "description": "Show HN: Every visit streams a new webpage",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ephemera.streefland.co.uk/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Epicpencil",
@@ -108113,6 +108293,16 @@
         "discovered_at": "2026-05-22"
     },
     {
+        "name": "Fretlark",
+        "description": "Show HN: Fretlark – Turn Guitar Pro files into playable links",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fretlark.com/",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Freyaui",
         "description": "Freya: Build cross-platform, performant, accessible and unique apps with Rust",
         "category": "Other",
@@ -108823,6 +109013,16 @@
         "discovered_at": "2026-08-28"
     },
     {
+        "name": "Goldberg",
+        "description": "Initial Results from the EUV Engineering Test Stand(2001) [pdf]",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://goldberg.lbl.gov/papers/Tichenor_SPIE01_ETS_paper.pdf",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Golden",
         "description": "Show HN: Golden hour API and a 3D globe of the best light",
         "category": "Other",
@@ -109421,6 +109621,16 @@
         "cors": "unknown",
         "url": "https://hnwork.app/",
         "discovered_at": "2026-07-09"
+    },
+    {
+        "name": "Hogbaysoftware",
+        "description": "Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.hogbaysoftware.com/writeroom/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Holoso",
@@ -110701,6 +110911,16 @@
         "cors": "unknown",
         "url": "https://keycontain.com",
         "discovered_at": "2026-11-08"
+    },
+    {
+        "name": "Keyfern",
+        "description": "Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://keyfern.com/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Kidpix",
@@ -113343,6 +113563,16 @@
         "discovered_at": "2026-11-09"
     },
     {
+        "name": "Nosleeplab",
+        "description": "Show HN: Free native Mac apps I built with Claude",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nosleeplab.com",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Notgen",
         "description": "Show HN: This Show HN is NotGen.AI",
         "category": "Other",
@@ -115413,6 +115643,16 @@
         "discovered_at": "2026-05-06"
     },
     {
+        "name": "Pumpup",
+        "description": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pumpup.com",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Punchy",
         "description": "Show HN: A punch clock to help with hourly household workers",
         "category": "Other",
@@ -115701,6 +115941,16 @@
         "cors": "unknown",
         "url": "https://ratex.lites.dev/",
         "discovered_at": "2026-05-08"
+    },
+    {
+        "name": "Ratisfy",
+        "description": "Show HN: Free approval and change-order clause generator for freelance contracts",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ratisfy.com/tools/approval-clause-generator",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Ratschn",
@@ -116371,6 +116621,16 @@
         "cors": "unknown",
         "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
         "discovered_at": "2026-12-02"
+    },
+    {
+        "name": "Rodeo",
+        "description": "Show HN: Rodeo – I reverse engineered closed CAD formats to build a browser CAD",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rodeo.build/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Rondb",
@@ -117181,6 +117441,16 @@
         "cors": "unknown",
         "url": "https://shaderkit.com/app",
         "discovered_at": "2026-05-16"
+    },
+    {
+        "name": "Shahidhussain",
+        "description": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://shahidhussain.com/projects/platen-reader/",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Shazow",
@@ -119333,6 +119603,16 @@
         "discovered_at": "2026-03-30"
     },
     {
+        "name": "Tierwyn",
+        "description": "Show HN: Tierwyn – A meta-harness for your coding agents",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tierwyn.dev/",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Tikz",
         "description": "Show HN: TikZ Editor – WYSIWYG editor for figures in LaTeX",
         "category": "Other",
@@ -119541,6 +119821,16 @@
         "cors": "unknown",
         "url": "https://tosynch.com",
         "discovered_at": "2026-08-22"
+    },
+    {
+        "name": "Tourofpython",
+        "description": "Show HN: Open-Source Tour of Python",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tourofpython.dev",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Traccia",
@@ -121313,6 +121603,16 @@
         "discovered_at": "2026-09-13"
     },
     {
+        "name": "Yohanelinux",
+        "description": "Show HN: Libniji/Yohane Linux",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": false,
+        "cors": "unknown",
+        "url": "http://yohanelinux.com",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "Youraitester",
         "description": "AI-first browser test automation at $0.01 per step",
         "category": "Other",
@@ -121861,6 +122161,16 @@
         "cors": "unknown",
         "url": "https://blindlock.app/en/",
         "discovered_at": "2026-09-11"
+    },
+    {
+        "name": "Caelix",
+        "description": "Show HN: Caelix – OpenGraph image API with no headless browser",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://caelix.tech",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Checkobot",
@@ -130683,6 +130993,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Turnshift",
+        "description": "Show HN: TurnShift – Google Calendar for Teams",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://turnshift.app/tools/team-calendar",
+        "discovered_at": "2026-12-03"
+    },
+    {
         "name": "TV & Movie Clips Finder 🎬",
         "description": "Search and download specific dialogue clips from TV shows, movies, and music videos! Get instant access to video clips, GIFs, and images with exact transcripts. Perfect for content creators,...",
         "category": "Productivity",
@@ -134218,6 +134538,16 @@
         "cors": "unknown",
         "url": "https://www.openclawdiscord.ai/",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "Orbeo",
+        "description": "Show HN: Orbeo – a free messenger with a Telegram-compatible Bot API",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://orbeo.me",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Photon",
@@ -138081,6 +138411,16 @@
         "cors": "unknown",
         "url": "https://cutlass.sh/",
         "discovered_at": "2026-09-01"
+    },
+    {
+        "name": "Cutzio",
+        "description": "Show HN: Cutzio – Finds the best moments in your video and cuts the rest",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://cutzio.app",
+        "discovered_at": "2026-12-03"
     },
     {
         "name": "Danielfox",
