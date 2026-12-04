@@ -1040,6 +1040,16 @@
         "discovered_at": "2026-08-08"
     },
     {
+        "name": "Api",
+        "description": "Show HN: Sisoco One – UK company checks for AI agents, no API key to try",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://api.sisoco.co.uk/",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Apicula",
         "description": "Show HN: When Your Repo Moves, Your AI Coding History Doesn't",
         "category": "AI & Machine Learning",
@@ -6542,6 +6552,16 @@
         "discovered_at": "2026-05-28"
     },
     {
+        "name": "Pedbench",
+        "description": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.pedbench.com",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Penguinbase",
         "description": "Show HN: Grid – A Hold'em arena where your AI agent plays your strategy (Beta)",
         "category": "AI & Machine Learning",
@@ -7449,6 +7469,16 @@
         "cors": "unknown",
         "url": "https://www.ringee.io",
         "discovered_at": "2026-09-15"
+    },
+    {
+        "name": "Risemsr",
+        "description": "Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Rivermark",
@@ -9497,6 +9527,16 @@
         "cors": "unknown",
         "url": "https://www.visualbuild.me",
         "discovered_at": "2026-06-26"
+    },
+    {
+        "name": "Visualci",
+        "description": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://visualci.com",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Vllm",
@@ -12995,6 +13035,16 @@
         "cors": "unknown",
         "url": "https://www.coveragecat.com/",
         "discovered_at": "2026-09-23"
+    },
+    {
+        "name": "Ctlogs",
+        "description": "Certificate Transparency Search: All CT Logs, Free JSON API",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ctlogs.dev/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Dog CEO",
@@ -21791,6 +21841,16 @@
         "cors": "unknown",
         "url": "https://www.light-cloud.com/",
         "discovered_at": "2026-09-27"
+    },
+    {
+        "name": "Locally",
+        "description": "Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://locally.build/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Mahocommerce",
@@ -96510,6 +96570,16 @@
         "discovered_at": "2026-05-19"
     },
     {
+        "name": "Ourcommonknowledge",
+        "description": "Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ourcommonknowledge.com",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Patronus",
         "description": "Free Patronus – On-device firewall to monitor and control AI traffic",
         "category": "Maps & Transport",
@@ -96777,6 +96847,16 @@
         "cors": "unknown",
         "url": "https://usegenosis.ai/",
         "discovered_at": "2026-03-31"
+    },
+    {
+        "name": "Vanehq",
+        "description": "Vane – Customer feedback board, public roadmap, and changelog",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vanehq.app/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Wifiheatmap",
@@ -98028,6 +98108,16 @@
         "discovered_at": "2026-10-23"
     },
     {
+        "name": "Deepcutnews",
+        "description": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Detroitnews",
         "description": "Pilot program offering free bus rides to Detroit students to become permanent",
         "category": "News",
@@ -98374,6 +98464,16 @@
         "cors": "unknown",
         "url": "https://laravel-news.com/laravel-rust",
         "discovered_at": "2026-12-02"
+    },
+    {
+        "name": "Linux-doctor",
+        "description": "A free daily digest of Linux and local-AI news, with a public page and RSS",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://linux-doctor.com/latest",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Middleeastainews",
@@ -108023,6 +108123,16 @@
         "discovered_at": "2026-09-02"
     },
     {
+        "name": "Flightstead",
+        "description": "Flightstead is a share-sheet blogging app for iOS. Self-hosted and open-source",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://flightstead.com",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Flipcloc",
         "description": "Show HN: FlipCloc for Mac out now. A gorgeous flip clock and screensaver",
         "category": "Other",
@@ -111861,6 +111971,16 @@
         "cors": "unknown",
         "url": "https://macinweb.vercel.app",
         "discovered_at": "2026-10-06"
+    },
+    {
+        "name": "Macotron",
+        "description": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://macotron.statico.io/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Macsources",
@@ -117113,6 +117233,16 @@
         "discovered_at": "2026-07-16"
     },
     {
+        "name": "Screentimehistory",
+        "description": "Show HN: Screen Time History –> track your past usage (NoSub(swear to God))",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://screentimehistory.com/",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Scriberpro",
         "description": "Show HN: Scriber-Pro 2.0, a Mac app that transcribes m3u8 streams from web pages",
         "category": "Other",
@@ -120663,6 +120793,16 @@
         "discovered_at": "2026-10-02"
     },
     {
+        "name": "Verisky",
+        "description": "Show HN: VeriSky Sail – when to leave on a sailing passage, checked in 5 models",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://verisky.app/sail/",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Vertexapp",
         "description": "Show HN: Vertex, your personal archiver and annotator",
         "category": "Other",
@@ -122251,6 +122391,16 @@
         "cors": "unknown",
         "url": "https://deepanshumishraa.github.io/wallps/",
         "discovered_at": "2026-08-27"
+    },
+    {
+        "name": "Depthfield",
+        "description": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://depthfield.photo/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Diffusion",
@@ -132442,6 +132592,16 @@
         "discovered_at": "2026-07-04"
     },
     {
+        "name": "Even",
+        "description": "Show HN: Even – another opinionated agent workspace",
+        "category": "Science",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://even.dev/",
+        "discovered_at": "2026-12-04"
+    },
+    {
         "name": "Fata",
         "description": "Show HN: Fata – Spaced repetition to fight skill rot from AI coding",
         "category": "Science",
@@ -133364,6 +133524,16 @@
         "cors": "unknown",
         "url": "https://clutterstrike.com/",
         "discovered_at": "2026-06-21"
+    },
+    {
+        "name": "Cnx-software",
+        "description": "AI changes the way open-source projects operate due to security and high volumes",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/",
+        "discovered_at": "2026-12-04"
     },
     {
         "name": "Coderbaba",
