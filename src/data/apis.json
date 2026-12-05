@@ -770,6 +770,16 @@
         "discovered_at": "2026-08-21"
     },
     {
+        "name": "Aiuniverse",
+        "description": "Which goal should our free AI Business Advisor cover next?",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.aiuniverse.app",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Aivisionindex",
         "description": "Show HN: AI Vision Index, private tests of how well 36 AI models see",
         "category": "AI & Machine Learning",
@@ -1438,6 +1448,16 @@
         "cors": "unknown",
         "url": "https://attest-framework.github.io/",
         "discovered_at": "2026-11-16"
+    },
+    {
+        "name": "Attic-pi",
+        "description": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://attic-pi.vercel.app/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Auditbadger",
@@ -6452,6 +6472,16 @@
         "discovered_at": "2026-09-28"
     },
     {
+        "name": "Otari",
+        "description": "Otari by Mozilla AI: open-source AI gateway for any model",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://otari.ai/",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Oversikt",
         "description": "Public data and an AI evidence engine for Swedish politics",
         "category": "AI & Machine Learning",
@@ -9189,6 +9219,16 @@
         "discovered_at": "2026-10-19"
     },
     {
+        "name": "Uikits",
+        "description": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://uikits.tech",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Uipalooza",
         "description": "Show HN: UIPalooza – Do AI models have a recognizable design taste?",
         "category": "AI & Machine Learning",
@@ -9906,6 +9946,16 @@
         "cors": "unknown",
         "url": "https://www.yochai.wiki/chat",
         "discovered_at": "2026-06-24"
+    },
+    {
+        "name": "Youraitimelines",
+        "description": "Show HN: YourAITimelines: AI and math timelines vs. public benchmarks",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://youraitimelines.com/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Yourmemoryai",
@@ -13064,6 +13114,16 @@
         "cors": "unknown",
         "url": "https://essaycompass.net/",
         "discovered_at": "2026-07-30"
+    },
+    {
+        "name": "Evilpet",
+        "description": "Show HN: Free Post Quantum Verification Check",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://evilpet.app/pqc",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Farsidelab",
@@ -21991,6 +22051,16 @@
         "cors": "unknown",
         "url": "https://oblien.com/docs/runtime-api",
         "discovered_at": "2026-03-12"
+    },
+    {
+        "name": "Offlaneai",
+        "description": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://offlaneai.com/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Omnibuscloud",
@@ -64938,6 +65008,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Learn-git",
+        "description": "Show HN: Learn Git in the Browser",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://learn-git.jrsjackson26.workers.dev/",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Learnfrom",
         "description": "Show HN: I built a SaaS without knowing how to code – am I an idiot?",
         "category": "Development",
@@ -76556,6 +76636,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Asoapi",
+        "description": "Show HN: Asoapi – App Store intelligence API, remote MCP, and free ASO tools",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://asoapi.dev/",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Asograde",
         "description": "Show HN: ASOGrade – App Store keyword research using Apple Search Ads demand",
         "category": "E-Commerce",
@@ -83933,6 +84023,16 @@
         "cors": "unknown",
         "url": "https://apify.com/saswave/ozbargain-scraper",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Padar",
+        "description": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.padar.ai/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Pair",
@@ -91398,6 +91498,16 @@
         "url": "https://jikan.moe/"
     },
     {
+        "name": "Joinme",
+        "description": "Show HN: Free party games in the browser, phone and laptops",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://joinme.games",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "JokeAPI",
         "description": "Jokes in multiple languages and categories",
         "category": "Entertainment",
@@ -91465,6 +91575,16 @@
         "cors": "unknown",
         "url": "https://llamalegends.com/",
         "discovered_at": "2026-06-30"
+    },
+    {
+        "name": "Losslesslocker",
+        "description": "Show HN: Eff, Spotify. Stream the music you own, anywhere.",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://losslesslocker.com/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "M2w",
@@ -91924,6 +92044,16 @@
         "cors": "unknown",
         "url": "https://pokerdiary.app/g/demo",
         "discovered_at": "2026-11-13"
+    },
+    {
+        "name": "Polylute",
+        "description": "Show HN: Polylute – Open-source Android music player with bit-perfect USB audio",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://polylute.app/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Pretzel",
@@ -92546,6 +92676,16 @@
         "cors": "unknown",
         "url": "https://cryptologie.net/posts/ai-classisim/",
         "discovered_at": "2026-11-24"
+    },
+    {
+        "name": "Csoonline",
+        "description": "Anthropic's AI-driven cryptography breakthrough",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "ExchangeRate-API",
@@ -95174,6 +95314,16 @@
         "discovered_at": "2026-06-05"
     },
     {
+        "name": "Inferencejungle",
+        "description": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
+        "category": "IoT & Hardware",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://inferencejungle.com/",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Learnarduino",
         "description": "Show HN: Learn Arduino with an interactive 3D Uno simulator",
         "category": "IoT & Hardware",
@@ -95262,6 +95412,16 @@
         "cors": "unknown",
         "url": "https://www.mirrorneuron.io/",
         "discovered_at": "2026-04-24"
+    },
+    {
+        "name": "Mocos",
+        "description": "Develop and test macOS and iOS apps without Apple hardware",
+        "category": "IoT & Hardware",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mocos.dev/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Namirsab",
@@ -96470,6 +96630,16 @@
         "cors": "unknown",
         "url": "https://metromaneuver.com/",
         "discovered_at": "2026-10-29"
+    },
+    {
+        "name": "Mexos",
+        "description": "Show HN: Mexos, a map of Mexico with official public data",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mexos.app/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Modelmap",
@@ -98138,6 +98308,16 @@
         "discovered_at": "2026-09-04"
     },
     {
+        "name": "Directory",
+        "description": "Show HN: I made a free directory to find the best X Articles by topic",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://directory.tweet-brain.com",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Distribute",
         "description": "Show HN: An automated news site Distribute Software",
         "category": "News",
@@ -98872,6 +99052,16 @@
         "cors": "unknown",
         "url": "https://strata.do/",
         "discovered_at": "2026-10-01"
+    },
+    {
+        "name": "Summagraph",
+        "description": "Show HN: We fed 1 article into 8 AI infographic tools – raw outputs",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.summagraph.com/best-ai-infographic-generators",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Tedium",
@@ -103483,6 +103673,16 @@
         "discovered_at": "2026-04-25"
     },
     {
+        "name": "Atsresumechecker",
+        "description": "I put one resume through 8 free ATS checkers",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://atsresumechecker.app/ats-resume-checker-test",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Attagram",
         "description": "Show HN: Attagram, a tiny printer that gives kids a magical daily digest",
         "category": "Other",
@@ -104031,6 +104231,16 @@
         "cors": "unknown",
         "url": "https://www.bitvanes.com/",
         "discovered_at": "2026-06-24"
+    },
+    {
+        "name": "Bizzit",
+        "description": "Show HN: 7 years from \"Yelp for sales\" to a business recommendation engine",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bizzit.ai/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Blackbear",
@@ -104643,6 +104853,16 @@
         "discovered_at": "2026-05-29"
     },
     {
+        "name": "Bspicesim",
+        "description": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bspicesim.com/",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Bucksbuddy",
         "description": "Show HN: BucksBuddy – a free, on-the-go, private money journal",
         "category": "Other",
@@ -104961,6 +105181,16 @@
         "cors": "unknown",
         "url": "https://www.chainguard.dev/unchained/open-source-died-in-march-it-just-doesnt-know-it-yet",
         "discovered_at": "2026-04-12"
+    },
+    {
+        "name": "Chainyourmac",
+        "description": "Show HN: ChainYourMac – a scrolling window manager for macOS",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://chainyourmac.com/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Chameleonicons",
@@ -106363,6 +106593,16 @@
         "discovered_at": "2026-04-14"
     },
     {
+        "name": "Dennisforbes",
+        "description": "Show HN: Have a MIDI Controller? Learn in the Browser",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dennisforbes.ca/include/static/2026/12/clavierlab/index.html",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Depot",
         "description": "Show HN: Depot CI API – Programmable CI",
         "category": "Other",
@@ -106951,6 +107191,16 @@
         "cors": "unknown",
         "url": "https://drawdy.io",
         "discovered_at": "2026-12-03"
+    },
+    {
+        "name": "Drawsolve",
+        "description": "I quit big tech to build with AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Dreamworkhq",
@@ -108811,6 +109061,16 @@
         "cors": "unknown",
         "url": "https://www.getmaxim.ai/articles/top-5-open-source-mcp-gateways-in-2026/",
         "discovered_at": "2026-08-21"
+    },
+    {
+        "name": "Getmead",
+        "description": "Show HN: Mead, a free, open-source Homebrew GUI for macOS",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://getmead.app/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Getmoodi",
@@ -113973,6 +114233,16 @@
         "discovered_at": "2026-11-07"
     },
     {
+        "name": "Okae",
+        "description": "Show HN: We turned our marketing site into a flight simulator",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://okae.ai/landing",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Okstays",
         "description": "Show HN: I paid Claude US$1,070 to read the worst reviews of 30k places to stay",
         "category": "Other",
@@ -114591,6 +114861,16 @@
         "cors": "unknown",
         "url": "https://owntime.app/",
         "discovered_at": "2026-09-02"
+    },
+    {
+        "name": "Oxaide",
+        "description": "Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://oxaide.com/developers",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Oy-agent",
@@ -118983,6 +119263,16 @@
         "discovered_at": "2026-05-15"
     },
     {
+        "name": "Superdurable",
+        "description": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://superdurable.io/",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Superii",
         "description": "Show HN",
         "category": "Other",
@@ -121303,6 +121593,16 @@
         "discovered_at": "2026-11-08"
     },
     {
+        "name": "Weft",
+        "description": "Show HN: Weft – A Harness for Creating",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://weft.zip",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Westernhighwayalerts",
         "description": "Show HN: Western Highway Alerts",
         "category": "Other",
@@ -121311,6 +121611,16 @@
         "cors": "unknown",
         "url": "https://westernhighwayalerts.com/",
         "discovered_at": "2026-06-20"
+    },
+    {
+        "name": "Wf",
+        "description": "Show HN: Finder, but in Chrome (File System Access API Demo)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wf.rohitpaulk.com/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Whale",
@@ -134471,6 +134781,16 @@
         "discovered_at": "2026-11-19"
     },
     {
+        "name": "Firsto",
+        "description": "Show HN: Social Media Kit – Client-side banners and avatars with safe zones",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://firsto.co/tools/social-media-kit",
+        "discovered_at": "2026-12-05"
+    },
+    {
         "name": "Flightsmoothie-dot",
         "description": "RepurposeAI – Paste a blog post, get 10 social media posts (free, no signup)",
         "category": "Social",
@@ -138203,6 +138523,16 @@
         "cors": "unknown",
         "url": "https://redgridtactical.github.io/RedGridMGRS/tools.html",
         "discovered_at": "2026-03-29"
+    },
+    {
+        "name": "Renegadecitizen",
+        "description": "Show HN: Offline calculators for electricians (iOS app and free web versions)",
+        "category": "Utilities",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://renegadecitizen.app/electrician-toolbox/",
+        "discovered_at": "2026-12-05"
     },
     {
         "name": "Richinto",
