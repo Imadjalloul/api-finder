@@ -2080,6 +2080,16 @@
         "discovered_at": "2026-10-29"
     },
     {
+        "name": "Chezmaurice",
+        "description": "Show HN: Maurice – open-source AI assistant that works from your own notes",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.chezmaurice.eu/",
+        "discovered_at": "2026-12-06"
+    },
+    {
         "name": "Chicagomaroon",
         "description": "Sosc Core to Institute AI Ban, Technology-Free Classrooms – UofChicago",
         "category": "AI & Machine Learning",
@@ -8870,6 +8880,16 @@
         "discovered_at": "2026-06-04"
     },
     {
+        "name": "Thereader",
+        "description": "Six Experts on Reclaiming AI for the Public Good",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+        "discovered_at": "2026-12-06"
+    },
+    {
         "name": "Therobotreport",
         "description": "AWS launches open-source Physical AI Toolchain for robotics",
         "category": "AI & Machine Learning",
@@ -13821,6 +13841,16 @@
         "cors": "unknown",
         "url": "https://presentation.s.xtrf.eu/home-api/openapi.json",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Zeroseizures",
+        "description": "Zero Seizures: a free seizure and medication record for kids with epilepsy",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://zeroseizures.com/",
+        "discovered_at": "2026-12-06"
     },
     {
         "name": "Zoo Animals",
@@ -91439,6 +91469,16 @@
         "discovered_at": "2026-11-18"
     },
     {
+        "name": "Groovybeets",
+        "description": "GroovyBeets – a free music studio in the browser, beats in any meter",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://groovybeets.app/",
+        "discovered_at": "2026-12-06"
+    },
+    {
         "name": "Hankydoodle",
         "description": "Show HN: HankyDoodle – a Draw Something-style game I built with my kids",
         "category": "Entertainment",
@@ -102143,6 +102183,16 @@
         "discovered_at": "2026-05-31"
     },
     {
+        "name": "5year",
+        "description": "Show HN: I have $200 Claude API credits",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.5year.art/wall/",
+        "discovered_at": "2026-12-06"
+    },
+    {
         "name": "6b929b8f01f0260a705fb34bdac44ec3",
         "description": "Ledgerly a live budget chart that runs in the browser (free, no signup)",
         "category": "Other",
@@ -103971,6 +104021,16 @@
         "cors": "unknown",
         "url": "https://beavercheck.com/",
         "discovered_at": "2026-08-21"
+    },
+    {
+        "name": "Bebox",
+        "description": "Show HN: Bebox – back end in a box, inside a single process",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bebox.run",
+        "discovered_at": "2026-12-06"
     },
     {
         "name": "Beehiiv-reader",
@@ -110273,6 +110333,16 @@
         "discovered_at": "2026-04-18"
     },
     {
+        "name": "Ibexlang",
+        "description": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ibexlang.org/polars.html",
+        "discovered_at": "2026-12-06"
+    },
+    {
         "name": "Iching-silk",
         "description": "I built a free I Ching oracle web app",
         "category": "Other",
@@ -115393,6 +115463,16 @@
         "discovered_at": "2026-11-24"
     },
     {
+        "name": "Piprank",
+        "description": "Show HN: PipRank – Ad-free Backgammon and Mahbusa, Elo ratings, daily analysis",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://piprank.com/",
+        "discovered_at": "2026-12-06"
+    },
+    {
         "name": "Piruet",
         "description": "Show HN: Piruetas – A self-hosted diary app I built for my girlfriend",
         "category": "Other",
@@ -116731,6 +116811,16 @@
         "cors": "unknown",
         "url": "https://reright.it/",
         "discovered_at": "2026-10-05"
+    },
+    {
+        "name": "Reseal",
+        "description": "Free check for leaked API keys in webapps",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://reseal.app/check/",
+        "discovered_at": "2026-12-06"
     },
     {
         "name": "Research",
