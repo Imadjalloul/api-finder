@@ -2628,6 +2628,16 @@
         "discovered_at": "2026-05-30"
     },
     {
+        "name": "Dearcontextwindow",
+        "description": "A diary written by an AI, with a public log of which AI models read it",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dearcontextwindow.com/en/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Decrypt",
         "description": "Anthropic and OpenAI wargaming public and political revolt after AI catastrophe",
         "category": "AI & Machine Learning",
@@ -3065,6 +3075,16 @@
         "cors": "unknown",
         "url": "https://elvean.app/",
         "discovered_at": "2026-04-22"
+    },
+    {
+        "name": "Elyro",
+        "description": "Show HN: a simulated company with 5 months of history to test AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://elyro.ai/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Empirical",
@@ -4642,6 +4662,16 @@
         "cors": "unknown",
         "url": "https://jcode.sh/",
         "discovered_at": "2026-08-12"
+    },
+    {
+        "name": "Jesse",
+        "description": "The Turing test if AI stops working because working sucks",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://jesse.id/blog/the-real-turing-test-if-ai-stops-working-because-working-sucks",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Joarvarndt",
@@ -9069,6 +9099,16 @@
         "discovered_at": "2026-05-28"
     },
     {
+        "name": "Tornikeo",
+        "description": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tornikeo.com/13-days-of-agent-hosting/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Tpmme",
         "description": "Show HN: Complete the survey and get personal free AI toothpaste recommendation",
         "category": "AI & Machine Learning",
@@ -9257,6 +9297,16 @@
         "cors": "unknown",
         "url": "https://uipalooza.ai/",
         "discovered_at": "2026-10-26"
+    },
+    {
+        "name": "Ujeebu",
+        "description": "We Put 13 Headless Browsers for Scraping and AI Agents to the Test",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ujeebu.com/blog/new-headless-browsers-for-scraping-and-ai-agents",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Unbubble",
@@ -13673,6 +13723,16 @@
         "cors": "unknown",
         "url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX - Subscriptions API (v2).json",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Subtru",
+        "description": "Show HN: I built an open source RevenueCat alternative – SubTru",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://subtru.com",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Sunranker",
@@ -48697,6 +48757,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Truvisits",
+        "description": "Show HN: TruVisits – Privacy-first web analytics that only counts human visits",
+        "category": "Data & Analytics",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://truvisits.app",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Trydashi",
         "description": "Show HN: Dashi – a 214KB Chrome new tab dashboard with no servers or analytics",
         "category": "Data & Analytics",
@@ -57257,6 +57327,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Broodagent",
+        "description": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://broodagent.com/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Browser Pool",
         "description": "A Standby Actor for providing a pool of on-demand browsers, accessible through CDP.",
         "category": "Development",
@@ -64896,6 +64976,16 @@
         "cors": "unknown",
         "url": "https://krv.ai/field-notes/evaluating-code-generation",
         "discovered_at": "2026-06-26"
+    },
+    {
+        "name": "Labshelf",
+        "description": "Show HN: LabShelf – Papers, executable notes, and manuscripts in VS Code",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://labshelf.org/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Lafeltrinelli Product Search Scraper",
@@ -96384,6 +96474,16 @@
         "discovered_at": "2026-05-12"
     },
     {
+        "name": "Demo",
+        "description": "Show HN: Ventoux – federated fitness tracker, with segments and route matching",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://demo.ventoux.fit",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Docs",
         "description": "FCC Prohibits New Approval of Foreign-Made Consumer Routers",
         "category": "Maps & Transport",
@@ -96868,6 +96968,16 @@
         "cors": "unknown",
         "url": "https://rouler.io/",
         "discovered_at": "2026-10-20"
+    },
+    {
+        "name": "Route12",
+        "description": "Show HN: RouteTwelve – Share directions the way you would in person",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://route12.app/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Routebase",
@@ -102573,6 +102683,16 @@
         "discovered_at": "2026-08-26"
     },
     {
+        "name": "Agum",
+        "description": "Show HN: Agum – A Good User Messenger",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agum.com",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Ahd",
         "description": "Show HN: AHD – an open-source linter and eval framework for AI-generated UI",
         "category": "Other",
@@ -103623,6 +103743,16 @@
         "discovered_at": "2026-10-08"
     },
     {
+        "name": "Ashwinraghavendra",
+        "description": "Show HN: Kritado – my take on a to-do list and journal",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ashwinraghavendra.github.io/kritado/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Askwatch",
         "description": "Show HN: Hosted MCP Server for Google Search Console",
         "category": "Other",
@@ -103871,6 +104001,16 @@
         "cors": "unknown",
         "url": "https://www.axletic.app",
         "discovered_at": "2026-07-12"
+    },
+    {
+        "name": "Ayigora",
+        "description": "Show HN: Ayigora – Socratic Questioning, on Demand",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ayigora.com",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Ayles",
@@ -104773,6 +104913,16 @@
         "discovered_at": "2026-11-07"
     },
     {
+        "name": "Brave",
+        "description": "Every search API is the best when the answers are known",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://brave.com/blog/search-api-benchmarks/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Breadboard",
         "description": "Show HN: Breadboard – Figma for Breadboard Hackers",
         "category": "Other",
@@ -105321,6 +105471,16 @@
         "cors": "unknown",
         "url": "https://www.checkapi.io/",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "Checkmatedetective",
+        "description": "Show HN: Checkmate Detective – A daily chess murder mystery puzzle",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://checkmatedetective.com/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Chefkiss",
@@ -105981,6 +106141,16 @@
         "cors": "unknown",
         "url": "https://covalence.app/",
         "discovered_at": "2026-04-17"
+    },
+    {
+        "name": "Coveredyears",
+        "description": "Show HN: If your income stopped today, how many years would you be covered?",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://coveredyears.com/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Craftbot",
@@ -107343,6 +107513,16 @@
         "discovered_at": "2026-07-14"
     },
     {
+        "name": "Dui",
+        "description": "Rust vs. Elixir with 50 Agents",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dui.fi/ai/rust-vs-elixir-with-50-agents",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Dunara-studio",
         "description": "Show HN: Dunara",
         "category": "Other",
@@ -108203,6 +108383,16 @@
         "discovered_at": "2026-07-31"
     },
     {
+        "name": "Fileshredder",
+        "description": "Show HN: File Shredder – a free native Mac app to overwrite and delete files",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.fileshredder.io/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Filestash",
         "description": "Filestash: Open-Source Platform for File Sharing/Document Management/Archiving",
         "category": "Other",
@@ -108691,6 +108881,16 @@
         "cors": "unknown",
         "url": "https://freeapi.watch/",
         "discovered_at": "2026-07-17"
+    },
+    {
+        "name": "Freebankmoney",
+        "description": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://freebankmoney.com/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Freehire",
@@ -109803,6 +110003,16 @@
         "discovered_at": "2026-03-13"
     },
     {
+        "name": "Hcli",
+        "description": "HCLI: Exposing and Consuming REST APIs as CLI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hcli.io/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Hdls",
         "description": "Show HN: Headless Tools – No UI SaaS tools for agents",
         "category": "Other",
@@ -110163,6 +110373,16 @@
         "discovered_at": "2026-05-10"
     },
     {
+        "name": "Howtogeek",
+        "description": "Ubuntu 26.04 LTS is the best Ubuntu LTS release in years",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.howtogeek.com/ubuntu-26-04-lts-is-the-best-ubuntu-lts-release-in-years/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Howyoulove",
         "description": "Attachment Style Test – It's Fun",
         "category": "Other",
@@ -110271,6 +110491,16 @@
         "cors": "unknown",
         "url": "https://hwbusters.com/news/comma-ai-egpu-dock-runs-open-source-firmware-249-bare-799-with-an-rx-9060/",
         "discovered_at": "2026-08-14"
+    },
+    {
+        "name": "Hy",
+        "description": "Making open-source models reliable research assistants for mathematicians",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Hyperc",
@@ -110811,6 +111041,16 @@
         "cors": "unknown",
         "url": "https://ipvm.com/reports/rust-oleum-lpr-test",
         "discovered_at": "2026-08-13"
+    },
+    {
+        "name": "Irishtimes",
+        "description": "Demonstration in Dublin to show public unease over data-centre expansion",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.irishtimes.com/opinion/letters/2026/11/06/demonstration-in-dublin-to-show-public-unease-over-data-centre-expansion/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Isaacus",
@@ -112901,6 +113141,16 @@
         "cors": "unknown",
         "url": "https://memalign.github.io/m/taptoypia/index.html",
         "discovered_at": "2026-05-29"
+    },
+    {
+        "name": "Memorooms",
+        "description": "Show HN: Privacy friendly Gaussian splatting for Mac and iPhone",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://memorooms.app",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Menlo",
@@ -115683,6 +115933,16 @@
         "discovered_at": "2026-04-10"
     },
     {
+        "name": "Portkey",
+        "description": "All Portkey.ai Free Dev Plans were just deactivated without warning",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://portkey.ai/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Portus-gateway",
         "description": "Show HN: Portus, A Rust Based API/AI/MCP Gateway",
         "category": "Other",
@@ -116933,6 +117193,16 @@
         "discovered_at": "2026-10-06"
     },
     {
+        "name": "Revey",
+        "description": "Show HN: Revey – Mission based alarm clock for heavy sleepers",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://revey.app/en",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Reviewskits",
         "description": "Show HN: Reviewskits – Open-source, headless, and self-hostable social proof",
         "category": "Other",
@@ -117691,6 +117961,16 @@
         "cors": "unknown",
         "url": "https://search.xorsoft.dev/",
         "discovered_at": "2026-10-02"
+    },
+    {
+        "name": "Search",
+        "description": "Free semantic search API over Ray Peat's bioenergetic medicine archive",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://search.wikipeatia.org/docs",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Searchcue",
@@ -118983,6 +119263,16 @@
         "discovered_at": "2026-06-20"
     },
     {
+        "name": "Stass",
+        "description": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://stass.github.io/webcadr/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Statebase",
         "description": "Show HN: Backend for Agents and Builders who don't need one yet – Statebase",
         "category": "Other",
@@ -120053,6 +120343,16 @@
         "discovered_at": "2026-07-24"
     },
     {
+        "name": "Thomask",
+        "description": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://thomask.github.io/WaveformQL/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Thoreaubasic",
         "description": "Show HN: Thoreau BASIC – What if BASIC hadn't gone out of fashion?",
         "category": "Other",
@@ -120141,6 +120441,16 @@
         "cors": "unknown",
         "url": "https://til.rfy.nz",
         "discovered_at": "2026-06-01"
+    },
+    {
+        "name": "Tilaa",
+        "description": "Show HN: I built a single journey planner for Slovenia's trains and buses",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tilaa.app",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Tim",
@@ -121021,6 +121331,16 @@
         "cors": "unknown",
         "url": "https://users.rust-lang.org/t/this-is-my-first-project-i-invented-a-new-algorithm-that-even-ai-dont-know-its-about-bigint-and-im-15-thanks-for-watching-by-the-way-my-crate-named-nna/139633",
         "discovered_at": "2026-04-20"
+    },
+    {
+        "name": "Useutter",
+        "description": "Show HN: Utter – Offline dictation inside iMessage ($3 once)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://useutter.app/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Useview",
@@ -122973,6 +123293,16 @@
         "discovered_at": "2026-11-14"
     },
     {
+        "name": "Isoboard",
+        "description": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://isoboard.app/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Jevcards",
         "description": "Show HN: Jev Cards, Can you beat a vision model at a picture quiz?",
         "category": "Photography",
@@ -123249,6 +123579,16 @@
         "cors": "unknown",
         "url": "https://www.pictero.com/",
         "discovered_at": "2026-05-08"
+    },
+    {
+        "name": "Pictureqrcode",
+        "description": "Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pictureqrcode.com/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Pixabay",
@@ -124435,6 +124775,16 @@
         "cors": "unknown",
         "url": "https://app.slate.tangentlabs.dev/",
         "discovered_at": "2026-03-05"
+    },
+    {
+        "name": "App",
+        "description": "Show HN: Nearleaf – one note on phone, Mac and web, encrypted before it syncs",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://app.nearleaf.page",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "App Store Reviews Scraper",
@@ -134275,6 +134625,16 @@
         "discovered_at": "2026-10-23"
     },
     {
+        "name": "Revereintel",
+        "description": "Show HN: Revere – early warnings from silent security fixes in NPM packages",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://revereintel.com/",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Rewarelabs",
         "description": "Show HN: Security Cards – Reducing insecure AI-generated code by 72%",
         "category": "Security",
@@ -135551,6 +135911,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://www.football-data.org/"
+    },
+    {
+        "name": "Inflectionpoint",
+        "description": "Show HN: First-Day Reset",
+        "category": "Sports",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://inflectionpoint.me/reset/",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Llmsoccerarena",
@@ -137114,6 +137484,16 @@
         "discovered_at": "2026-10-22"
     },
     {
+        "name": "F-office",
+        "description": "F-Office: Pixel-Perfect MS Word Docx Rendering in Rust",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://f-office.org/docs",
+        "discovered_at": "2026-12-07"
+    },
+    {
         "name": "Fabscene",
         "description": "Publishing Schematics Before \"Open Source\" Was a Word",
         "category": "Text & Language",
@@ -137449,6 +137829,16 @@
         "cors": "unknown",
         "url": "https://nsmat.github.io/lefts/",
         "discovered_at": "2026-08-08"
+    },
+    {
+        "name": "Onlinecompiler",
+        "description": "Show HN: Onlinecompiler.io, an API that runs and judges code in 46 languages",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://onlinecompiler.io/docs",
+        "discovered_at": "2026-12-07"
     },
     {
         "name": "Opendocbot",
