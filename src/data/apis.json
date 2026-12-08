@@ -260,6 +260,16 @@
         "discovered_at": "2026-08-20"
     },
     {
+        "name": "Agenticweb",
+        "description": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agenticweb.tools/",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Agentlayover",
         "description": "Show HN: I was hired by an AI agent to make a website",
         "category": "AI & Machine Learning",
@@ -4155,6 +4165,16 @@
         "discovered_at": "2026-09-28"
     },
     {
+        "name": "Hideandseek",
+        "description": "Show HN: Hide and Seek – Find out why AI isn't recommending you",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hideandseek.bot/",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Hieraticbench",
         "description": "Show HN: HieraticBench – Can AI read ancient Egyptian handwriting?",
         "category": "AI & Machine Learning",
@@ -5602,6 +5622,16 @@
         "cors": "unknown",
         "url": "https://www.minovativemind.dev/",
         "discovered_at": "2026-06-20"
+    },
+    {
+        "name": "Mirantis",
+        "description": "Prism: Open-source AI agent that idles at 25 MB of RAM",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mirantis.github.io/prism/",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Misalignment",
@@ -14358,6 +14388,16 @@
         "discovered_at": "2026-10-05"
     },
     {
+        "name": "Pwfauth",
+        "description": "Show HN: PWF Auth – Software licensing API with live kill switch",
+        "category": "Auth & Identity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pwfauth.com/",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Remote-jobs-api",
         "description": "Show HN: Free remote jobs API – 630k live listings across 16 job boards, no auth",
         "category": "Auth & Identity",
@@ -21787,6 +21827,16 @@
         "discovered_at": "2026-11-24"
     },
     {
+        "name": "Drop",
+        "description": "Show HN: drop.media, Dead simple file hosting with a CLI, API and SFTP",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://drop.media",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Dropbox",
         "description": "File storage, sharing, and synchronization",
         "category": "Cloud & Storage",
@@ -22061,6 +22111,16 @@
         "cors": "unknown",
         "url": "https://mindcloud.co/docs/universal/rest/home/latest/introduction/build-with-ai",
         "discovered_at": "2026-08-06"
+    },
+    {
+        "name": "Mindforgeai",
+        "description": "Show HN: Mind Forge AI – No-Signup 5s AI Video on Cloudflare Workers and D1",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mindforgeai.app/free-ai-video",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Murmell",
@@ -23808,6 +23868,16 @@
         "cors": "unknown",
         "url": "https://quickinvoice-jade.vercel.app",
         "discovered_at": "2026-06-30"
+    },
+    {
+        "name": "Radarbg",
+        "description": "Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001–$0.005/call",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://radarbg.com/x402",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Railcall",
@@ -61985,6 +62055,16 @@
         "discovered_at": "2026-04-18"
     },
     {
+        "name": "Getfrostbyte",
+        "description": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Getret",
         "description": "Show HN: Ret – An inbox and canvas for your Codex and Claude Code agents",
         "category": "Development",
@@ -64487,6 +64567,16 @@
         "cors": "unknown",
         "url": "https://apify.com/craigson/is-that-for-this-generator",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Isitlegitreviews",
+        "description": "Show HN: Is it legit? A bullshit detector for Google Maps reviews",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://isitlegitreviews.com/",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "IT Productvity Blog Scraper",
@@ -90151,6 +90241,16 @@
         "discovered_at": "2026-11-14"
     },
     {
+        "name": "Thecityreporter",
+        "description": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "category": "Education",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Theregister",
         "description": "Moody humans should let AI handle bad public feedback first, study finds",
         "category": "Education",
@@ -91059,6 +91159,16 @@
         "cors": "unknown",
         "url": "https://9to5mac.com/2026/08/12/apple-tv-just-added-a-bunch-of-classic-movies-to-stream-for-free/",
         "discovered_at": "2026-08-14"
+    },
+    {
+        "name": "Aarecords",
+        "description": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aarecords.tech/",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Ahaprompt",
@@ -94278,6 +94388,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://restcountries.com/"
+    },
+    {
+        "name": "Tedin7",
+        "description": "Show HN: Unified 5-country EU rail delay dataset (1k-row CSV sample and API)",
+        "category": "Geocoding",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tedin7.github.io/rail-data.html",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Webhosting",
@@ -99212,6 +99332,16 @@
         "cors": "unknown",
         "url": "https://www.summagraph.com/best-ai-infographic-generators",
         "discovered_at": "2026-12-05"
+    },
+    {
+        "name": "Tabson",
+        "description": "Show HN: Tabs On, an automated \"front page\" for AI news, and five other topics",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tabson.news/ai",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Tedium",
@@ -105593,6 +105723,16 @@
         "discovered_at": "2026-10-12"
     },
     {
+        "name": "Citysignalai",
+        "description": "Show HN: CitySignal – live city signals for 60 cities, as an MCP server and API",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://citysignalai.com/developers",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Claktor",
         "description": "Show HN: Claktor – a refactoring CLI for coding agents",
         "category": "Other",
@@ -109803,6 +109943,16 @@
         "discovered_at": "2026-11-27"
     },
     {
+        "name": "Greenwedge",
+        "description": "Show HN: Platform for Crowdfunding Forest Restoration",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://greenwedge.eco/en",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Greip API",
         "description": "This documentation shows how to use Greip API, By highlighting the API methods, options and some other features that allow you to get the most of this API.",
         "category": "Other",
@@ -111861,6 +112011,16 @@
         "cors": "unknown",
         "url": "https://www.kyivpost.com/opinion/91187",
         "discovered_at": "2026-11-29"
+    },
+    {
+        "name": "Kypaku",
+        "description": "Show HN: A program for researching one-dimensional cellular automata",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kypaku.github.io/pages/ca2026/",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Kyulauncher",
@@ -115903,6 +116063,16 @@
         "discovered_at": "2026-05-17"
     },
     {
+        "name": "Pogosh",
+        "description": "Show HN: Pogosh – a clinical decision support API that reads the chart first",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pogosh.com/try",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Policygen",
         "description": "PolicyGen – free privacy policy generator, no account needed",
         "category": "Other",
@@ -116523,6 +116693,16 @@
         "discovered_at": "2026-09-01"
     },
     {
+        "name": "Qscheck",
+        "description": "Show HN: QSCheck – does your site, API and mail server use post-quantum TLS?",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://qscheck.site/",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Quakecstudio",
         "description": "Show HN: QuakeC Studio, the IDE I've been promising in my .plan since 1998",
         "category": "Other",
@@ -116971,6 +117151,16 @@
         "cors": "unknown",
         "url": "https://rename.tools/en",
         "discovered_at": "2026-09-29"
+    },
+    {
+        "name": "Renderdock",
+        "description": "Show HN: RenderDock – one API that turns Markdown into polished PDFs",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://renderdock.dev",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Renderfy",
@@ -121663,6 +121853,16 @@
         "discovered_at": "2026-04-02"
     },
     {
+        "name": "Voltius",
+        "description": "Show HN: Voltius – open-source SSH/SFTP client, built in Rust",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://voltius.app",
+        "discovered_at": "2026-12-08"
+    },
+    {
         "name": "Voom",
         "description": "Show HN: Voom – An API for Human Feedback",
         "category": "Other",
@@ -122241,6 +122441,16 @@
         "cors": "unknown",
         "url": "https://worktop.dev/",
         "discovered_at": "2026-05-25"
+    },
+    {
+        "name": "Workwing",
+        "description": "Show HN: WorkWing – field service software that talks to your existing systems",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.workwing.io/",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Worldcup",
@@ -133390,6 +133600,16 @@
         "cors": "unknown",
         "url": "https://getatrium.dev",
         "discovered_at": "2026-05-21"
+    },
+    {
+        "name": "Getorbitly",
+        "description": "Orbitly – a free night-sky dashboard (Moon, Aurora, ISS, planets)",
+        "category": "Science",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://getorbitly.app/",
+        "discovered_at": "2026-12-08"
     },
     {
         "name": "Heimdallspace",
