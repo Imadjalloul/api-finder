@@ -1950,6 +1950,16 @@
         "discovered_at": "2026-10-02"
     },
     {
+        "name": "Callmeloui",
+        "description": "Show HN: The Dulling Index – Live tracker for the public/private AI gap",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://callmeloui.github.io/dulling-index/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Calyxa",
         "description": "Show HN: Calyxa – Browser Native AI tutor solving the \"cheating\" problem",
         "category": "AI & Machine Learning",
@@ -3687,6 +3697,16 @@
         "discovered_at": "2026-11-20"
     },
     {
+        "name": "Getalesia",
+        "description": "Show HN: Alesia – Local Rust AI firewall for coding agents and LLM traffic",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://getalesia.com/en",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Getbudi",
         "description": "Budi – local-first AI coding cost tracker (Rust, tails local logs, no proxy)",
         "category": "AI & Machine Learning",
@@ -3954,6 +3974,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://ai.google.dev/"
+    },
+    {
+        "name": "Gottheimer",
+        "description": "Release: Gottheimer, Moolenaar Bill Halts Cybercriminals' Open-Source AI Tools",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Gptbeyond",
@@ -5624,6 +5654,16 @@
         "discovered_at": "2026-05-10"
     },
     {
+        "name": "Merrai",
+        "description": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://merrai.co/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Metabase",
         "description": "Show HN: We built an AI Agent to reproduce bugs",
         "category": "AI & Machine Learning",
@@ -6790,6 +6830,16 @@
         "cors": "unknown",
         "url": "https://www.persuasion.community/p/ai-can-save-the-public-sphere",
         "discovered_at": "2026-10-28"
+    },
+    {
+        "name": "Pgstack",
+        "description": "Show HN: PgStack – Temporary Postgres access for AI coding agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pgstack.io/?product=access",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Phail",
@@ -9867,6 +9917,16 @@
         "cors": "unknown",
         "url": "https://webagentbride.com",
         "discovered_at": "2026-04-20"
+    },
+    {
+        "name": "Webrail",
+        "description": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://webrail.dev/",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Website-auditor",
@@ -15010,6 +15070,16 @@
         "cors": "unknown",
         "url": "https://moochy.dev",
         "discovered_at": "2026-10-05"
+    },
+    {
+        "name": "Nexaiz",
+        "description": "Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nexaiz.com/free-apis",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Nilbox",
@@ -94818,6 +94888,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Infomance",
+        "description": "Scientists Buried 2000 Pairs of Underwear Across Switzerland to Test Soil Health",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.infomance.com/news/scientists-buried-2000-pairs-of-underwear-across-switzerland-to-test-soil-health-heres-what-happened/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Jamanetwork",
         "description": "Will Autonomous AI Exceed AI-Aided Physicians as the Best Medical Care?",
         "category": "Government & Health",
@@ -96953,6 +97033,16 @@
         "discovered_at": "2026-03-13"
     },
     {
+        "name": "Isochrone",
+        "description": "Show HN: Danish public transport isochrones computed in the browser",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.isochrone.dk/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Isometricsf",
         "description": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
         "category": "Maps & Transport",
@@ -97110,6 +97200,16 @@
         "cors": "unknown",
         "url": "https://www.openenergytransition.org/posts/ai-coding-agents-should-optimize-for-less-owned-code",
         "discovered_at": "2026-07-17"
+    },
+    {
+        "name": "Openfreemap",
+        "description": "OpenFreeMap – display custom maps on your website and apps for free",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://openfreemap.org/",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Openrouter",
@@ -97298,6 +97398,16 @@
         "cors": "unknown",
         "url": "https://searchrouter-demo.vercel.app/",
         "discovered_at": "2026-06-18"
+    },
+    {
+        "name": "Seek",
+        "description": "Show HN: Mapping official rent data for the US and globally, back to 2006",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://seek.rent",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Sentino",
@@ -106243,6 +106353,16 @@
         "discovered_at": "2026-08-14"
     },
     {
+        "name": "Commonplace-technologies",
+        "description": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Companyofcraft",
         "description": "Show HN: IP Lookup API",
         "category": "Other",
@@ -108071,6 +108191,16 @@
         "cors": "unknown",
         "url": "https://elioplus.com/ip-to-company-api",
         "discovered_at": "2026-09-12"
+    },
+    {
+        "name": "Elixicad",
+        "description": "Show HN: ElixiCAD – Turn a 2D floor plan into a constructible 3D building",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Emavan",
@@ -110221,6 +110351,16 @@
         "cors": "unknown",
         "url": "https://groupcommit.org/",
         "discovered_at": "2026-10-20"
+    },
+    {
+        "name": "Guavapixels",
+        "description": "Show HN: Made a front end for Nano Banana 3 – BYOK",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://guavapixels.com",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Guestlist",
@@ -113963,6 +114103,16 @@
         "discovered_at": "2026-11-11"
     },
     {
+        "name": "Monkeyaisland",
+        "description": "Show HN: I made a point-and-click adventure to attract engineers",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://monkeyaisland.theagilemonkeys.com/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Monochess",
         "description": "Show HN: Monochess – A chess variant with rule-bending action cards",
         "category": "Other",
@@ -114591,6 +114741,16 @@
         "cors": "unknown",
         "url": "https://nishal21.github.io/CarbonLint/",
         "discovered_at": "2026-03-01"
+    },
+    {
+        "name": "Nixieterminal",
+        "description": "Show HN: I built a trading terminal style FIRE simulation suite",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nixieterminal.com",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Nodepick",
@@ -122603,6 +122763,16 @@
         "discovered_at": "2026-05-20"
     },
     {
+        "name": "Windowslatest",
+        "description": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+        "discovered_at": "2026-12-10"
+    },
+    {
         "name": "Wired",
         "description": "ZuckOff Is a Free App That Sees Meta Glasses Before They See You",
         "category": "Other",
@@ -122681,6 +122851,16 @@
         "cors": "unknown",
         "url": "https://wolfgirl.dev/blog/2026-09-29-pining-for-arc-downcasting-in-rust/",
         "discovered_at": "2026-10-01"
+    },
+    {
+        "name": "Wolvix",
+        "description": "Show HN: I built an IPTV player for Linux, Mac and windows",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wolvix.tv/",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Woo",
@@ -141038,6 +141218,16 @@
         "cors": "unknown",
         "url": "https://ugcapi.dev/",
         "discovered_at": "2026-11-17"
+    },
+    {
+        "name": "Usemoto",
+        "description": "Miomoto – Free video editor and CapCut alternative with AI and motion graphics",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://usemoto.app/",
+        "discovered_at": "2026-12-10"
     },
     {
         "name": "Vibegif",
