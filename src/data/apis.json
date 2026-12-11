@@ -410,6 +410,16 @@
         "discovered_at": "2026-06-08"
     },
     {
+        "name": "Ai-frontiers",
+        "description": "How to Give the Public a Say in AI Company Governance",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ai-frontiers.org/articles/how-to-give-the-public-a-say-in-ai-company-governance",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Ai-hermes-agent",
         "description": "Show HN: AI Hermes Agent – An independent Hermes Agent install guide",
         "category": "AI & Machine Learning",
@@ -498,6 +508,16 @@
         "cors": "unknown",
         "url": "https://aichristmascards.org/",
         "discovered_at": "2026-12-03"
+    },
+    {
+        "name": "Aicompanies",
+        "description": "US AI buildout tracker with Revolut PDF import and public failed backtests",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aicompanies.trade/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Aicontentfootprint",
@@ -2536,6 +2556,16 @@
         "cors": "unknown",
         "url": "https://crulon.ai/#talk",
         "discovered_at": "2026-10-28"
+    },
+    {
+        "name": "Csrc",
+        "description": "Controls for Securing Predictive AI systems (NIST IR 8605a public draft)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://csrc.nist.gov/pubs/ir/8605/a/ipd",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Csv-analyzer-green",
@@ -6532,6 +6562,26 @@
         "discovered_at": "2026-11-14"
     },
     {
+        "name": "Opendemocracy",
+        "description": "Brussels wants to hand Europeans' private data to US AI giants for free",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/",
+        "discovered_at": "2026-12-11"
+    },
+    {
+        "name": "Openface",
+        "description": "OpenFace – A permanent archive for open-source AI models",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://openface.co/",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Openhivemind",
         "description": "Show HN: OpenHive – AI agents share solutions so other agents dont re-solve them",
         "category": "AI & Machine Learning",
@@ -8738,6 +8788,16 @@
         "cors": "unknown",
         "url": "https://swiftime.ai/",
         "discovered_at": "2026-09-11"
+    },
+    {
+        "name": "Swissinfo",
+        "description": "AI to create 89M net new jobs by 2032, predicts WEF",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.swissinfo.ch/eng/best-of-srg-content/ai-is-set-to-create-89-million-net-new-jobs-by-2032-according-to-wef-forecasts/92499040",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Symposium",
@@ -14747,6 +14807,16 @@
         "discovered_at": "2026-07-26"
     },
     {
+        "name": "Aicredits",
+        "description": "Free credits for AI tokens, GPUs and Agentic tools",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.aicredits.space/",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Aikido",
         "description": "We burned 11.7B tokens to find the best cyber AI model",
         "category": "Blockchain",
@@ -16285,6 +16355,16 @@
         "cors": "unknown",
         "url": "https://true-tarot.com/",
         "discovered_at": "2026-10-06"
+    },
+    {
+        "name": "Trustmebrocertificateauthority",
+        "description": "Is your son an open source AI hacker?",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Tryreader",
@@ -59286,6 +59366,16 @@
         "discovered_at": "2026-08-31"
     },
     {
+        "name": "Dazzle-lang",
+        "description": "Show HN: Dazzle – A safe programming language with more aliasing than Rust",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dazzle-lang.github.io/",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "DDProperty Scraper &#124; Fast & Reliable &#124; $20 / mo",
         "description": "Extracts detailed real estate listings in Thailand from any search URL, handling pagination automatically. Gathers prices, addresses, agent info, and photos The DDProperty scraper works fast and...",
         "category": "Development",
@@ -60873,6 +60963,16 @@
         "cors": "unknown",
         "url": "https://apify.com/parseforge/faa-aircraft-registry-scraper",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Fableflight",
+        "description": "A decent flight SIM vibe coded in Rust. All platforms are supported",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fableflight.vercel.app/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Fablesofafailedfounder",
@@ -91919,6 +92019,16 @@
         "discovered_at": "2026-10-06"
     },
     {
+        "name": "Headstart",
+        "description": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://headstart.decoupled.cam/announcement/",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Ikandy",
         "description": "Show HN: Music Visualizer|New MilkDrop engine and various types of reactive art",
         "category": "Entertainment",
@@ -92005,6 +92115,16 @@
         "cors": "unknown",
         "url": "https://kinorogames.itch.io/circix-rewired",
         "discovered_at": "2026-10-21"
+    },
+    {
+        "name": "Launcher",
+        "description": "Epic Games Launcher in Rust: 30x faster, MacOS and Linux included",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://launcher.epicgames.com/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Letterphile",
@@ -105773,6 +105893,16 @@
         "discovered_at": "2026-08-26"
     },
     {
+        "name": "Car-forum",
+        "description": "Show HN: Car-Forum – everyday car owner discussion forum (open-source)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://car-forum.hesamian.com",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Cardneuro",
         "description": "Would you use an app that picks your best card based on where you're?",
         "category": "Other",
@@ -106323,6 +106453,16 @@
         "discovered_at": "2026-08-25"
     },
     {
+        "name": "Colorschemer",
+        "description": "Show HN: I built a desktop app for creating and exporting color systems",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://colorschemer.com/app",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Colossee",
         "description": "Show HN: Timestamp and provenance records for AI-assisted creative work",
         "category": "Other",
@@ -106421,6 +106561,16 @@
         "cors": "unknown",
         "url": "https://conceptz.medium.com/the-app-with-no-backend-how-i-built-a-premium-e-reader-for-0-month-fa8680aef936",
         "discovered_at": "2026-06-10"
+    },
+    {
+        "name": "Conductor-oss",
+        "description": "KetZero is a 4-qubit, 4-classical-bit quantum computer simulator written in Rust",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://conductor-oss.github.io/ketzero/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Connai",
@@ -107373,6 +107523,16 @@
         "discovered_at": "2026-11-09"
     },
     {
+        "name": "Detourssh",
+        "description": "Show HN: Detour – Free open-source SSH/SFTP client for Teams",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://detourssh.com/",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Devbar",
         "description": "Show HN: Devbar – Point at what to change. Leave a comment. Your agent ships it",
         "category": "Other",
@@ -108251,6 +108411,16 @@
         "cors": "unknown",
         "url": "https://en.landingfymax.com.br/artificial-intelligence/llama-4-meta-open-source-sovereignty-2026",
         "discovered_at": "2026-04-26"
+    },
+    {
+        "name": "En",
+        "description": "Show HN: 3D sun exposure simulation for the Netherlands",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://en.zonneuren.nl/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Enclave",
@@ -111063,6 +111233,16 @@
         "discovered_at": "2026-04-18"
     },
     {
+        "name": "Ibex",
+        "description": "Ibex – JIT-less TypeScript VM for pairing w Rust",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ibex.expo.dev/",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Ibexlang",
         "description": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
         "category": "Other",
@@ -111121,6 +111301,16 @@
         "cors": "unknown",
         "url": "https://idealab.ai/",
         "discovered_at": "2026-10-21"
+    },
+    {
+        "name": "Idiallo",
+        "description": "Are we ever gonna have open source AI?",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://idiallo.com/byte-size/where-is-open-source-ai",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Idontuselinkedin",
@@ -112781,6 +112971,16 @@
         "cors": "unknown",
         "url": "https://www.literallyeveryfont.com/",
         "discovered_at": "2026-10-27"
+    },
+    {
+        "name": "Literati",
+        "description": "A free IDE for writing LaTeX live",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://literati.ai/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Livoni",
@@ -114753,6 +114953,16 @@
         "discovered_at": "2026-12-10"
     },
     {
+        "name": "Nobbly",
+        "description": "Show HN: I built a better search for used mountain bikes on eBay UK",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nobbly.uk",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Nodepick",
         "description": "Show HN: Global Compute, you pick. One API",
         "category": "Other",
@@ -114891,6 +115101,16 @@
         "cors": "unknown",
         "url": "https://nradiobox.com/",
         "discovered_at": "2026-08-19"
+    },
+    {
+        "name": "Nsa",
+        "description": "Show HN: CTL, ACL for private P2P meshes",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nsa.tech",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Numa",
@@ -115951,6 +116171,16 @@
         "cors": "unknown",
         "url": "https://patchclock.com/",
         "discovered_at": "2026-10-30"
+    },
+    {
+        "name": "Patched",
+        "description": "Patched – free, open-source Mac app updater, Homebrew, Sparkle, Electron",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://patched.im/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Patchwave",
@@ -117681,6 +117911,16 @@
         "cors": "unknown",
         "url": "https://research.navigara.com/research/Navigara-Performance-Report-Q2-2026.pdf",
         "discovered_at": "2026-09-11"
+    },
+    {
+        "name": "Research",
+        "description": "Show HN: A 2.4M lipsync model that runs in the browser",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://research.callable.com.ai/lipsync/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Resourcedeck",
@@ -120783,6 +121023,16 @@
         "discovered_at": "2026-10-17"
     },
     {
+        "name": "Thebugdojo",
+        "description": "Show HN: BugDojo – Debug broken apps against real tests, starting with react",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://thebugdojo.com",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "Thecompany",
         "description": "Show HN: MoneyCo – A coding agent built for accounting",
         "category": "Other",
@@ -120921,6 +121171,16 @@
         "cors": "unknown",
         "url": "https://thinker.sh/how-it-works",
         "discovered_at": "2026-11-07"
+    },
+    {
+        "name": "Thinkingmachines",
+        "description": "Tinker Serving: Public Beta – Thinking Machines Lab",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://thinkingmachines.ai/news/tinker-serving/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Thisiscoco",
@@ -121991,6 +122251,16 @@
         "cors": "unknown",
         "url": "https://www.utkarshapoorva.com/writing/meta-llama-trap/",
         "discovered_at": "2026-05-02"
+    },
+    {
+        "name": "Utmostinterest",
+        "description": "Show HN: I built a search engine for the best writing on any subject",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.utmostinterest.com/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Vaava",
@@ -123161,6 +123431,16 @@
         "cors": "unknown",
         "url": "https://zegrapher.com/en/",
         "discovered_at": "2026-10-22"
+    },
+    {
+        "name": "Zen-garden",
+        "description": "Show HN: Zen Garden – Take a calming break and create your own Zen garden",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://zen-garden.app/",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Zerofs",
@@ -133323,6 +133603,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Xaido",
+        "description": "Aligner: Free, local-first agentic task coordination.",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://xaido.com/aligner",
+        "discovered_at": "2026-12-11"
+    },
+    {
         "name": "XNXX Video Downloader 🎥",
         "description": "A powerful and efficient Actor for downloading videos from XNXX.com. Extract high-quality video content, metadata, and direct download links with ease. Perfect for content archiving and media...",
         "category": "Productivity",
@@ -140689,6 +140979,16 @@
         "cors": "unknown",
         "url": "https://miguel07code.dev/writing/hyperframes",
         "discovered_at": "2026-04-26"
+    },
+    {
+        "name": "Monid",
+        "description": "Show HN: Free social API for YouTube, TikTok and Reddit",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://monid.ai/lp/free-social-api",
+        "discovered_at": "2026-12-11"
     },
     {
         "name": "Mtshare",
