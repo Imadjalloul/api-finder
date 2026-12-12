@@ -16267,6 +16267,16 @@
         "discovered_at": "2026-05-22"
     },
     {
+        "name": "Somereading",
+        "description": "Show HN: SomeReading – Letterboxd for open-web writers",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://somereading.com/",
+        "discovered_at": "2026-12-12"
+    },
+    {
         "name": "Stagewhisper",
         "description": "Show HN: BYO AI free notetaking with optional screen reading for OpenClaw/hermes",
         "category": "Books",
@@ -92745,6 +92755,16 @@
         "discovered_at": "2026-10-15"
     },
     {
+        "name": "Sachoapp",
+        "description": "Show HN: Sacho – Automatic Musical Recording and Notation",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.sachoapp.com/",
+        "discovered_at": "2026-12-12"
+    },
+    {
         "name": "Scoragora",
         "description": "Show HN: I revived Scoragora, a World Cup prediction game",
         "category": "Entertainment",
@@ -99791,6 +99811,16 @@
         "cors": "unknown",
         "url": "https://www.usedragonfly.xyz",
         "discovered_at": "2026-09-23"
+    },
+    {
+        "name": "Veeragoni",
+        "description": "Show HN: Hacker News Power Tools",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://veeragoni.github.io/hackernews-powertools/",
+        "discovered_at": "2026-12-12"
     },
     {
         "name": "Wordfence",
@@ -108303,6 +108333,16 @@
         "discovered_at": "2026-09-14"
     },
     {
+        "name": "Ekky",
+        "description": "Only Rust, Go, and C++ Will Survive. Burn the Rest",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ekky.dev/app/medium/",
+        "discovered_at": "2026-12-12"
+    },
+    {
         "name": "Electrek",
         "description": "West Coast Customs Turns a Tesla Model 3 into a 1955 Chevy Bel Air",
         "category": "Other",
@@ -111221,6 +111261,16 @@
         "cors": "unknown",
         "url": "https://hyprmac.app/",
         "discovered_at": "2026-11-21"
+    },
+    {
+        "name": "Hzqtc",
+        "description": "Show HN: Turning an old iPad into an always-on wall dashboard",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+        "discovered_at": "2026-12-12"
     },
     {
         "name": "Ibanforge",
@@ -116933,6 +116983,16 @@
         "discovered_at": "2026-09-27"
     },
     {
+        "name": "Producertube",
+        "description": "Show HN: My experiment in adapting HackerTube's model to other fields",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://producertube.org/",
+        "discovered_at": "2026-12-12"
+    },
+    {
         "name": "Progressiverobot",
         "description": "AIs Fail to Reliably Detect AIs in Reverse Turing Tests",
         "category": "Other",
@@ -117591,6 +117651,16 @@
         "cors": "unknown",
         "url": "https://rdio-docs.vercel.app",
         "discovered_at": "2026-08-15"
+    },
+    {
+        "name": "Rdui",
+        "description": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rdui.app",
+        "discovered_at": "2026-12-12"
     },
     {
         "name": "Rdw",
@@ -120371,6 +120441,16 @@
         "cors": "unknown",
         "url": "https://subdomains.jsmon.sh",
         "discovered_at": "2026-09-11"
+    },
+    {
+        "name": "Subjourney",
+        "description": "Show HN: Subjourney – Simulated users test your complex web app",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.subjourney.com/",
+        "discovered_at": "2026-12-12"
     },
     {
         "name": "Submarius",
@@ -138643,6 +138723,16 @@
         "discovered_at": "2026-11-01"
     },
     {
+        "name": "Kennelbench",
+        "description": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.kennelbench.pet/",
+        "discovered_at": "2026-12-12"
+    },
+    {
         "name": "Kittine",
         "description": "Kittine, a custom language for Rust-powered web apps",
         "category": "Text & Language",
@@ -140879,6 +140969,16 @@
         "cors": "unknown",
         "url": "https://listen.sonoday.com",
         "discovered_at": "2026-07-04"
+    },
+    {
+        "name": "Listenjar",
+        "description": "Show HN: Listenjar, an open-source podcast app that also plays YouTube",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://listenjar.com/",
+        "discovered_at": "2026-12-12"
     },
     {
         "name": "Listennotes",
