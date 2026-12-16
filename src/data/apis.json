@@ -900,6 +900,16 @@
         "discovered_at": "2026-05-26"
     },
     {
+        "name": "Alpha",
+        "description": "AI Potluck's Alpha: Open-Source AI Assistant",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://alpha.aipotluck.org",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Alyph",
         "description": "Show HN: Alyph, a manual transmission for LLM context",
         "category": "AI & Machine Learning",
@@ -3077,6 +3087,16 @@
         "discovered_at": "2026-06-09"
     },
     {
+        "name": "Dw",
+        "description": "South Korea introduces free native AI chatbots",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Dxmax",
         "description": "Show HN: Demand Intelligence and AI Design",
         "category": "AI & Machine Learning",
@@ -3387,6 +3407,16 @@
         "discovered_at": "2026-12-02"
     },
     {
+        "name": "Fightforthefuture",
+        "description": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.fightforthefuture.org/actions/trace-act",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Find-best-job",
         "description": "I let an AI agent run my job search: the real numbers, including the LLM bill",
         "category": "AI & Machine Learning",
@@ -3425,6 +3455,16 @@
         "cors": "unknown",
         "url": "https://firstlastword.substack.com/p/systems-not-sentences",
         "discovered_at": "2026-09-19"
+    },
+    {
+        "name": "Fivebooks",
+        "description": "Financial Times Award-Winning Books About Artificial Intelligence (2026)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fivebooks.com/best-books/ft-award-books-ai/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Fixture",
@@ -5052,6 +5092,16 @@
         "cors": "unknown",
         "url": "https://korben.info/en/rea-ai-agent-reverse-engineering-test.html",
         "discovered_at": "2026-10-15"
+    },
+    {
+        "name": "Koreajoongangdaily",
+        "description": "Korea launches free AI agents nationwide",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Kota",
@@ -8860,6 +8910,16 @@
         "discovered_at": "2026-12-02"
     },
     {
+        "name": "Swfactory",
+        "description": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://swfactory.org/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Swiftime",
         "description": "Show HN: Swiftime - time tracking you can talk to, with an API for AI agents",
         "category": "AI & Machine Learning",
@@ -9817,6 +9877,16 @@
         "cors": "unknown",
         "url": "https://veil-api.com/",
         "discovered_at": "2026-04-08"
+    },
+    {
+        "name": "Vektormemory",
+        "description": "Free Open-Source Tools for Managing Your AI Stack and Database",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Venturebeat",
@@ -14599,6 +14669,16 @@
         "discovered_at": "2026-08-23"
     },
     {
+        "name": "Mailauth-api",
+        "description": "Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge)",
+        "category": "Auth & Identity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mailauth-api.getlancreations.workers.dev",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Markojs-tutorial",
         "description": "Show HN: An interactive in-browser tutorial for MarkoJS V6 with solvable lessons",
         "category": "Auth & Identity",
@@ -16305,6 +16385,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://poetrydb.org"
+    },
+    {
+        "name": "Pond",
+        "description": "Show HN: Pond, A local-first library for everything you save online",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pond.raphaelsalaja.com",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Prop-line",
@@ -24519,6 +24609,16 @@
         "discovered_at": "2026-11-25"
     },
     {
+        "name": "Standincam",
+        "description": "Show HN: StandIn\" is a Mac app that loops you so you can step away from calls",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://standincam.com/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Stayinsight",
         "description": "Stay-in-sight – everything you need for email outbound – open-source",
         "category": "Communication",
@@ -24607,6 +24707,16 @@
         "cors": "unknown",
         "url": "https://tempo-checker.rami-dev.com/",
         "discovered_at": "2026-08-20"
+    },
+    {
+        "name": "Terno",
+        "description": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://terno.app/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Thelawin",
@@ -69197,6 +69307,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Proton",
+        "description": "Proton Launches open source Lumo Code zero knowledge coding agent",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://proton.me/blog/lumo-code-api",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Proxy Scraper",
         "description": "Free proxy scraper and checker. Search dozens of free proxy websites. Get list of 100% working public proxies in seconds. Automatically test proxies based on target URL and maximum timeout.",
         "category": "Development",
@@ -73774,6 +73894,16 @@
         "cors": "unknown",
         "url": "https://apify.com/motivational_nickel/universal-real-estate-extractor",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Universalcodemaker",
+        "description": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://universalcodemaker.com/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Unlimited Torrent Downloader",
@@ -93173,6 +93303,16 @@
         "url": "https://ghibliapi.vercel.app/"
     },
     {
+        "name": "Swingverse",
+        "description": "A free, web-based spiderman-style swing-through-city game",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://swingverse.app/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Synaptale",
         "description": "Show HN: What 180k words look like as a temporal knowledge graph (Oz series)",
         "category": "Entertainment",
@@ -93732,6 +93872,16 @@
         "cors": "unknown",
         "url": "https://developer.mastercard.com/devzone/api/portal/swagger/open-banking-connect-payment-initiation-service",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Oxwallet",
+        "description": "Zero-server crypto payments over SMS using URL fragments (open-source)",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://oxwallet.app/sms-pay",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Personalized Offers",
@@ -94905,6 +95055,16 @@
         "url": "https://countrylayer.com/"
     },
     {
+        "name": "Exifmate",
+        "description": "Show HN: ExifMate Mac app to put geolocation data in images",
+        "category": "Geocoding",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://exifmate.app/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Findme",
         "description": "Show HN: Find your location from the background noise of aircraft flying over",
         "category": "Geocoding",
@@ -95229,6 +95389,16 @@
         "discovered_at": "2026-11-08"
     },
     {
+        "name": "Fda",
+        "description": "First FDA Approval for Multi-Cancer Blood Test",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Flyingpenguin",
         "description": "OpenClaw isn't fooling me. I remember MS-DOS",
         "category": "Government & Health",
@@ -95346,6 +95516,16 @@
         "cors": "unknown",
         "url": "https://lookaal.dev/",
         "discovered_at": "2026-08-27"
+    },
+    {
+        "name": "Mddionline",
+        "description": "FDA Approves First Blood Test to Screen for Cancers at Once",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.mddionline.com/medical-device-markets/fda-approves-first-blood-test-to-screen-for-dozens-of-cancers-at-once",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Medicine",
@@ -99984,6 +100164,16 @@
         "discovered_at": "2026-05-03"
     },
     {
+        "name": "Spirali",
+        "description": "Apfmt: A Pretty Expressive Rust Formatter",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://spirali.github.io/blog/apfmt/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Sprinklz",
         "description": "Show HN: Hacker News with reduced priority for AI driven content",
         "category": "News",
@@ -103701,6 +103891,16 @@
         "cors": "unknown",
         "url": "https://aiworthusing.com/agent-index/text-me",
         "discovered_at": "2026-09-20"
+    },
+    {
+        "name": "Ajaychavda",
+        "description": "Go moves your stack. Rust makes you Box:pin and still overflows",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ajaychavda.com/blog/go-s-growable-stacks-vs-rust-s-box-pin",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Ajh",
@@ -109873,6 +110073,16 @@
         "discovered_at": "2026-09-23"
     },
     {
+        "name": "Fpgator",
+        "description": "Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fpgator.com",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Fraude",
         "description": "The AI-free site builder for genius founders",
         "category": "Other",
@@ -110101,6 +110311,16 @@
         "cors": "unknown",
         "url": "https://gaurav-singh.info/ink-signal/",
         "discovered_at": "2026-09-18"
+    },
+    {
+        "name": "Gemini",
+        "description": "Computer use in the Gemini app for Mac for free",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://gemini.google/release-notes/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Gemini-speedrun",
@@ -110861,6 +111081,16 @@
         "cors": "unknown",
         "url": "https://grasmere.app/",
         "discovered_at": "2026-11-27"
+    },
+    {
+        "name": "Graview",
+        "description": "Show HN: Graview – a context-graph dev kit for agents to build on, with a view",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://graview.dev/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Greenwedge",
@@ -113063,6 +113293,16 @@
         "discovered_at": "2026-07-16"
     },
     {
+        "name": "Labs",
+        "description": "Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://labs.xbox.com/xbox-pc-app/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Lakyus",
         "description": "Show HN: Launch and Run Companies on Autopilot",
         "category": "Other",
@@ -113871,6 +114111,16 @@
         "cors": "unknown",
         "url": "https://managoat.com/oss-launch",
         "discovered_at": "2026-09-02"
+    },
+    {
+        "name": "Mango",
+        "description": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mango.keivalya.com/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Manual",
@@ -117283,6 +117533,16 @@
         "discovered_at": "2026-11-27"
     },
     {
+        "name": "Ppindex",
+        "description": "Show HN: Real DeepSeek V4.1 Flash API costs for coding agents (cache + ZDR)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ppindex.dev/en/models/deepseek-v4-1-flash-1214/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Prasadpatil25",
         "description": "Show HN: Mindspark",
         "category": "Other",
@@ -117563,6 +117823,16 @@
         "discovered_at": "2026-11-25"
     },
     {
+        "name": "Proxier",
+        "description": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://proxier.com/benchmarks/open-scraping",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Ptecorepractice",
         "description": "PTEcorepractice – Free PTE Core Practice Platform for Canada PR Applicants",
         "category": "Other",
@@ -117801,6 +118071,16 @@
         "cors": "unknown",
         "url": "https://pyxle.dev",
         "discovered_at": "2026-08-26"
+    },
+    {
+        "name": "Qawolf",
+        "description": "Mac for every test: How we built macOS app testing",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.qawolf.com/blog/how-we-built-macos-app-testing",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Qed",
@@ -119541,6 +119821,16 @@
         "cors": "unknown",
         "url": "https://www.sfgate.com/local/article/open-ai-anthropic-ruining-sf-22404657.php?link_source=ta_first_comment&taid=6a91be8eb9a1130001896fd8&fbclid=IwY2xjawT_Fs1wZG9mA2V4dG4DYWVtAjExAHNydGMGYXBwX2lkDzQwOTk2MjYyMzA4NTYwOQABHvfPHyGSByYNR7Cmkzc-oVqd31kuJy3YUIMwJB5LlB84Hi71zSB_6e5NVbld_aem_L8Ysu4gjQinZHOeaZObNKA",
         "discovered_at": "2026-08-29"
+    },
+    {
+        "name": "Sfo",
+        "description": "Show HN: A live 3D model of SFO with real planes and trains",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sfo.airports3d.com",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Sh",
@@ -141679,6 +141969,16 @@
         "cors": "unknown",
         "url": "https://miguel07code.dev/writing/hyperframes",
         "discovered_at": "2026-04-26"
+    },
+    {
+        "name": "Minividcut",
+        "description": "Free AI Video Editor for Mac, Linux and Windows: MiniVidCut",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://minividcut.vercel.app/blog/minividcut-macos-linux/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Monid",
