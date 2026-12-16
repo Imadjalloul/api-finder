@@ -15242,6 +15242,16 @@
         "discovered_at": "2026-09-22"
     },
     {
+        "name": "Goldfish",
+        "description": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://goldfish.getalby.com/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Inference",
         "description": "Free 100M AI tokens for Kimi and MiniMax models",
         "category": "Blockchain",
@@ -72206,6 +72216,16 @@
         "discovered_at": "2026-12-14"
     },
     {
+        "name": "Tapirscan",
+        "description": "Show HN: A next generation open source barcode/QR scanner – tapirscan",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tapirscan.dev/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Target Product Details Scraper",
         "description": "The Target.com Product Details Scraper extracts detailed product data from Target.com, including title, brand, price, rating, image URLs, etc., by providing product details page urls.",
         "category": "Development",
@@ -108773,6 +108793,16 @@
         "discovered_at": "2026-03-07"
     },
     {
+        "name": "Eatfooze",
+        "description": "Show HN: Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.eatfooze.com/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Eatmydata",
         "description": "Show HN: Eatmydata.ai – Local-First Question-to-SQL-to-Dashboard AI",
         "category": "Other",
@@ -110431,6 +110461,16 @@
         "cors": "unknown",
         "url": "https://getairdash.com",
         "discovered_at": "2026-11-14"
+    },
+    {
+        "name": "Getairglide",
+        "description": "Airglide, an open-source desktop assistant",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://getairglide.pages.dev/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Getaivo",
@@ -113303,6 +113343,16 @@
         "discovered_at": "2026-12-16"
     },
     {
+        "name": "Lagniappe",
+        "description": "I love App Engine, even still",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://lagniappe.site/public/why-app-engine",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Lakyus",
         "description": "Show HN: Launch and Run Companies on Autopilot",
         "category": "Other",
@@ -114011,6 +114061,16 @@
         "cors": "unknown",
         "url": "https://magaornot.ai",
         "discovered_at": "2026-03-23"
+    },
+    {
+        "name": "Magicmtn",
+        "description": "Easily run coding agents inside Apple Container VMs",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://magicmtn.ai/docs/open-source/guides/modal-apple-container/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Magicpatterns",
@@ -114841,6 +114901,16 @@
         "cors": "unknown",
         "url": "https://mlpatron.com",
         "discovered_at": "2026-03-30"
+    },
+    {
+        "name": "Mlq",
+        "description": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Mltraining",
@@ -117003,6 +117073,16 @@
         "discovered_at": "2026-06-11"
     },
     {
+        "name": "Pebblestonecms",
+        "description": "Show HN: Pebblestone – Spreadsheet UI, REST API, and MCP Server over Your Own DB",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pebblestonecms.com",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Pedantic",
         "description": "Show HN: Pedantic.run – Lint PromQL Queries",
         "category": "Other",
@@ -117833,6 +117913,16 @@
         "discovered_at": "2026-12-16"
     },
     {
+        "name": "Psk-intellect",
+        "description": "Show HN: Stand-In TV – Dev and QA Tool for Apple TV",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://psk-intellect.com/standintv/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Ptecorepractice",
         "description": "PTEcorepractice – Free PTE Core Practice Platform for Canada PR Applicants",
         "category": "Other",
@@ -118553,6 +118643,16 @@
         "discovered_at": "2026-09-15"
     },
     {
+        "name": "Relayhttp",
+        "description": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://relayhttp.com",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Remotejobs",
         "description": "Show HN: Remote Job Board",
         "category": "Other",
@@ -119021,6 +119121,16 @@
         "cors": "unknown",
         "url": "https://www.rondb.com/post/the-process-to-reach-100m-key-lookups-per-second-with-rest-api-and-python-clients",
         "discovered_at": "2026-09-15"
+    },
+    {
+        "name": "Rotarycam",
+        "description": "Tapping CNC Step Pulses at 10 KHz for Macro-Free Plasma Height Control",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rotarycam.app/blog/active-corner-and-small-hole-tracking-in-hardware-thc/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Roughform",
@@ -123531,6 +123641,16 @@
         "cors": "unknown",
         "url": "https://waffuru.ai/products/pantry",
         "discovered_at": "2026-11-21"
+    },
+    {
+        "name": "Wagehourengine",
+        "description": "Show HN: WageHourEngine – No-signup US pre-payroll audit sandbox and API",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wagehourengine.com",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Waggle",
@@ -141671,6 +141791,16 @@
         "discovered_at": "2026-08-14"
     },
     {
+        "name": "Helio",
+        "description": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://helio.mihaicristian.dev/",
+        "discovered_at": "2026-12-16"
+    },
+    {
         "name": "Heyaio",
         "description": "Show HN: Hey Aio – Video Editing Assistant You Can Talk To",
         "category": "Video & Media",
@@ -142856,6 +142986,16 @@
         "cors": "unknown",
         "url": "https://literadar.com",
         "discovered_at": "2026-07-23"
+    },
+    {
+        "name": "Murmuration",
+        "description": "Show HN: Starling murmuration simulator that follows your local time and weather",
+        "category": "Weather",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://murmuration.watch/",
+        "discovered_at": "2026-12-16"
     },
     {
         "name": "Nickleenders",
