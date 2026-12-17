@@ -1480,6 +1480,16 @@
         "discovered_at": "2026-09-29"
     },
     {
+        "name": "Atacama",
+        "description": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://atacama.sh/app",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Athletedata",
         "description": "Show HN: AthleteData – AI coach for endurance athletes that messages you first",
         "category": "AI & Machine Learning",
@@ -1658,6 +1668,16 @@
         "cors": "unknown",
         "url": "https://bettercallclaude.it/",
         "discovered_at": "2026-05-28"
+    },
+    {
+        "name": "Betterhumanizer",
+        "description": "Show HN: Better Humanizer – a free AI text humanizer that keeps citations",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://betterhumanizer.ai/",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Bindago",
@@ -3627,6 +3647,16 @@
         "discovered_at": "2026-09-30"
     },
     {
+        "name": "Freeainexus",
+        "description": "I got tired of \"free\" AI sites asking for money, so I made my own true list",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://freeainexus.com",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Freeaipromptgen",
         "description": "Show HN: Free AI Prompt Gen – A local-first, open-source prompt engineering tool",
         "category": "AI & Machine Learning",
@@ -4343,6 +4373,16 @@
         "cors": "unknown",
         "url": "https://heysquint.com/",
         "discovered_at": "2026-09-28"
+    },
+    {
+        "name": "Heytracy",
+        "description": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://heytracy.dev/",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Hideandseek",
@@ -7092,6 +7132,16 @@
         "discovered_at": "2026-07-14"
     },
     {
+        "name": "Pocketcontext",
+        "description": "Show HN: PocketContext – Open-source board that wakes AI agents via webhook",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.pocketcontext.com/demo/",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Point",
         "description": "The AI bioweapon risk isn't jailbreaks",
         "category": "AI & Machine Learning",
@@ -9607,6 +9657,16 @@
         "cors": "unknown",
         "url": "https://trytet.com",
         "discovered_at": "2026-04-03"
+    },
+    {
+        "name": "Trytex",
+        "description": "AI free tier will be abused. Here's what we did about it",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://trytex.ai/blog/free-credit-is-cash",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Twigg",
@@ -95191,6 +95251,16 @@
         "url": "https://opencagedata.com/api"
     },
     {
+        "name": "Playmutuals",
+        "description": "Show HN: Every country picks a best friend daily. It ends when the world is one",
+        "category": "Geocoding",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://playmutuals.pages.dev/",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Regression analysis api",
         "description": "This data processing api uses regression analysis to allow you to find out which contributing variables have the most effect on an outcome. For example does buyer location or price most effect sales ?",
         "category": "Geocoding",
@@ -99097,6 +99167,16 @@
         "cors": "unknown",
         "url": "https://aibriefs.news",
         "discovered_at": "2026-09-06"
+    },
+    {
+        "name": "Aippt",
+        "description": "Show HN: Browser-only PPTX compressor – benchmarked on 20 runs, data public",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aippt.org/compress-ppt",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Allthingsbanana",
@@ -107013,6 +107093,16 @@
         "discovered_at": "2026-07-22"
     },
     {
+        "name": "Collectivvsa",
+        "description": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://collectivvsa.com/",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Colorclip",
         "description": "Show HN: A <1MB free color picker that lives in your menu bar",
         "category": "Other",
@@ -107441,6 +107531,16 @@
         "cors": "unknown",
         "url": "https://www.creativebloq.com/design/fonts-typography/type-designers-have-created-a-free-font-that-poisons-ai",
         "discovered_at": "2026-08-02"
+    },
+    {
+        "name": "Credroster",
+        "description": "Show HN: Credroster – Self hosted governance solution for secrets",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://credroster.io/",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Credwork",
@@ -108781,6 +108881,16 @@
         "cors": "unknown",
         "url": "https://earlybell.app",
         "discovered_at": "2026-04-28"
+    },
+    {
+        "name": "Easelbrowser",
+        "description": "Show HN: Easel – An open-source browser where every page lives on a canvas",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://easelbrowser.netlify.app",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Easemonitor",
@@ -113273,6 +113383,16 @@
         "discovered_at": "2026-04-21"
     },
     {
+        "name": "Kycle",
+        "description": "Show HN: Kycle, a free and open-source window switcher for macOS",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kycle.app/",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Kyivpost",
         "description": "Rest in Peace – Or Live in Peace",
         "category": "Other",
@@ -116883,6 +117003,16 @@
         "discovered_at": "2026-04-01"
     },
     {
+        "name": "Parfumtracker",
+        "description": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://parfumtracker.app/en",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Parseapi",
         "description": "Turn a folder of PDFs into a live JSON API",
         "category": "Other",
@@ -117511,6 +117641,16 @@
         "cors": "unknown",
         "url": "https://pogosh.com/try",
         "discovered_at": "2026-12-08"
+    },
+    {
+        "name": "Pokekid",
+        "description": "Show HN: I made a Pokémon page for my seven-year-old",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pokekid.eu",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Policygen",
@@ -118541,6 +118681,16 @@
         "cors": "unknown",
         "url": "https://reassign.app",
         "discovered_at": "2026-05-28"
+    },
+    {
+        "name": "Rebrab",
+        "description": "Show HN: Rebrab – A free, open-source menu bar manager for Mac",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rebrab.app/",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Rebyte",
@@ -121333,6 +121483,16 @@
         "discovered_at": "2026-12-14"
     },
     {
+        "name": "Sucree",
+        "description": "Sucree – A free platform for actionable help, not just advice",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sucree.app/",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Sudoreport",
         "description": "Show HN: SudoReport – best tech aggregator edited by AI",
         "category": "Other",
@@ -122793,6 +122953,16 @@
         "discovered_at": "2026-07-01"
     },
     {
+        "name": "Trymystartup",
+        "description": "Show HN: Reviews of your startup unlock when you write one for another founder",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://trymystartup.com",
+        "discovered_at": "2026-12-17"
+    },
+    {
         "name": "Trytofu",
         "description": "Show HN: Tofu – let your agent deploy full-stack apps",
         "category": "Other",
@@ -124081,6 +124251,16 @@
         "cors": "unknown",
         "url": "https://wirespan.app/?r=hnn",
         "discovered_at": "2026-08-26"
+    },
+    {
+        "name": "Wisdomtable",
+        "description": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wisdomtable.ai/",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Withbeaker",
@@ -130214,6 +130394,16 @@
         "cors": "unknown",
         "url": "https://www.kanbots.dev/",
         "discovered_at": "2026-05-23"
+    },
+    {
+        "name": "Karea",
+        "description": "Show HN: My coding agents launch from tasks with full context (no signup)",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://karea.app",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Kawasaki Parts Catalog",
@@ -141411,6 +141601,16 @@
         "cors": "unknown",
         "url": "https://audioenhancer.io",
         "discovered_at": "2026-11-04"
+    },
+    {
+        "name": "Audiophile",
+        "description": "Show HN: Audiophile.fm – Listen to internet radio in FLAC",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://audiophile.fm",
+        "discovered_at": "2026-12-17"
     },
     {
         "name": "Audioreality",
