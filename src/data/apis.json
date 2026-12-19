@@ -2987,6 +2987,16 @@
         "discovered_at": "2026-06-20"
     },
     {
+        "name": "Dmnk",
+        "description": "FerrisLM – Run a local LLM in the browser (open source)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dmnk.co/ferrislm/app/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Docmaker",
         "description": "DocMaker AI – Free AI Document Generator, PDF Maker and Online Editor",
         "category": "AI & Machine Learning",
@@ -3637,6 +3647,16 @@
         "discovered_at": "2026-05-05"
     },
     {
+        "name": "Forge-independent",
+        "description": "Show HN: I created an automated AI builder that updates itself",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://forge-independent.netly.workers.dev/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Forklane",
         "description": "Forklane AI – Public Beta Launch",
         "category": "AI & Machine Learning",
@@ -4075,6 +4095,16 @@
         "cors": "unknown",
         "url": "https://gigiac.com/",
         "discovered_at": "2026-05-20"
+    },
+    {
+        "name": "Git",
+        "description": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Gizmodo",
@@ -14106,6 +14136,16 @@
         "discovered_at": "2026-07-22"
     },
     {
+        "name": "Playcateno",
+        "description": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://playcateno.com/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Puppet",
         "description": "Our Approach to Responsible Agentic Development in Open Source",
         "category": "Animals",
@@ -14550,6 +14590,16 @@
         "cors": "unknown",
         "url": "https://asimovaddendum.substack.com/p/why-open-source-matters-for-ai",
         "discovered_at": "2026-08-16"
+    },
+    {
+        "name": "Assortedfantasy",
+        "description": "Show HN: An animated shoelace knot checker",
+        "category": "Auth & Identity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://assortedfantasy.github.io/knot-check/",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Auth0",
@@ -16755,6 +16805,16 @@
         "cors": "unknown",
         "url": "https://tryreader.app/",
         "discovered_at": "2026-07-30"
+    },
+    {
+        "name": "Typerion",
+        "description": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://typerion.dev",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Ubik",
@@ -23060,6 +23120,16 @@
         "cors": "unknown",
         "url": "https://www.smplogs.com",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "So",
+        "description": "Show HN: An offline AI archive that fits into your storage space",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://so.verne.sh/",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Support",
@@ -51057,6 +51127,16 @@
         "discovered_at": "2026-05-13"
     },
     {
+        "name": "Vortexzero",
+        "description": "Show HN: Free launch-stack apps for agents (status, analytics, chat, docs)",
+        "category": "Data & Analytics",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vortexzero.com/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Vrbo",
         "description": "Search for properties and collect reviews with Vrbo.com. It's fast and costs little!",
         "category": "Data & Analytics",
@@ -72456,6 +72536,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Telosplatforms",
+        "description": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://telosplatforms.com/products/distribution-factory",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Temu Products Scraper",
         "description": "Scrapes product listings from Temu based on search keywords. Returns detailed data including title, price, discount, rating, sales, images, and product links. Ideal for price tracking, product...",
         "category": "Development",
@@ -87222,6 +87312,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Stockgone",
+        "description": "Show HN: I built a tool to help Shopify stores sell slow-moving inventory",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://stockgone.app/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Store",
         "description": "Show HN: Offline AI dev assistant (no API, runs locally)",
         "category": "E-Commerce",
@@ -90919,6 +91019,16 @@
         "cors": "unknown",
         "url": "https://planetofthepaul.github.io/StoryTrainer/",
         "discovered_at": "2026-03-24"
+    },
+    {
+        "name": "Playoctet",
+        "description": "Show HN: Octet – a daily quiz where each of the eight rounds works differently",
+        "category": "Education",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://playoctet.com/",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Prepd",
@@ -103623,6 +103733,16 @@
         "discovered_at": "2026-08-27"
     },
     {
+        "name": "Abc",
+        "description": "Onslaught of cyber attacks across Australia and the rest of the world",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Abigail",
         "description": "I made a research test suite for analysis of software metrics overtime",
         "category": "Other",
@@ -106971,6 +107091,16 @@
         "cors": "unknown",
         "url": "https://citysignalai.com/developers",
         "discovered_at": "2026-12-08"
+    },
+    {
+        "name": "Clackinator",
+        "description": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://clackinator.explosion.fun/",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Claktor",
@@ -111263,6 +111393,16 @@
         "discovered_at": "2026-08-28"
     },
     {
+        "name": "Go-foresee",
+        "description": "Show HN: AutoInsuranceBench – 22% score from Muse, Instinct, Hark",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://go-foresee.com/blog/autoinsurancebench",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Goldberg",
         "description": "Initial Results from the EUV Engineering Test Stand(2001) [pdf]",
         "category": "Other",
@@ -115043,6 +115183,16 @@
         "discovered_at": "2026-10-18"
     },
     {
+        "name": "Metarank",
+        "description": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://metarank.co/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Metedata",
         "description": "My Best Mental Models I Use to Work with AI",
         "category": "Other",
@@ -117483,6 +117633,16 @@
         "discovered_at": "2026-09-09"
     },
     {
+        "name": "Penchan",
+        "description": "Mistral's Open-Weight Strategy: How Open Source Makes Money",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://penchan.co/en/market/ai/mistral/open-source-strategy/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Penligent",
         "description": "CVE-2026-98432: Linux TCP Use-After-Free Risk and Patch Validation",
         "category": "Other",
@@ -117631,6 +117791,16 @@
         "cors": "unknown",
         "url": "https://pianotry.com",
         "discovered_at": "2026-10-21"
+    },
+    {
+        "name": "Picockpit",
+        "description": "PiCockpit is ending their free tier Jan first",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Piecely",
@@ -119353,6 +119523,16 @@
         "discovered_at": "2026-05-18"
     },
     {
+        "name": "Rewindvm",
+        "description": "Show HN: Rewind – A deterministic VM finding bugs and replaying execution",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rewindvm.dev/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Rewire",
         "description": "Genomic Foundation Models in 2026: What Survives a Held-Out Test Set",
         "category": "Other",
@@ -120303,6 +120483,16 @@
         "discovered_at": "2026-09-01"
     },
     {
+        "name": "Serprex",
+        "description": "Show HN: Waxos",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://serprex.github.io/waxos/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Servicebeard",
         "description": "Show HN: ServiceBeard – Turn your support mailbox into an issue board",
         "category": "Other",
@@ -121083,6 +121273,16 @@
         "discovered_at": "2026-06-11"
     },
     {
+        "name": "Soundofsliver",
+        "description": "Show HN: Sound of Sliver VOL7 How fast can you name that tune",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://soundofsliver.com/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Sourceforge",
         "description": "Show HN: LbDMF – Distributed Multiplatform Framework – 1.3.6",
         "category": "Other",
@@ -121331,6 +121531,16 @@
         "cors": "unknown",
         "url": "https://spuddy.sh",
         "discovered_at": "2026-04-13"
+    },
+    {
+        "name": "Sqlite",
+        "description": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Srest",
@@ -122511,6 +122721,16 @@
         "cors": "unknown",
         "url": "https://www.therajoyapp.com",
         "discovered_at": "2026-07-02"
+    },
+    {
+        "name": "Thestandard",
+        "description": "Thailand to charge $13 entry fee",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Thetimes",
@@ -124543,6 +124763,16 @@
         "discovered_at": "2026-12-17"
     },
     {
+        "name": "Wisetom",
+        "description": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wisetom.com/practice/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Withbeaker",
         "description": "Is Python the best decision model?",
         "category": "Other",
@@ -126038,6 +126268,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://pixabay.com/api/docs/"
+    },
+    {
+        "name": "Pixelrouter",
+        "description": "Show HN: Pixel Router, one API for image and video models across 8 providers",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pixelrouter.ai",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Pixfinder",
@@ -140500,6 +140740,16 @@
         "discovered_at": "2026-06-15"
     },
     {
+        "name": "Sapphire-lang",
+        "description": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sapphire-lang.org/playground/",
+        "discovered_at": "2026-12-19"
+    },
+    {
         "name": "Scanread",
         "description": "Scanread.ai – Free OCR for images, PDFs, and handwriting in 100 languages",
         "category": "Text & Language",
@@ -143009,6 +143259,16 @@
         "cors": "unknown",
         "url": "https://swatcast.com/",
         "discovered_at": "2026-12-14"
+    },
+    {
+        "name": "Swmansion",
+        "description": "React Native Audio API – Developing Lock-Free Real Time C++ Audio Engine",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://swmansion.com/blog/react-native-audio-api-developing-lock-free-real-time-c-audio-engine-1/",
+        "discovered_at": "2026-12-19"
     },
     {
         "name": "Tahaygun",
