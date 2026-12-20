@@ -16419,6 +16419,16 @@
         "discovered_at": "2026-04-11"
     },
     {
+        "name": "Narioinc",
+        "description": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://narioinc.github.io/sentinel-v2/",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Nawc",
         "description": "Show HN: A notebook for prototyping with your agent",
         "category": "Books",
@@ -59056,6 +59066,16 @@
         "discovered_at": "2026-09-01"
     },
     {
+        "name": "Codrag-xi",
+        "description": "Show HN: CodeRAG – Ask questions about any GitHub repo with line citations",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://codrag-xi.vercel.app/",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "CoinGecko Crypto Intelligence",
         "description": "Extract real-time cryptocurrency market data from CoinGecko for 10,000+ coins. Get prices, market caps, volume, 24h/7d/30d changes, ATH/ATL, supply metrics, and historical charts. Access trending...",
         "category": "Development",
@@ -93593,6 +93613,16 @@
         "url": "https://ghibliapi.vercel.app/"
     },
     {
+        "name": "Superdupersays",
+        "description": "Show HN: Guess What AI's Think – Party Game",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://superdupersays.com/",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Swingverse",
         "description": "A free, web-based spiderman-style swing-through-city game",
         "category": "Entertainment",
@@ -93996,6 +94026,16 @@
         "cors": "unknown",
         "url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
         "discovered_at": "2026-12-05"
+    },
+    {
+        "name": "Emillindfors",
+        "description": "AP2 v0.2 (Agent Payments Protocol) in Rust",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://emillindfors.github.io/a2a-rs/news/ap2-v0-2/",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "ExchangeRate-API",
@@ -95887,6 +95927,16 @@
         "discovered_at": "2026-08-19"
     },
     {
+        "name": "Patient-companion-nu",
+        "description": "Show HN: A free tool that explains medical bills in plain English",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://patient-companion-nu.vercel.app/",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Politico",
         "description": "Trump pushes UN 'free speech' declaration in veiled attack on EU tech regulation",
         "category": "Government & Health",
@@ -97634,6 +97684,16 @@
         "discovered_at": "2026-10-11"
     },
     {
+        "name": "Aurumapp",
+        "description": "Show HN: Aurum a budgeting app that shows if you will make it to payday",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.aurumapp.org/payday-calculator",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Bbrouter",
         "description": "Show HN: BBRouter – Ben Eater's 8-bit computer, simulated on 3D breadboards",
         "category": "Maps & Transport",
@@ -98447,6 +98507,16 @@
         "cors": "unknown",
         "url": "https://uavradar.live/",
         "discovered_at": "2026-07-30"
+    },
+    {
+        "name": "Upi",
+        "description": "FAA whistleblower: AI air traffic management system endangers public",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "Uprouter",
@@ -103883,6 +103953,16 @@
         "discovered_at": "2026-08-08"
     },
     {
+        "name": "Adoptmyapp",
+        "description": "List your app for sale – free listing",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://adoptmyapp.com",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Ae2",
         "description": "Rust – What .boxed() costs you (and a tiny crate to avoid it)",
         "category": "Other",
@@ -106151,6 +106231,16 @@
         "cors": "unknown",
         "url": "https://blog.python.org/2026/12/abi3t/",
         "discovered_at": "2026-12-18"
+    },
+    {
+        "name": "Blog",
+        "description": "Crates.io: API changes for crate versions",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "Blogmaker",
@@ -114653,6 +114743,16 @@
         "discovered_at": "2026-12-16"
     },
     {
+        "name": "Manifold",
+        "description": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Manual",
         "description": "Show HN: How to become an Anti-founder, THE MANUAL",
         "category": "Other",
@@ -115451,6 +115551,16 @@
         "cors": "unknown",
         "url": "https://www.mobilityengineeringtech.com/component/content/article/55318-slates-modem-free-pickup-brings-privacy-back-to-driving",
         "discovered_at": "2026-06-03"
+    },
+    {
+        "name": "Model-b",
+        "description": "Agentcheck: Free checker for AI-agent-readable websites",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "Modeloop",
@@ -126062,6 +126172,16 @@
         "discovered_at": "2026-04-19"
     },
     {
+        "name": "Mariuz",
+        "description": "Firebird in Rust: a picture book on porting the Firebird engine to Rust",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mariuz.github.io/firebird-in-rust/",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Merybenavente",
         "description": "Proof of Capture: Apple Reference Image, but open source and using steganography",
         "category": "Photography",
@@ -126080,6 +126200,16 @@
         "cors": "unknown",
         "url": "https://mosaicora.io/tools/og-image-designer",
         "discovered_at": "2026-08-02"
+    },
+    {
+        "name": "Myenhancer",
+        "description": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://myenhancer.com",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "Narcis",
@@ -137484,6 +137614,16 @@
         "discovered_at": "2026-03-29"
     },
     {
+        "name": "Siteshield-check",
+        "description": "SiteShield: Free 19-point website security and AI visibility scanner",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
+        "discovered_at": "2026-12-20"
+    },
+    {
         "name": "Slack",
         "description": "From SSH to REST: A Security-Driven Modernization of Slack's EMR Data Pipelines",
         "category": "Security",
@@ -137960,6 +138100,16 @@
         "cors": "unknown",
         "url": "https://deploylist.com/",
         "discovered_at": "2026-10-07"
+    },
+    {
+        "name": "Diansou",
+        "description": "Show HN: DianSou – Open API and authenticity checker for 2.77M Telegram channels",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://diansou.org/en/check",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "Discord",
@@ -142739,6 +142889,16 @@
         "cors": "unknown",
         "url": "https://legato.gg/docs/getting-started",
         "discovered_at": "2026-05-28"
+    },
+    {
+        "name": "Linjal",
+        "description": "Show HN: Linjal – A vector drawing and animation editor in the browser",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://linjal.app/template/spectrum",
+        "discovered_at": "2026-12-20"
     },
     {
         "name": "Listen",
