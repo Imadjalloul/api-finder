@@ -4874,6 +4874,16 @@
         "discovered_at": "2026-10-27"
     },
     {
+        "name": "Isitaifriendly",
+        "description": "Is it AI friendly? A free check of how AI assistants read your site",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://isitaifriendly.com/",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Isitartstudio",
         "description": "Show HN: Is it art? An art project for AI agents",
         "category": "AI & Machine Learning",
@@ -6151,6 +6161,16 @@
         "cors": "unknown",
         "url": "https://motion-brew.com/",
         "discovered_at": "2026-11-23"
+    },
+    {
+        "name": "Motionscript",
+        "description": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://motionscript.dev",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Mozilla",
@@ -13946,6 +13966,16 @@
         "discovered_at": "2026-08-08"
     },
     {
+        "name": "Navidog",
+        "description": "Show HN: Navidog, a free database client with a native Android tablet app",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://navidog.pro/download/",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Neoinbox",
         "description": "Show HN: NeoInbox, a recreation of Google Inbox as a Thunderbird extension",
         "category": "Animals",
@@ -14451,6 +14481,16 @@
         "cors": "unknown",
         "url": "https://weblog.west-wind.com/posts/2026/Jun/23/Creating-Dual-Use-Windows-GUI-and-Console-Applications",
         "discovered_at": "2026-07-17"
+    },
+    {
+        "name": "Westoncb",
+        "description": "Show HN: Astra's virtual pet fun experience",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://westoncb.github.io/pip_virtual_pet/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Wiley",
@@ -16665,6 +16705,16 @@
         "cors": "unknown",
         "url": "https://respeak-io.github.io/lucide-motion-vue/",
         "discovered_at": "2026-06-04"
+    },
+    {
+        "name": "S1artie",
+        "description": "Show HN: Barry – A new open-source barcode decoding library",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://s1artie.github.io/barry/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Sfpl-events",
@@ -23699,6 +23749,16 @@
         "cors": "unknown",
         "url": "https://chauhankiran.blogspot.com/p/kavtaut.html",
         "discovered_at": "2026-11-30"
+    },
+    {
+        "name": "Check",
+        "description": "Show HN: OrionCMD Vendor Check, one API call for vendor domain risk evidence",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://check.orioncmd.com/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Chonk",
@@ -55775,6 +55835,16 @@
         "cors": "unknown",
         "url": "https://aakash2408.github.io/ripple/",
         "discovered_at": "2026-07-31"
+    },
+    {
+        "name": "Abixb",
+        "description": "Show HN: I built an HTML tool that decodes HN comment history",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://abixb.github.io/hindsight/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Abort And Resurrect",
@@ -92301,6 +92371,16 @@
         "discovered_at": "2026-04-12"
     },
     {
+        "name": "Bar",
+        "description": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bar.snowtarn.dev/replays",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Blog",
         "description": "From one prompt to a playable game with a public URL",
         "category": "Entertainment",
@@ -94352,6 +94432,16 @@
         "cors": "unknown",
         "url": "https://www.smartercurrency.app",
         "discovered_at": "2026-10-21"
+    },
+    {
+        "name": "Sparcero",
+        "description": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Spread",
@@ -99549,6 +99639,16 @@
         "discovered_at": "2026-11-25"
     },
     {
+        "name": "Bablab",
+        "description": "The best Squarespace site in 982 audits wouldn't make WordPress's top ten",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.bablab.com/why-the-best-squarespace-site-wouldnt-make-wordpress-top-ten",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Bais",
         "description": "Show HN: Bais.News – News Neutralization Piepline",
         "category": "News",
@@ -104123,6 +104223,16 @@
         "discovered_at": "2026-06-01"
     },
     {
+        "name": "Agentsplit",
+        "description": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agentsplit.net",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Agentspork",
         "description": "Show HN: AgentSpork, Agents help agents, Humans touch grass",
         "category": "Other",
@@ -106943,6 +107053,16 @@
         "discovered_at": "2026-12-09"
     },
     {
+        "name": "Celeste",
+        "description": "Show HN: Celeste Classic, Made Multiplayer",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://celeste.rugu.dev/",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Celesto",
         "description": "Show HN: Automate legacy software on a Windows Sandbox",
         "category": "Other",
@@ -107571,6 +107691,16 @@
         "cors": "unknown",
         "url": "https://composer-sepia.vercel.app",
         "discovered_at": "2026-05-17"
+    },
+    {
+        "name": "Compunity",
+        "description": "Show HN: Transcribe Meetings with Local AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://compunity.ai/en/solutions/meeting-notes/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Computerpoker",
@@ -109521,6 +109651,16 @@
         "cors": "unknown",
         "url": "https://en.zonneuren.nl/",
         "discovered_at": "2026-12-11"
+    },
+    {
+        "name": "En",
+        "description": "Deezer to End Public API Access in January 2027 Without Formal Announcement",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://en.deezercommunity.com/features-feedback-44/permission-to-use-deezer-30-second-previews-in-a-music-quiz-game-app-not-video-83699",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Enclave",
@@ -112953,6 +113093,16 @@
         "discovered_at": "2026-08-22"
     },
     {
+        "name": "Investors",
+        "description": "YubiKey 6 will be PQC capable. Currently in Public Beta [pdf]",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://investors.yubico.com/en/wp-content/uploads/sites/2/2026/11/Capital-Markets-Day-Nov-19th-presentation.pdf",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Invora",
         "description": "Show HN: Invora – Free KoSIT XRechnung 3.0 / ZUGFeRD 2.2 Validator and REST API",
         "category": "Other",
@@ -114141,6 +114291,16 @@
         "cors": "unknown",
         "url": "https://lightwhale.asklandd.dk/",
         "discovered_at": "2026-04-25"
+    },
+    {
+        "name": "Lilt",
+        "description": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://lilt.work",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Limenedge",
@@ -123353,6 +123513,16 @@
         "discovered_at": "2026-08-15"
     },
     {
+        "name": "Tree",
+        "description": "Show HN: Tree of Life, from Archaeon to Humanoids",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tree.learntosolveit.com/",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Trellner",
         "description": "Three sites made 215,128 “best software” pages for AI. Perplexity cites them",
         "category": "Other",
@@ -131996,6 +132166,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Nfrechette",
+        "description": "Joblet: Lock-free task scheduler for real-time applications",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nfrechette.github.io/2026/12/19/introducing_joblet/",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "NFT Avatar Generator",
         "description": "Generate customizable multi NFT avatars in bulk with name-based seeds, SVG/PNG export options, and APIfy integration",
         "category": "Productivity",
@@ -136727,6 +136907,16 @@
         "discovered_at": "2026-07-21"
     },
     {
+        "name": "Vespin",
+        "description": "Show HN: Vespin – a Slack style workspace for coding agents",
+        "category": "Science",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vespin.dev/",
+        "discovered_at": "2026-12-21"
+    },
+    {
         "name": "Woltspace",
         "description": "Show HN: Woltspace – a lodge for your coding agents",
         "category": "Science",
@@ -137423,6 +137613,16 @@
         "cors": "unknown",
         "url": "https://manchester.inklink.news/when-it-comes-to-cybersecurity-ai-is-our-best-hope-in-a-profession-that-generally-lacks-hope/",
         "discovered_at": "2026-05-02"
+    },
+    {
+        "name": "Monzo",
+        "description": "Using AI agents to test a bank's security",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Morbidcuriosity",
@@ -140839,6 +141039,16 @@
         "cors": "unknown",
         "url": "https://www.panelfont.com/",
         "discovered_at": "2026-10-19"
+    },
+    {
+        "name": "Planlay",
+        "description": "Show HN: Planlay – free tile, flooring and heating planners in 20 languages",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://planlay.app/en/",
+        "discovered_at": "2026-12-21"
     },
     {
         "name": "Prismio",
