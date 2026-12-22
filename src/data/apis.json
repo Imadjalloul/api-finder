@@ -1450,6 +1450,16 @@
         "discovered_at": "2026-11-21"
     },
     {
+        "name": "Art50-badge",
+        "description": "Show HN: Art. 50 Badge – free EU AI Act disclosure checker, hash-chained log",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://art50-badge.art50badge.workers.dev/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Arthur",
         "description": "AI Agent Guardrails: Pre-LLM and Post-LLM Best Practices",
         "category": "AI & Machine Learning",
@@ -5354,6 +5364,16 @@
         "discovered_at": "2026-08-24"
     },
     {
+        "name": "Ledger",
+        "description": "Show HN: Gladiator Bench, race two AI models on the same workflow test",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ledger.gladiatorbench.com/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Ledgi",
         "description": "Show HN: Ledgi: UK net worth tracker with a CLI for AI agents",
         "category": "AI & Machine Learning",
@@ -5622,6 +5642,16 @@
         "cors": "unknown",
         "url": "https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/",
         "discovered_at": "2026-03-28"
+    },
+    {
+        "name": "Loopware",
+        "description": "AgentPad – A Free AI Coding Studio Designed for Your Mac",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://loopware.com/agentpad/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Loseylabs",
@@ -6041,6 +6071,16 @@
         "cors": "unknown",
         "url": "https://moai.studio/blog/posts/my-ai-assistant-tried-to-free-my-other-ai.html",
         "discovered_at": "2026-11-24"
+    },
+    {
+        "name": "Modat",
+        "description": "An AI Agent Broke into Portugal's Public Sector with Old Tricks",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Model-x",
@@ -6673,6 +6713,16 @@
         "discovered_at": "2026-04-23"
     },
     {
+        "name": "Olivares",
+        "description": "Show HN: Olivares AI, a Linux server for all the AI and local models",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://olivares.ai/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Omcc",
         "description": "Can open-source AI models autonomously hack?",
         "category": "AI & Machine Learning",
@@ -6930,6 +6980,16 @@
         "cors": "unknown",
         "url": "https://ormem.app/api.html",
         "discovered_at": "2026-12-09"
+    },
+    {
+        "name": "Orner",
+        "description": "AI Is Making Ad-Free Games for Christmas",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://orner.com/posts/ai-making-ad-free-games-for-christmas/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Osaidefense",
@@ -7280,6 +7340,16 @@
         "cors": "unknown",
         "url": "https://popcorn.movie/",
         "discovered_at": "2026-08-12"
+    },
+    {
+        "name": "Poros-mcp",
+        "description": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://poros-mcp.vercel.app/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Port42",
@@ -8709,6 +8779,16 @@
         "cors": "unknown",
         "url": "https://sourcepost.dev",
         "discovered_at": "2026-11-19"
+    },
+    {
+        "name": "Sovereignops",
+        "description": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sovereignops.ca/safety-benchmark",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Spanly",
@@ -14740,6 +14820,16 @@
         "discovered_at": "2026-11-18"
     },
     {
+        "name": "Datatoll",
+        "description": "Show HN: DataToll, a zero-auth MCP and REST API for 8 public commercial sources",
+        "category": "Auth & Identity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://datatoll.app/google-patents",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Display",
         "description": "Show HN: Display.dev, agent-native way to publish HTML or MD behind company auth",
         "category": "Auth & Identity",
@@ -15580,6 +15670,16 @@
         "cors": "unknown",
         "url": "https://nexaiz.com/free-apis",
         "discovered_at": "2026-12-10"
+    },
+    {
+        "name": "Nftech",
+        "description": "Show HN: See the first self emerging alife gliders in the Flow lenia fam MaCe",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nftech.github.io/Atelier-primordial/joueur/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Nilbox",
@@ -23102,6 +23202,16 @@
         "discovered_at": "2026-10-08"
     },
     {
+        "name": "Reelmemes",
+        "description": "Show HN: Free browser-based 9:16 creator tools (no upload, no login)",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://reelmemes.app/tools",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Rigorcloud",
         "description": "Show HN: Rigor – Anti-Enshittification Proxy for Your AI Agents",
         "category": "Cloud & Storage",
@@ -24151,6 +24261,16 @@
         "discovered_at": "2026-06-30"
     },
     {
+        "name": "Harkstar",
+        "description": "Show HN: Harkstar – Event analytics and push notifications in one product",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://harkstar.com/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Helohq",
         "description": "Show HN: Helo – An email API from former Postmark folks",
         "category": "Communication",
@@ -24349,6 +24469,16 @@
         "cors": "unknown",
         "url": "https://loveinvoice.com",
         "discovered_at": "2026-06-25"
+    },
+    {
+        "name": "Mailclean",
+        "description": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.mailclean.app",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Mailgun",
@@ -57197,6 +57327,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Araelespinosa",
+        "description": "Show HN: I got tired of GitHub Actions billing so I implemented GitLab's job API",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Arc-agi-runs",
         "description": "Replayable traces of Claude Code runs on ARC-AGI-3 public demo games",
         "category": "Development",
@@ -59846,6 +59986,16 @@
         "discovered_at": "2026-11-28"
     },
     {
+        "name": "Daneb",
+        "description": "Show HN: LightsOff – from GitHub issue to a PR for review",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://daneb.github.io/lightsOff/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Danscend Blog Scraper",
         "description": "Danscend Blog Scraper (danscend.teachable.com) lets you extract blog content in HTML, JSON, and plaintext. Get authors, create/update date, images, read time, RSS, titles, SEO titles, featured images.",
         "category": "Development",
@@ -61053,6 +61203,16 @@
         "cors": "unknown",
         "url": "https://www.eff.org/deeplinks/2026/06/victory-meta-strips-facial-recognition-code-smart-glasses-app-after-public-outcry",
         "discovered_at": "2026-06-11"
+    },
+    {
+        "name": "Ehiko",
+        "description": "Show HN: Open-source Git alternative with anonymity, decentralization, agents",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ehiko.org/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Elementary Blog Scraper",
@@ -82835,6 +82995,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Keyvalstore",
+        "description": "Show HN: Keyvalstore – A simple HTTP based key-value store",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://keyvalstore.com/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Kick Game Scraper",
         "description": "Scrape Kick Game and extract data on footwear from kickgame.co.uk. Our Kick Game API lets you crawl product information and pricing. The saved data can be downloaded as HTML, JSON, CSV, Excel, and...",
         "category": "E-Commerce",
@@ -87082,6 +87252,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Slate",
+        "description": "Apple Store: What happened to America's best shopping experience?",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://slate.com/business/2026/12/apple-store-history-steve-jobs.html",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Slickdeals Search Scraper",
         "description": "Scrape deals from Slickdeals.net by providing a search URL, with automatic pagination and comprehensive deal information extraction.",
         "category": "E-Commerce",
@@ -88129,6 +88309,16 @@
         "cors": "unknown",
         "url": "https://apify.com/getdataforme/tide-reviews-spider",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Tidert",
+        "description": "TideRT – open-source back end for putting AI agents in your product",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tidert.dev/blog/the-backend-for-ai-agents",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Tides Urls Spider",
@@ -93207,6 +93397,16 @@
         "discovered_at": "2026-08-31"
     },
     {
+        "name": "Nodarkcorners",
+        "description": "Show HN: No Dark Corners – Daily Puzzle Game Based on the Art Gallery Problem",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://nodarkcorners.app",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Offby",
         "description": "Show HN: Off By – a daily game about how wrong we are about the American economy",
         "category": "Entertainment",
@@ -93921,6 +94121,16 @@
         "discovered_at": "2026-05-04"
     },
     {
+        "name": "Agent-payment-assurance",
+        "description": "Show Agent Payment Assurance free preflight checks for HTTP 402 agent payments",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agent-payment-assurance.apps.grok.bot",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Aikstockdata",
         "description": "Show HN: Korean filings with minute-level receipt times, and what happened next",
         "category": "Finance",
@@ -94502,6 +94712,16 @@
         "cors": "unknown",
         "url": "https://throndar.ai/cbom",
         "discovered_at": "2026-07-05"
+    },
+    {
+        "name": "Tokenrate",
+        "description": "Show HN: A token Exchange Rate board for AI models",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tokenrate.shiptiffin.app/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Twelve Data",
@@ -105843,6 +106063,16 @@
         "discovered_at": "2026-09-23"
     },
     {
+        "name": "Benchup",
+        "description": "\"BenchUp – Free 3D Woodworking and Furniture Design App",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://benchup.io/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Bengu-phi",
         "description": "Show HN: It's 6 18 am now going to sleep as MVP is made GN",
         "category": "Other",
@@ -108391,6 +108621,16 @@
         "cors": "unknown",
         "url": "https://davefriedman.substack.com/p/closed-source-vs-open-source-ai-a",
         "discovered_at": "2026-03-27"
+    },
+    {
+        "name": "Davidhinton-xcpc",
+        "description": "Rpi – a native Rust agent inspired by Pi (a coding agent)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://davidhinton-xcpc.github.io/pi-rust-article/?lang=en",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Dbison",
@@ -112013,6 +112253,16 @@
         "discovered_at": "2026-05-14"
     },
     {
+        "name": "Hawkmill",
+        "description": "Show HN: App Pain API – ranked pain points from any app's reviews, via MCP",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hawkmill.com/?src=show-hn",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Hcap",
         "description": "Show HN: HCAP – Agent-to-agent (A2A) negotiation",
         "category": "Other",
@@ -113311,6 +113561,16 @@
         "cors": "unknown",
         "url": "https://jev-pokemon.vercel.app/",
         "discovered_at": "2026-09-26"
+    },
+    {
+        "name": "Jevmodel",
+        "description": "Show HN: JevModel – Compare 5 decision models on 60 cases (unified API and MCP)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://jevmodel.org/models/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Jfrog",
@@ -114753,6 +115013,16 @@
         "discovered_at": "2026-08-13"
     },
     {
+        "name": "Macstories",
+        "description": "MacStories Selects 2026: Recognizing the Best Apps of the Year",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.macstories.net/stories/macstories-selects-2026-recognizing-the-best-apps-of-the-year/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Maestral",
         "description": "Maestral open-source Dropbox client no longer actively supported",
         "category": "Other",
@@ -115881,6 +116151,16 @@
         "cors": "unknown",
         "url": "https://www.moonbooth.ai",
         "discovered_at": "2026-11-25"
+    },
+    {
+        "name": "Moonshi",
+        "description": "Show HN: Moonshi – A Model Trained for Writing",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://moonshi.ink/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Moorcheh",
@@ -118373,6 +118653,16 @@
         "discovered_at": "2026-05-23"
     },
     {
+        "name": "Polycheck",
+        "description": "Show HN: PolyCheck – Polymarket pre-trade fee, slippage, and UMA risk API",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://polycheck.1yc.dev",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Polypane",
         "description": "The Intl API: The best browser API you're not using",
         "category": "Other",
@@ -120063,6 +120353,16 @@
         "discovered_at": "2026-03-21"
     },
     {
+        "name": "Run",
+        "description": "Show HN: Explore and drive through Austria in 3D",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://run.httpd.app/bin/gtv7/",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Runboli",
         "description": "Show HN: Halo 3's Guardian, playable in the browser, as my personal website",
         "category": "Other",
@@ -121331,6 +121631,16 @@
         "cors": "unknown",
         "url": "https://slopsidy.com/",
         "discovered_at": "2026-10-24"
+    },
+    {
+        "name": "Smallcultfollowing",
+        "description": "2027 will be a pivotal year for Rust",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Smartbuildlabs",
@@ -128734,6 +129044,16 @@
         "cors": "unknown",
         "url": "https://apify.com/marco.gullo/compare-addresses",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Confound-it",
+        "description": "Show HN: Ursa Agent – a free task scheduler for Windows",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://confound-it.com/ursa",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Consulta Receita Federal API",
@@ -142393,6 +142713,16 @@
         "discovered_at": "2026-04-22"
     },
     {
+        "name": "4dlab",
+        "description": "Show HN: Get paid for the best videos shared",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://4dlab.xyz/get",
+        "discovered_at": "2026-12-22"
+    },
+    {
         "name": "Adriselab",
         "description": "Show HN: AdRiseLab – I built an AI media buyer for my own Meta ads",
         "category": "Video & Media",
@@ -143788,6 +144118,16 @@
         "cors": "unknown",
         "url": "https://www.turboscribeai.net/",
         "discovered_at": "2026-10-19"
+    },
+    {
+        "name": "Tv",
+        "description": "Show HN: Listen to your Spotify via YouTube videos",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tv.ope.cool/",
+        "discovered_at": "2026-12-22"
     },
     {
         "name": "Ugcapi",
