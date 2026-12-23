@@ -7322,6 +7322,16 @@
         "discovered_at": "2026-05-26"
     },
     {
+        "name": "Polyhelper",
+        "description": "Six AI apps on a phone matched six AIs on a laptop in a blind app-building test",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://polyhelper.ai/research/ai-team-on-a-phone/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Polytender",
         "description": "Polytender – AI for Public Tenders",
         "category": "AI & Machine Learning",
@@ -9777,6 +9787,16 @@
         "cors": "unknown",
         "url": "https://triyambakam-apex-corp.hf.space",
         "discovered_at": "2026-05-17"
+    },
+    {
+        "name": "Truediff",
+        "description": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://truediff.onetothousand.com",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Trulytyped",
@@ -15530,6 +15550,16 @@
         "cors": "unknown",
         "url": "https://www.evolvingintelligence.ai/anno",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "Geteverydaytools",
+        "description": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://geteverydaytools.com/ai/token-counter",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Gitstats",
@@ -22655,6 +22685,16 @@
         "cors": "unknown",
         "url": "https://crowfly.golf",
         "discovered_at": "2026-06-13"
+    },
+    {
+        "name": "Cryzo",
+        "description": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://cryzo.dev/",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Darkdrive",
@@ -91031,6 +91071,16 @@
         "discovered_at": "2026-09-10"
     },
     {
+        "name": "Chess-with-me",
+        "description": "Show HN: Chess with Me – Bridging the gap between engine analysis and learning",
+        "category": "Education",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://chess-with-me.com/welcome",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Cidrap",
         "description": "70% of new drugs approved by FDA in 2024 were based on a single study",
         "category": "Education",
@@ -92481,6 +92531,16 @@
         "discovered_at": "2026-09-27"
     },
     {
+        "name": "Alpine",
+        "description": "Show HN: Alpine – Free 3D skiing and snowboarding game in the browser",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://alpine.play.colossum.io/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Anduil",
         "description": "Show HN: My computer was too slow to run this Flash game, so I decompiled it",
         "category": "Entertainment",
@@ -92499,6 +92559,16 @@
         "cors": "unknown",
         "url": "https://antics.gg/",
         "discovered_at": "2026-07-29"
+    },
+    {
+        "name": "Apollo",
+        "description": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://apollo.rokas.dev/",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Arcadelab",
@@ -96415,6 +96485,16 @@
         "discovered_at": "2026-09-04"
     },
     {
+        "name": "Whichspecialty",
+        "description": "Show HN: A free questionnaire that personality-matches you to medical specialty",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://whichspecialty.com/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Who",
         "description": "Ebola epidemic in DRC, Uganda public health emergency of international concern",
         "category": "Government & Health",
@@ -97222,6 +97302,16 @@
         "cors": "unknown",
         "url": "https://piqt.app/",
         "discovered_at": "2026-08-31"
+    },
+    {
+        "name": "Portoperatingsystem",
+        "description": "Show HN: PortOS: Cloud Smart Home API, MCP, Dashboard. Tuya, Philips, Roborock",
+        "category": "IoT & Hardware",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://portoperatingsystem.com/",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Qrvpn",
@@ -100524,6 +100614,16 @@
         "cors": "unknown",
         "url": "https://www.middleeastainews.com/p/uae-ai-model-tops-50-million-monthly",
         "discovered_at": "2026-09-08"
+    },
+    {
+        "name": "Momentlanes",
+        "description": "Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://momentlanes.app/?example=hn-predictions-history",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Nanostat",
@@ -104103,6 +104203,16 @@
         "discovered_at": "2026-07-12"
     },
     {
+        "name": "Aaryanverma",
+        "description": "Show HN: Inkrail, an Offline Typewriter",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aaryanverma.github.io/inkrail/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Aasheesh",
         "description": "My LSM tree was slower than a B-tree. Then I profiled it",
         "category": "Other",
@@ -104271,6 +104381,16 @@
         "cors": "unknown",
         "url": "https://www.ade-app.dev",
         "discovered_at": "2026-08-08"
+    },
+    {
+        "name": "Adomnia-dev",
+        "description": "Show HN: SaaSHub – Software Alternatives and Reviews",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.adomnia-dev.com/",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Adoptmyapp",
@@ -104771,6 +104891,16 @@
         "cors": "unknown",
         "url": "https://altertable.ai/blog/2026-10-27-the-best-time-to-go-deep",
         "discovered_at": "2026-10-29"
+    },
+    {
+        "name": "Amazon",
+        "description": "Show HN: My last bit of human-only writing?",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.amazon.com/Windsurfer-Walt-Lincoln-ebook/dp/B0HTS6H8JT",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Amdson",
@@ -105903,6 +106033,16 @@
         "discovered_at": "2026-08-27"
     },
     {
+        "name": "Badgester",
+        "description": "Show HN: Badgester – put your favourite number on your iPhone's app icon",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://badgester.eu/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Ballet",
         "description": "Show HN: Ballet – Workflow automation that writes integrations against any API",
         "category": "Other",
@@ -106101,6 +106241,16 @@
         "cors": "unknown",
         "url": "https://bensunter.com/commentpulse.html",
         "discovered_at": "2026-09-15"
+    },
+    {
+        "name": "Bento",
+        "description": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bento.threedots.tech/",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Best-of-british-design",
@@ -109493,6 +109643,16 @@
         "discovered_at": "2026-12-03"
     },
     {
+        "name": "Drawingpro",
+        "description": "Show HN: DrawingPro – A free, OSS whiteboard with Google Drive integration",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://drawingpro.app/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Drawsolve",
         "description": "I quit big tech to build with AI",
         "category": "Other",
@@ -110561,6 +110721,16 @@
         "cors": "unknown",
         "url": "https://www.filterboxbuilder.com/",
         "discovered_at": "2026-07-18"
+    },
+    {
+        "name": "Fin",
+        "description": "Should you rewrite your whole test suite?",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Finance",
@@ -114083,6 +114253,16 @@
         "discovered_at": "2026-09-15"
     },
     {
+        "name": "Knobs",
+        "description": "Show HN: Knobs – High quality Browser devtool. MIT",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://knobs.dev/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Koenvangilst",
         "description": "Show HN: Captain's Log, a Mac app for thinking out loud",
         "category": "Other",
@@ -116853,6 +117033,16 @@
         "discovered_at": "2026-12-03"
     },
     {
+        "name": "Notarise",
+        "description": "Show HN: Notarise – signing a public message or a file using passkeys",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://notarise.pixoria.net/",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Notgen",
         "description": "Show HN: This Show HN is NotGen.AI",
         "category": "Other",
@@ -117161,6 +117351,16 @@
         "cors": "unknown",
         "url": "https://okstays.com",
         "discovered_at": "2026-11-06"
+    },
+    {
+        "name": "Omina",
+        "description": "Show HN: omina: A Hosting service for selfhosted apps",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://omina.sh",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Omnimod",
@@ -118521,6 +118721,16 @@
         "cors": "unknown",
         "url": "https://pkg.bot",
         "discovered_at": "2026-09-17"
+    },
+    {
+        "name": "Placefeed",
+        "description": "Show HN: Placefeed – local business data as JSON",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://placefeed.io/#api",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Plantsresearch",
@@ -120981,6 +121191,16 @@
         "cors": "unknown",
         "url": "https://www.selltostate.com/",
         "discovered_at": "2026-09-21"
+    },
+    {
+        "name": "Semblense",
+        "description": "Show HN: Native macOS Immich App",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://semblense.ricobeck.de",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Sendraven",
@@ -138164,6 +138384,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Storage",
+        "description": "Bringing real-time security oversight to AI agents [pdf]",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/SecurityOversightAgent.pdf",
+        "discovered_at": "2026-12-23"
+    },
+    {
         "name": "Sysdig",
         "description": "Show HN: Headless Cloud Security – Headless SaaS has come to security",
         "category": "Security",
@@ -138540,6 +138770,16 @@
         "cors": "unknown",
         "url": "https://burnroom.chat",
         "discovered_at": "2026-03-27"
+    },
+    {
+        "name": "Chatgpt",
+        "description": "Show HN: I helped build a ChatGPT plugin that runs your Whop business",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://chatgpt.com/plugins/whop",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "Chickenbutt",
@@ -142603,6 +142843,16 @@
         "cors": "unknown",
         "url": "https://tokenbarometer.com",
         "discovered_at": "2026-10-07"
+    },
+    {
+        "name": "Tokenhubs",
+        "description": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+        "category": "Utilities",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tokenhubs.dev/",
+        "discovered_at": "2026-12-23"
     },
     {
         "name": "U2m",
