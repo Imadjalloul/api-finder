@@ -410,6 +410,16 @@
         "discovered_at": "2026-06-08"
     },
     {
+        "name": "Ai-cant-read-this",
+        "description": "A public page AI cannot read",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ai-cant-read-this.com",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Ai-frontiers",
         "description": "How to Give the Public a Say in AI Company Governance",
         "category": "AI & Machine Learning",
@@ -3797,6 +3807,16 @@
         "discovered_at": "2026-05-10"
     },
     {
+        "name": "Fuse",
+        "description": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fuse.science/agents",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Fusion",
         "description": "Show HN: AI CAD Harness",
         "category": "AI & Machine Learning",
@@ -6141,6 +6161,16 @@
         "cors": "unknown",
         "url": "https://modelpeers.com",
         "discovered_at": "2026-11-04"
+    },
+    {
+        "name": "Models",
+        "description": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Modeltab",
@@ -9490,6 +9520,16 @@
         "discovered_at": "2026-09-21"
     },
     {
+        "name": "Thelogygames",
+        "description": "Solar-powered Tesla V100 AI API – free reads while the sun is out",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://thelogygames.com/ai/",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Thenewassociationwebmasters",
         "description": "Why Your AI Agents Should Stop Speaking English",
         "category": "AI & Machine Learning",
@@ -9977,6 +10017,16 @@
         "cors": "unknown",
         "url": "https://www.union.ai/blog-post/flyte-2-is-generally-available-the-durable-open-source-ai-runtime",
         "discovered_at": "2026-08-05"
+    },
+    {
+        "name": "Unsloth",
+        "description": "Unsloth Desktop: open-source app for running and training AI models",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://unsloth.ai/docs/desktop",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Upbound",
@@ -42425,6 +42475,16 @@
         "cors": "unknown",
         "url": "https://apify.com/scraper-mind/twitter-email-scraper",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Mafrance",
+        "description": "French court forces public DNS providers to censor data visualization site [pdf]",
+        "category": "Data & Analytics",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mafrance.app/jugementOVMF.pdf",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Magento Website Detector",
@@ -92690,6 +92750,16 @@
         "discovered_at": "2026-11-18"
     },
     {
+        "name": "Bureau",
+        "description": "Show HN: Bureau – Write your C++ game UI with React",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bureau.tubatuba.net/",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Canvasformusic",
         "description": "Show HN: CanvasForMusic – I made a free Spotify Canvas maker that doesn't suck",
         "category": "Entertainment",
@@ -94149,6 +94219,16 @@
         "cors": "unknown",
         "url": "https://wanderinghorse.net/gaming/paperback/solo.html",
         "discovered_at": "2026-07-12"
+    },
+    {
+        "name": "Wavespace",
+        "description": "Show HN: Wavespace – A web-based music-making platform written by hand",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wavespace.mondobe.com/",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Whatpetshouldiget",
@@ -96266,6 +96346,16 @@
         "cors": "unknown",
         "url": "https://www.modelbias.ai/prompt/public-or-private-healthcare",
         "discovered_at": "2026-07-24"
+    },
+    {
+        "name": "Moosetools",
+        "description": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://moosetools.app",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Newatlas",
@@ -109013,6 +109103,16 @@
         "discovered_at": "2026-04-14"
     },
     {
+        "name": "Demoscope",
+        "description": "Show HN: I made my own OBS for iOS",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://demoscope.app/videos/custom-layouts-ipad",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Dennisforbes",
         "description": "Show HN: Have a MIDI Controller? Learn in the Browser",
         "category": "Other",
@@ -109321,6 +109421,16 @@
         "cors": "unknown",
         "url": "https://disposable.xify.kr/en/",
         "discovered_at": "2026-11-19"
+    },
+    {
+        "name": "Diting",
+        "description": "Show HN: Diting – 7.1 MB Rust+V8 browser engine hitting 88% on 47 WPT suites",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://diting.aginx.net/blog/v0184-en.html",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Dividdy",
@@ -115403,6 +115513,16 @@
         "discovered_at": "2026-10-09"
     },
     {
+        "name": "Marcuscouto",
+        "description": "Show HN: \"AGI: Robots Awake\" free to play maze shooter",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://marcuscouto.com/agi/",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Marginalia",
         "description": "Marginalia Search, Money, C++, Rust, AI, Stuff",
         "category": "Other",
@@ -117613,6 +117733,16 @@
         "discovered_at": "2026-10-15"
     },
     {
+        "name": "Opennoe",
+        "description": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://opennoe.com/",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Openotp",
         "description": "Show HN: My First OSS as a Teen",
         "category": "Other",
@@ -119063,6 +119193,16 @@
         "discovered_at": "2026-06-09"
     },
     {
+        "name": "Printf",
+        "description": "Show HN: Kedo – open-source Gantt planner and time tracker",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://printf.app/kedo/",
+        "discovered_at": "2026-12-24"
+    },
+    {
         "name": "Privacything",
         "description": "Show HN: I built a cross-browser extension that controls fingerprinting surfaces",
         "category": "Other",
@@ -119551,6 +119691,16 @@
         "cors": "unknown",
         "url": "https://www.quakecstudio.com/",
         "discovered_at": "2026-11-27"
+    },
+    {
+        "name": "Querygraph",
+        "description": "Rox, Rat and Den: Rust verified by Rattle and its registry and package manager",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://querygraph.ai/prove-the-code-you-already-have/",
+        "discovered_at": "2026-12-24"
     },
     {
         "name": "Quickish",
