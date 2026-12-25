@@ -450,6 +450,16 @@
         "discovered_at": "2026-07-17"
     },
     {
+        "name": "Ai-math",
+        "description": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ai-math.io",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Ai-news-site-cyan",
         "description": "PSSA: A non-transformer language model written from scratch in Rust",
         "category": "AI & Machine Learning",
@@ -10049,6 +10059,16 @@
         "discovered_at": "2026-12-14"
     },
     {
+        "name": "Upperclasscareer",
+        "description": "Best 6 Platforms to Find AI Training Jobs",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://upperclasscareer.com/how-to-get-a-job-as-an-ai-trainer-with-no-experience/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Uptimelabs",
         "description": "Incident Response in the Age of AI (Incident Fest)",
         "category": "AI & Machine Learning",
@@ -15632,6 +15652,16 @@
         "discovered_at": "2026-12-16"
     },
     {
+        "name": "Hooverdamusa",
+        "description": "Show HN: Hoover Dam – using spare Tokens for public good",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hooverdamusa.com/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Inference",
         "description": "Free 100M AI tokens for Kimi and MiniMax models",
         "category": "Blockchain",
@@ -16189,6 +16219,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://scripture.api.bible/"
+    },
+    {
+        "name": "Bigcapital",
+        "description": "An open-source alternative to QuickBooks",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.bigcapital.app/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Bkmker",
@@ -59256,6 +59296,16 @@
         "discovered_at": "2026-11-01"
     },
     {
+        "name": "Codecut",
+        "description": "Replaying recorded LLM calls to make tests cheap",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://codecut.ai/test-llm-app-vcrpy/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Codeengineered",
         "description": "When Open Standards and Specs Are Better Than Open Source",
         "category": "Development",
@@ -79856,6 +79906,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Dbshifts",
+        "description": "Show HN: Airlock – let AI agents query production databases without a password",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://dbshifts.com/demo",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Deadstock.ca Scraper",
         "description": "Scrape Deadstock.ca and extract data on footwear from deadstock.ca. Our Deadstock.ca API lets you crawl product information and pricing. The saved data can be downloaded as HTML, JSON, CSV, Excel, and",
         "category": "E-Commerce",
@@ -91351,6 +91411,16 @@
         "discovered_at": "2026-05-14"
     },
     {
+        "name": "Marelle",
+        "description": "Marelle, a free and versatile educational font",
+        "category": "Education",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://marelle.forge.apps.education.fr/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Marginstudy",
         "description": "Show HN: I built a Mac app to make technical PDF textbooks easier to study",
         "category": "Education",
@@ -93686,6 +93756,16 @@
         "discovered_at": "2026-07-11"
     },
     {
+        "name": "Pixelart",
+        "description": "Show HN: Open-source Pixel Art games harness",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pixelart.studio/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Planedrift",
         "description": "Show HN: Planedrift – Play Infocom games in the browser",
         "category": "Entertainment",
@@ -94456,6 +94536,16 @@
         "cors": "unknown",
         "url": "https://cryptologie.net/posts/ai-classisim/",
         "discovered_at": "2026-11-24"
+    },
+    {
+        "name": "Cryptomarkets",
+        "description": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://cryptomarkets.cc/developers",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Csoonline",
@@ -96048,6 +96138,16 @@
         "cors": "unknown",
         "url": "https://app.octokraft.com",
         "discovered_at": "2026-04-22"
+    },
+    {
+        "name": "Benefitpredict",
+        "description": "Show HN: Negotiated US health care prices made transparent and open source",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://benefitpredict.org/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Bloomberglaw",
@@ -98858,6 +98958,16 @@
         "cors": "unknown",
         "url": "https://searchrouter-demo.vercel.app/",
         "discovered_at": "2026-06-18"
+    },
+    {
+        "name": "Seattletransitblog",
+        "description": "OneBusAway 2027: Keeping an open-source transit app free and ad-free",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://seattletransitblog.com/2026/12/24/onebusaway-update/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Seek",
@@ -107523,6 +107633,16 @@
         "discovered_at": "2026-12-09"
     },
     {
+        "name": "Causality-lab",
+        "description": "Show HN: Causality – A System Design Simulator",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://causality-lab.vercel.app/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Celeste",
         "description": "Show HN: Celeste Classic, Made Multiplayer",
         "category": "Other",
@@ -108101,6 +108221,16 @@
         "cors": "unknown",
         "url": "https://colossee.com",
         "discovered_at": "2026-06-20"
+    },
+    {
+        "name": "Comalice",
+        "description": "Show HN: Merry Christmas HN in Browser P2P Homeworld Inspired MMO",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://comalice.github.io/sector-drift/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Comemor",
@@ -116043,6 +116173,16 @@
         "discovered_at": "2026-03-27"
     },
     {
+        "name": "Micropolisweb",
+        "description": "Micropolis (open source SimCity) with pie menus",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://micropolisweb.com/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Middleeasteye",
         "description": "The West's bubble of illusion about Israel and about itself is being burst",
         "category": "Other",
@@ -116471,6 +116611,16 @@
         "cors": "unknown",
         "url": "https://moorcheh.ai/blog/moorcheh-on-prem-open-source-own-your-data",
         "discovered_at": "2026-08-29"
+    },
+    {
+        "name": "Mor",
+        "description": "Show HN: MacLock – a free, open-source timer to lock your Mac",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mor.llc/apps/maclock",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Mordiem",
@@ -118633,6 +118783,16 @@
         "discovered_at": "2026-11-02"
     },
     {
+        "name": "Pgdorm",
+        "description": "Show HN: Pgdorm – An ORM that closes the SQL testing gap",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pgdorm.wergstatt.eu/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Ph7builder",
         "description": "Show HN: An open-source dating app foundation instead of building from scratch",
         "category": "Other",
@@ -119203,6 +119363,16 @@
         "discovered_at": "2026-12-24"
     },
     {
+        "name": "Printmytoy",
+        "description": "Show HN: A free, customizable toy line for 3D printing",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://printmytoy.app",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Privacything",
         "description": "Show HN: I built a cross-browser extension that controls fingerprinting surfaces",
         "category": "Other",
@@ -119661,6 +119831,16 @@
         "cors": "unknown",
         "url": "https://qed.systems",
         "discovered_at": "2026-03-15"
+    },
+    {
+        "name": "Qedmarket",
+        "description": "Show HN: Prediction Markets for (Lean) Math",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://qedmarket.com/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Qevra",
@@ -122873,6 +123053,16 @@
         "discovered_at": "2026-10-16"
     },
     {
+        "name": "Stylus",
+        "description": "Show HN: Stylus – agentic vector graphics editor",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://stylus.dev/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Subdomains",
         "description": "Show HN: A free API to query 3.5B subdomains",
         "category": "Other",
@@ -125083,6 +125273,16 @@
         "discovered_at": "2026-05-16"
     },
     {
+        "name": "Visualcapitalist",
+        "description": "Ranked: The Best And Worst Degrees for Finding a Job",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.visualcapitalist.com/ranked-best-worst-college-degrees-finding-a-job/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Visuallyjs",
         "description": "Show HN: JsPlumb is now free for non-commercial usage",
         "category": "Other",
@@ -126083,6 +126283,16 @@
         "discovered_at": "2026-12-03"
     },
     {
+        "name": "Youcanevalthat",
+        "description": "Show HN: You Can Eval That",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://youcanevalthat.ai/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Youraitester",
         "description": "AI-first browser test automation at $0.01 per step",
         "category": "Other",
@@ -126851,6 +127061,16 @@
         "cors": "unknown",
         "url": "https://freeaiimage.io",
         "discovered_at": "2026-09-09"
+    },
+    {
+        "name": "Fstoppers",
+        "description": "AI finds Chinese nuke test in space photo from 1968",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "geodesystems.com:443",
@@ -131806,6 +132026,16 @@
         "discovered_at": "2026-09-05"
     },
     {
+        "name": "Joonaspihlajamaa",
+        "description": "Show HN: Prompted Advent Calendar; Opus vs. Astra vs. Neon",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://joonaspihlajamaa.com/share/joulukalenteri/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Jora Jobs Scraper 🎯",
         "description": "🎯 Extract job listings from Jora.com with comprehensive details including job titles, companies, locations, and descriptions. Perfect for job market analysis, recruitment research, and tracking...",
         "category": "Productivity",
@@ -133933,6 +134163,16 @@
         "cors": "unknown",
         "url": "https://apify.com/yourapiservice/rapidapi-scraper",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Ravens",
+        "description": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ravens.run/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "RBC Prime",
@@ -137310,6 +137550,16 @@
         "discovered_at": "2026-10-16"
     },
     {
+        "name": "Playpainttheplanet",
+        "description": "Show HN: Paint the Planet – Unlimited Scale Multiplayer",
+        "category": "Science",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://playpainttheplanet.com/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Polynya",
         "description": "Show HN: Polynya – Turn your Postgres into workspaces for AI",
         "category": "Science",
@@ -137437,6 +137687,16 @@
         "cors": "unknown",
         "url": "https://shzlw.github.io/windrunner/",
         "discovered_at": "2026-09-03"
+    },
+    {
+        "name": "Silyevsk",
+        "description": "Show HN: Opposites Stick – a mobile puzzle game with magnet physics",
+        "category": "Science",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.silyevsk.com/oppositesstick/try/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Space-core",
@@ -141453,6 +141713,16 @@
         "discovered_at": "2026-11-20"
     },
     {
+        "name": "Hushmono",
+        "description": "Show HN: Hush Mono – a font that masks API keys and passwords",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hushmono.lwn.lol/",
+        "discovered_at": "2026-12-25"
+    },
+    {
         "name": "Iforgot",
         "description": "Apple's password reset is offline with error 503",
         "category": "Text & Language",
@@ -141808,6 +142078,16 @@
         "cors": "unknown",
         "url": "https://runmat.com/blog/inside-runmat-runtime-compiler-pipeline",
         "discovered_at": "2026-06-15"
+    },
+    {
+        "name": "Santa-vs-everybody",
+        "description": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://santa-vs-everybody.vercel.app/",
+        "discovered_at": "2026-12-25"
     },
     {
         "name": "Sapphire-lang",
