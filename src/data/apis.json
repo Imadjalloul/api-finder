@@ -1350,6 +1350,16 @@
         "discovered_at": "2026-08-15"
     },
     {
+        "name": "Aprompt",
+        "description": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aprompt.org/",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Aptai",
         "description": "Show HN: A dedicated hub to find, test, and serve LLM adapters",
         "category": "AI & Machine Learning",
@@ -3747,6 +3757,16 @@
         "discovered_at": "2026-08-02"
     },
     {
+        "name": "Freeapiaccess",
+        "description": "I built a guide to finding $1,500 in AI API credit opportunities",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://freeapiaccess.com/",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Freegent",
         "description": "FreeGent: Free Agentic AI for Everyone",
         "category": "AI & Machine Learning",
@@ -4125,6 +4145,16 @@
         "cors": "unknown",
         "url": "https://www.getwife.co/",
         "discovered_at": "2026-09-02"
+    },
+    {
+        "name": "Gigbot",
+        "description": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://gigbot.work",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Gigiac",
@@ -8089,6 +8119,16 @@
         "cors": "unknown",
         "url": "https://www.revix.ai",
         "discovered_at": "2026-11-17"
+    },
+    {
+        "name": "Rickshawbench",
+        "description": "Show HN: Which AI builds the best 3D models?",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rickshawbench.com/",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Rigour",
@@ -14959,6 +14999,16 @@
         "url": "https://firebase.google.com/docs/auth"
     },
     {
+        "name": "Fizland",
+        "description": "Show HN: Fizland – Free zero-auth MCP (39 tools) for SEC 13F and Congress trades",
+        "category": "Auth & Identity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fizland.com/docs/ai",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Guptalog",
         "description": "I bypassed AWS API Gateway auth with a trailing slash. Got $12K bounty",
         "category": "Auth & Identity",
@@ -16180,6 +16230,16 @@
         "cors": "unknown",
         "url": "https://www.androidauthority.com/android-unlock-with-google-account-apk-teardown-3713919/",
         "discovered_at": "2026-09-23"
+    },
+    {
+        "name": "Anil",
+        "description": "My spoiler-free reading order for Sanderson's Cosmere",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://anil.recoil.org/notes/sandersonfest",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Aosabook",
@@ -98553,6 +98613,16 @@
         "discovered_at": "2026-05-02"
     },
     {
+        "name": "Humantimelineproject",
+        "description": "Show HN: A map/timeline showing people groups alive at the same time",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://humantimelineproject.pages.dev/",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Imapkit",
         "description": "Show HN: ImapKit, a in memory IMAP server to test mail client apps",
         "category": "Maps & Transport",
@@ -107063,6 +107133,16 @@
         "discovered_at": "2026-10-29"
     },
     {
+        "name": "Boardroomplay",
+        "description": "Show HN: Boardroom – carrom, chess, checkers and backgammon in the browser",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://boardroomplay.com/",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Bongbong",
         "description": "Show HN: BongBong – A tank shooter and world builder",
         "category": "Other",
@@ -107521,6 +107601,16 @@
         "cors": "unknown",
         "url": "https://campsend.app/",
         "discovered_at": "2026-09-02"
+    },
+    {
+        "name": "Canard",
+        "description": "Show HN: Canard, a Zulip client written in Rust with iced",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://canard.airstrike.fyi/",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Candle",
@@ -110203,6 +110293,16 @@
         "discovered_at": "2026-10-22"
     },
     {
+        "name": "Elevenlabs",
+        "description": "ElevenLabs Engineers OSS Fund gives $52,200 for open source",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Eli",
         "description": "Show HN: Explain Like I'm Five for ArXiv Papers",
         "category": "Other",
@@ -110661,6 +110761,16 @@
         "cors": "unknown",
         "url": "https://ezziwebtools.com",
         "discovered_at": "2026-06-12"
+    },
+    {
+        "name": "F-ai-labs",
+        "description": "Struct, Open-source, BYOK desktop agent workstation",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://f-ai-labs.github.io/F-AI_HQ/",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Fabrig",
@@ -114651,6 +114761,16 @@
         "cors": "unknown",
         "url": "http://kvark.github.io/ai/performance/2026/04/19/tales-from-the-inference-land.html",
         "discovered_at": "2026-04-21"
+    },
+    {
+        "name": "Kvmate",
+        "description": "Show HN: KVMate, a Mac App for the KVM Built (AMT) into Some Intel PCs",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kvmate.s7i.dev/",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Kycle",
@@ -120323,6 +120443,26 @@
         "discovered_at": "2026-09-15"
     },
     {
+        "name": "Rejigged",
+        "description": "Show HN: Rejigged - New Designs from Technic sets you already own",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rejigged.app/",
+        "discovered_at": "2026-12-26"
+    },
+    {
+        "name": "Rejoy",
+        "description": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rejoy.games/stories/the-birth-of-jesus",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Relayhttp",
         "description": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
         "category": "Other",
@@ -120983,6 +121123,16 @@
         "discovered_at": "2026-11-03"
     },
     {
+        "name": "Rustinrust",
+        "description": "Show HN: I remade Rust Legacy (2015) in Rust using AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://rustinrust.com/",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Rxcheck",
         "description": "Show HN: RxCheck – Replacement for the discontinued NLM drug interaction API",
         "category": "Other",
@@ -121121,6 +121271,16 @@
         "cors": "unknown",
         "url": "https://sayjot.xyz/blog/rust-port",
         "discovered_at": "2026-11-12"
+    },
+    {
+        "name": "Saylex",
+        "description": "SayLex: Offline Rust bilingual dictation benchmarks (0.046 RTF)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://saylex.app/benchmarks",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Saytoucan",
@@ -130714,6 +130874,16 @@
         "cors": "unknown",
         "url": "https://apify.com/flow-ai/flow-ai-agent",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Flynote",
+        "description": "Show HN: Flynote – end-to-end encrypted notes for iPhone, iPad, and Mac",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://flynote.io/",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Folio-eta-bay-59",
@@ -142898,6 +143068,16 @@
         "discovered_at": "2026-09-17"
     },
     {
+        "name": "Drafting-table",
+        "description": "Show HN: Free STL to SVG and PDF Converter",
+        "category": "Utilities",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://drafting-table.justice.engineering/stl-to-svg/",
+        "discovered_at": "2026-12-26"
+    },
+    {
         "name": "Engye",
         "description": "Show HN: Engye – transfer files between any two devices by scanning a QR code",
         "category": "Utilities",
@@ -144049,6 +144229,16 @@
         "cors": "unknown",
         "url": "https://json2video.com/docs/api/json2video-api.json",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Kingvideo",
+        "description": "King Video: Free AI Video Generator Online",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.kingvideo.org/",
+        "discovered_at": "2026-12-26"
     },
     {
         "name": "Klistra",
