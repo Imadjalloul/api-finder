@@ -2877,6 +2877,16 @@
         "discovered_at": "2026-10-02"
     },
     {
+        "name": "Deeptrainer",
+        "description": "Show HN: DeepTrainer – An open-source framework for experimental AI research",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://deeptrainer.com",
+        "discovered_at": "2026-12-27"
+    },
+    {
         "name": "Deftwriting",
         "description": "Show HN: Deft Writing, an AI lab for non-slop LLMs",
         "category": "AI & Machine Learning",
@@ -6990,6 +7000,16 @@
         "cors": "unknown",
         "url": "https://opentax.invaro.ai/",
         "discovered_at": "2026-07-24"
+    },
+    {
+        "name": "Openwaldo",
+        "description": "OpenWALDO – The First Open-Source AI Project and Community",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://openwaldo.org/",
+        "discovered_at": "2026-12-27"
     },
     {
         "name": "Opper",
@@ -59406,6 +59426,16 @@
         "discovered_at": "2026-03-18"
     },
     {
+        "name": "Codepen",
+        "description": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
+        "discovered_at": "2026-12-27"
+    },
+    {
         "name": "Codeplusequalsai",
         "description": "Show HN: LLM-powered webapp to build LLM-powered webapps",
         "category": "Development",
@@ -72394,6 +72424,16 @@
         "cors": "unknown",
         "url": "https://www.startrail.dev/",
         "discovered_at": "2026-03-29"
+    },
+    {
+        "name": "Startscreen",
+        "description": "Show HN: StartScreen – share your vibe coded games",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://startscreen.gg/",
+        "discovered_at": "2026-12-27"
     },
     {
         "name": "StartupJobs and JazzHR integration",
@@ -93279,6 +93319,16 @@
         "discovered_at": "2026-12-11"
     },
     {
+        "name": "Hillraisers",
+        "description": "Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hillraisers.milespember.com/",
+        "discovered_at": "2026-12-27"
+    },
+    {
         "name": "Ikandy",
         "description": "Show HN: Music Visualizer|New MilkDrop engine and various types of reactive art",
         "category": "Entertainment",
@@ -96148,6 +96198,16 @@
         "cors": "unknown",
         "url": "https://tedin7.github.io/rail-data.html",
         "discovered_at": "2026-12-08"
+    },
+    {
+        "name": "Unwall",
+        "description": "He was one of the World's most wanted men. So he bought a west African country",
+        "category": "Geocoding",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+        "discovered_at": "2026-12-27"
     },
     {
         "name": "Webhosting",
@@ -100367,6 +100427,16 @@
         "cors": "unknown",
         "url": "https://capitalbnews.org/data-centers-permit-rules-epa/",
         "discovered_at": "2026-09-12"
+    },
+    {
+        "name": "Carnewschina",
+        "description": "How to buy a car in China and drive it to Europe: Journey to the West part 1",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://carnewschina.com/2026/12/06/buy-car-in-china/",
+        "discovered_at": "2026-12-27"
     },
     {
         "name": "Cask",
@@ -113413,6 +113483,16 @@
         "discovered_at": "2026-12-06"
     },
     {
+        "name": "Icarus-ide",
+        "description": "Show HN: Icarus, a fast C/C++ IDE for Windows",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://icarus-ide.com/",
+        "discovered_at": "2026-12-27"
+    },
+    {
         "name": "Iching-silk",
         "description": "I built a free I Ching oracle web app",
         "category": "Other",
@@ -124933,6 +125013,16 @@
         "discovered_at": "2026-03-01"
     },
     {
+        "name": "Unitysvc",
+        "description": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://unitysvc.com/",
+        "discovered_at": "2026-12-27"
+    },
+    {
         "name": "Unmark",
         "description": "Show HN: Stop applying to jobs using AI-generated resume",
         "category": "Other",
@@ -127440,6 +127530,16 @@
         "cors": "unknown",
         "url": "https://myenhancer.com",
         "discovered_at": "2026-12-20"
+    },
+    {
+        "name": "Nacionale",
+        "description": "Did Apollo 8 photograph a Chinese nuclear test?",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.nacionale.com/en/articles/did-apollo-8-photograph-chinese-nuclear-test-1968-h-bomb-flash-lop-nur-ai",
+        "discovered_at": "2026-12-27"
     },
     {
         "name": "Narcis",
@@ -142438,6 +142538,16 @@
         "cors": "unknown",
         "url": "https://usesesame.app/",
         "discovered_at": "2026-08-29"
+    },
+    {
+        "name": "Vrroom",
+        "description": "Show HN: Every Sign Counts: Teaching AI to Recognize Indian Sign Language",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vrroom.github.io/everysigncounts/",
+        "discovered_at": "2026-12-27"
     },
     {
         "name": "Wikimixer",
