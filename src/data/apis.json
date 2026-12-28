@@ -2200,6 +2200,16 @@
         "discovered_at": "2026-09-23"
     },
     {
+        "name": "Charterhq",
+        "description": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://charterhq.io/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Chat",
         "description": "Show HN: Aru AI local-first AI assistant with semantic memory in browser SQLite",
         "category": "AI & Machine Learning",
@@ -7642,6 +7652,16 @@
         "discovered_at": "2026-04-28"
     },
     {
+        "name": "Proxysack",
+        "description": "REST API for AI agents to delegate real-world tasks to human proxies",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://proxysack.ai/for-developers",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Psychologytoday",
         "description": "AI and the iPod Test",
         "category": "AI & Machine Learning",
@@ -7770,6 +7790,16 @@
         "cors": "unknown",
         "url": "https://www.queryveil.com",
         "discovered_at": "2026-02-28"
+    },
+    {
+        "name": "Quevvy",
+        "description": "Show HN: Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://quevvy.com/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Quickgamescheduler",
@@ -8839,6 +8869,16 @@
         "cors": "unknown",
         "url": "https://socworkflows.com/",
         "discovered_at": "2026-03-25"
+    },
+    {
+        "name": "Softwaremechanic",
+        "description": "ShardStow: Offline neural eBook vault in Rust (integer-only, no MMAP)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Soldat",
@@ -69967,6 +70007,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Projectorso",
+        "description": "Show HN: Orso – open-source Mac app that turns a GitHub repo to an CMS with AI",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://projectorso.cc/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Promotions & Taxes API",
         "description": "> Check the new [Promotions onboarding guide](https://developers.vtex.com/vtex-rest-api/docs/promotions-overview). We created this guide to improve the onboarding experience for developers at VTEX.",
         "category": "Development",
@@ -77104,6 +77154,16 @@
         "cors": "unknown",
         "url": "https://apify.com/jupri/10times",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "1emit",
+        "description": "Show HN: 1emit – Automatically post product updates across multiple platforms",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.1emit.com/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "1st Phorm Scraper",
@@ -93378,6 +93438,16 @@
         "url": "https://jikan.moe/"
     },
     {
+        "name": "Joelotter",
+        "description": "My framework for AI-free game dev",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Joinme",
         "description": "Show HN: Free party games in the browser, phone and laptops",
         "category": "Entertainment",
@@ -93425,6 +93495,16 @@
         "cors": "unknown",
         "url": "https://launcher.epicgames.com/",
         "discovered_at": "2026-12-11"
+    },
+    {
+        "name": "Ledge-psi-five",
+        "description": "Show HN: Ledge: a free notch app for MacBooks (music, file shelf, controls)",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ledge-psi-five.vercel.app",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Letterphile",
@@ -93924,6 +94004,16 @@
         "cors": "unknown",
         "url": "https://playgroundarcade.com/",
         "discovered_at": "2026-10-22"
+    },
+    {
+        "name": "Playgroundwars",
+        "description": "Show HN: Playground Wars, a CTF game that maps Australia's playgrounds",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://playgroundwars.com.au/game",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Playhyperbubble",
@@ -105143,6 +105233,16 @@
         "discovered_at": "2026-04-01"
     },
     {
+        "name": "Akintokinematics",
+        "description": "Show HN: Structural Mechanics and Optimization from Scratch",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://akintokinematics.com/structural-mechanics-from-scratch/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Albertapulsecheck",
         "description": "Show HN: Open-data dashboard aggregating 143 feeds for Alberta municipalities",
         "category": "Other",
@@ -107393,6 +107493,16 @@
         "discovered_at": "2026-09-04"
     },
     {
+        "name": "Briglia",
+        "description": "Show HN: Turnkey self hosted Muse/Grokbot",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://briglia.dev/apps",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Brokenbox",
         "description": "Show HN: Brokenbox-a local environment to practice troubleshooting",
         "category": "Other",
@@ -107781,6 +107891,16 @@
         "cors": "unknown",
         "url": "https://cardneuro.com/",
         "discovered_at": "2026-07-11"
+    },
+    {
+        "name": "Cargo-portable",
+        "description": "Cross-compile portable Rust binaries without Docker, GCC, etc.",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://cargo-portable.netlify.app/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Castbay",
@@ -110661,6 +110781,16 @@
         "cors": "unknown",
         "url": "https://www.erwindegroot.nl/fractalysis/",
         "discovered_at": "2026-09-24"
+    },
+    {
+        "name": "Escape",
+        "description": "Show HN: Free your agent out of its sandbox CTF",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://escape.tenetsecurity.ai/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Eso",
@@ -113633,6 +113763,16 @@
         "discovered_at": "2026-08-20"
     },
     {
+        "name": "Ilsilfverskiold",
+        "description": "Show HN: Benchmarking VLMs, APIs, Pipelines against small OCR models",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ilsilfverskiold.github.io/ocr-engine-evaluation/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Imgur",
         "description": "Show HN: I forced Claude to play Tetris in Emacs",
         "category": "Other",
@@ -115603,6 +115743,16 @@
         "discovered_at": "2026-08-10"
     },
     {
+        "name": "Machstt",
+        "description": "Show HN: MachSTT – Speech-to-text API ($0.01/HR, 0.52s GPU, Rust)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://machstt.com",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Macinweb",
         "description": "Ow HN: Macinweb – An OS simulator built in Next.js/Nest.js",
         "category": "Other",
@@ -115841,6 +115991,16 @@
         "cors": "unknown",
         "url": "https://marble.md",
         "discovered_at": "2026-10-09"
+    },
+    {
+        "name": "Marbler",
+        "description": "Show HN: Water Marbling in the Browser (open source)",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://marbler.corporateshill.com/welcome",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Marcuscouto",
@@ -119453,6 +119613,16 @@
         "discovered_at": "2026-12-16"
     },
     {
+        "name": "Prance",
+        "description": "Show HN: A 3D fashion show where your coding agent builds your character",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://prance.party/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Prasadpatil25",
         "description": "Show HN: Mindspark",
         "category": "Other",
@@ -122783,6 +122953,16 @@
         "discovered_at": "2026-07-10"
     },
     {
+        "name": "Spillpoint",
+        "description": "Show HN: Spillpoint – open-source startup exit waterfall modeling",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://spillpoint.io/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Spillwayapp",
         "description": "Show HN: Spillway – HTTP API load testing on macOS",
         "category": "Other",
@@ -122861,6 +123041,16 @@
         "cors": "unknown",
         "url": "https://springcraft-ai.github.io/springrep/",
         "discovered_at": "2026-11-19"
+    },
+    {
+        "name": "Spritebuddy",
+        "description": "Show HN: SpriteBuddy – slice, animate and export sprite sheets in the browser",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://spritebuddy.itch.io/spritebuddyfree",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Sprogeny",
@@ -125513,6 +125703,16 @@
         "discovered_at": "2026-09-06"
     },
     {
+        "name": "Viree",
+        "description": "Open Source Inference for Startups",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://viree.ai",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Visisign",
         "description": "Show HN: VisiSign – $0.10 per envelope e-signatures with no monthly fee",
         "category": "Other",
@@ -126541,6 +126741,16 @@
         "cors": "unknown",
         "url": "https://youcanevalthat.ai/",
         "discovered_at": "2026-12-25"
+    },
+    {
+        "name": "Youpaywhodecides",
+        "description": "Show HN: Do you feel free using AI?",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://youpaywhodecides.alperugurcan.workers.dev/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Youraitester",
@@ -143208,6 +143418,16 @@
         "discovered_at": "2026-05-08"
     },
     {
+        "name": "Fast-qr",
+        "description": "Show HN: Fast QR – How much of a QR code can you cover before it stops scanning?",
+        "category": "Utilities",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://fast-qr.app/learn/qr-code-with-logo#logo-test",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Fastidious-crisp-cee4e9",
         "description": "Free Local-first KSeF 2027 and tax limit calculator for Poland",
         "category": "Utilities",
@@ -143335,6 +143555,16 @@
         "cors": "unknown",
         "url": "https://lullabyconverter.com",
         "discovered_at": "2026-08-22"
+    },
+    {
+        "name": "Lxmone",
+        "description": "Show HN: AI Video API Cost Calculator (Seedance 2.6 4K, Wan 3.0, Kling 4.5, H3)",
+        "category": "Utilities",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Meiguodz",
@@ -144851,6 +145081,16 @@
         "discovered_at": "2026-02-28"
     },
     {
+        "name": "Signalsandsorcery",
+        "description": "Show HN: MIT-licensed Rust components for cross-platform audio apps and plugins",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://signalsandsorcery.com/examples/",
+        "discovered_at": "2026-12-28"
+    },
+    {
         "name": "Simplepixelart",
         "description": "Show HN: Open-source pixel art editor with animation and auto-tiling tilesets",
         "category": "Video & Media",
@@ -144949,6 +145189,16 @@
         "cors": "unknown",
         "url": "https://swmansion.com/blog/react-native-audio-api-developing-lock-free-real-time-c-audio-engine-1/",
         "discovered_at": "2026-12-19"
+    },
+    {
+        "name": "Synth",
+        "description": "Show HN: NoriSynth – 124 browser synths and drum machines with the Web Audio API",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://synth.noribench.com/",
+        "discovered_at": "2026-12-28"
     },
     {
         "name": "Tahaygun",
