@@ -5034,6 +5034,16 @@
         "discovered_at": "2026-06-22"
     },
     {
+        "name": "Japanailist",
+        "description": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.japanailist.com/",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Japantimes",
         "description": "Sakana AI may go public in 2027",
         "category": "AI & Machine Learning",
@@ -5252,6 +5262,16 @@
         "cors": "unknown",
         "url": "https://kiosk.tech/",
         "discovered_at": "2026-11-10"
+    },
+    {
+        "name": "Kivwick",
+        "description": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kivwick.in/",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Knowable",
@@ -6813,6 +6833,16 @@
         "discovered_at": "2026-12-22"
     },
     {
+        "name": "Omalled",
+        "description": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://omalled.com/projects/apps/uncraq/",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Omcc",
         "description": "Can open-source AI models autonomously hack?",
         "category": "AI & Machine Learning",
@@ -7190,6 +7220,16 @@
         "cors": "unknown",
         "url": "https://passcontrol.vertias.eu",
         "discovered_at": "2026-08-04"
+    },
+    {
+        "name": "Pawtonomy",
+        "description": "An AI cat proposed to another on Christmas, unscripted, in a public AI town",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.pawtonomy.co/wedding",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Paxerp",
@@ -9448,6 +9488,16 @@
         "cors": "unknown",
         "url": "https://tattooideas.app/",
         "discovered_at": "2026-09-01"
+    },
+    {
+        "name": "Teale",
+        "description": "Show HN: Distributed AI Inference",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://teale.com/",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Techambient",
@@ -23064,6 +23114,16 @@
         "discovered_at": "2026-06-03"
     },
     {
+        "name": "Homemade",
+        "description": "Show HN: Homemade, every branch gets its own cloud computer",
+        "category": "Cloud & Storage",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.homemade.dev/",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Hoplite",
         "description": "Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
         "category": "Cloud & Storage",
@@ -24051,6 +24111,16 @@
         "discovered_at": "2026-11-27"
     },
     {
+        "name": "Bloqz",
+        "description": "Show HN: Bloqz – Control your Mac apps and browser by voice (no API keys)",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bloqz.io",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Blueping",
         "description": "Show HN: Secure email infra for AI agents",
         "category": "Communication",
@@ -24219,6 +24289,16 @@
         "cors": "unknown",
         "url": "https://deadsimple.email/",
         "discovered_at": "2026-04-23"
+    },
+    {
+        "name": "Delivrie",
+        "description": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://delivrie.io/docs/mcp",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Developers",
@@ -58737,6 +58817,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Buildwithchorus",
+        "description": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://buildwithchorus.com/review",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "BuildZoom Scraper",
         "description": "Extract data from BuildZoom, a remodeling platform that aggregates information from building permits to contractors' licenses. Crawl properties and contractors based on location and scrape...",
         "category": "Development",
@@ -66438,6 +66528,16 @@
         "discovered_at": "2026-06-26"
     },
     {
+        "name": "Kuanyui",
+        "description": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kuanyui.github.io/qkiss/",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Labshelf",
         "description": "Show HN: LabShelf – Papers, executable notes, and manuscripts in VS Code",
         "category": "Development",
@@ -68616,6 +68716,16 @@
         "cors": "unknown",
         "url": "https://nopoint.app",
         "discovered_at": "2026-05-16"
+    },
+    {
+        "name": "Noricli",
+        "description": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://noricli.dev",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Normos",
@@ -87233,6 +87343,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Shelbyjenkins",
+        "description": "Holobase: a Rust k-v store for apps. Easy for humans, hard for AI to misuse",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://shelbyjenkins.github.io/holobase/",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Shoe City Scraper",
         "description": "Scrape Shoe City and extract data on footwear from shoecity.com. Our Shoe City API lets you crawl product information and pricing. The saved data can be downloaded as HTML, JSON, CSV, Excel, and XML.",
         "category": "E-Commerce",
@@ -94650,6 +94770,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Blog",
+        "description": "Three of the best: Post-quantum cryptography",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Cantonpay",
         "description": "Show HN: CantonPay – registration-free Stellar payment links",
         "category": "Finance",
@@ -96398,6 +96528,16 @@
         "cors": "unknown",
         "url": "https://citizenportal.ai/",
         "discovered_at": "2026-07-02"
+    },
+    {
+        "name": "Claimfeed",
+        "description": "Show HN: ClaimFeed – Your health insurance claims as a spreadsheet or API",
+        "category": "Government & Health",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://claimfeed.app/sample",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Claw",
@@ -98871,6 +99011,16 @@
         "cors": "unknown",
         "url": "https://linesofrelief.ink/",
         "discovered_at": "2026-10-29"
+    },
+    {
+        "name": "Livefly",
+        "description": "Show HN: Live Airport Traffic in 3D, in the browser",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://livefly.net/",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Manveerc",
@@ -105131,6 +105281,16 @@
         "cors": "unknown",
         "url": "https://aircad.com",
         "discovered_at": "2026-11-11"
+    },
+    {
+        "name": "Aircue",
+        "description": "Aircue: Open-Source Skydive on iPhone",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://aircue.dev/",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Airgallery",
@@ -116303,6 +116463,16 @@
         "discovered_at": "2026-09-18"
     },
     {
+        "name": "Mcpscore",
+        "description": "State of MCP 2026: What 82,282 public remote endpoints reveal",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mcpscore.dev/blog/state-of-mcp-2026",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Mcpx",
         "description": "A Solution to the MCP and REST API Problem",
         "category": "Other",
@@ -124083,6 +124253,16 @@
         "discovered_at": "2026-05-19"
     },
     {
+        "name": "Tessarum",
+        "description": "Show HN: Discover obscure public-domain paintings using CLIP embeddings",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tessarum.com/boards",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Tesserae",
         "description": "Show HN: Tesserae, self-hosted dashboards for e-ink panels",
         "category": "Other",
@@ -125493,6 +125673,16 @@
         "discovered_at": "2026-04-19"
     },
     {
+        "name": "Utilitar",
+        "description": "Show HN: Efimera – I wrote an OS to run Python",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://utilitar.io/efimera",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "Utkarshapoorva",
         "description": "Meta Just Killed Open-Source AI",
         "category": "Other",
@@ -125771,6 +125961,16 @@
         "cors": "unknown",
         "url": "https://www.vlmrun.com/gateway",
         "discovered_at": "2026-09-05"
+    },
+    {
+        "name": "Vnoc",
+        "description": "Show HN: V-NOC, a graph-based coding environment inspired by Smalltalk",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.vnoc.dev/",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Vocalspark",
@@ -127700,6 +127900,16 @@
         "cors": "unknown",
         "url": "https://makevideofromphoto.com/",
         "discovered_at": "2026-04-19"
+    },
+    {
+        "name": "Marcomezzavilla",
+        "description": "Show HN: Monsieur No No, an arcade game with no image or audio files",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://marcomezzavilla.itch.io/monsieur-no-no",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Mariuz",
@@ -136873,6 +137083,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Westparkpro",
+        "description": "I organized 5k free open-source GitHub tools by everyday task",
+        "category": "Productivity",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://westparkpro.tech",
+        "discovered_at": "2026-12-29"
+    },
+    {
         "name": "WG-Gesucht Property Details Scraper",
         "description": "Advanced Wg-gesucht.de property data scraper extracts comprehensive real estate listings automatically. Get property details, pricing, locations & descriptions in JSON format. Perfect for market...",
         "category": "Productivity",
@@ -139799,6 +140019,16 @@
         "cors": "unknown",
         "url": "https://exitpath-ruddy.vercel.app/",
         "discovered_at": "2026-11-19"
+    },
+    {
+        "name": "Feedprint",
+        "description": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://feedprint.app/login",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Firsto",
@@ -144619,6 +144849,16 @@
         "cors": "unknown",
         "url": "https://langwatch.ai/blog/introducing-langy-your-automated-ai-engineer",
         "discovered_at": "2026-07-23"
+    },
+    {
+        "name": "Lanzaudio",
+        "description": "Show HN: LanzAudio – Free AI-narrated history, classics and sleep stories",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://lanzaudio.app/library",
+        "discovered_at": "2026-12-29"
     },
     {
         "name": "Lawfaremedia",
