@@ -250,6 +250,16 @@
         "discovered_at": "2026-03-15"
     },
     {
+        "name": "Agent-trust-gateway",
+        "description": "Show HN: AegisAgent – Open-source firewall for AI agents (<5ms loop breaker)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agent-trust-gateway.onrender.com/",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Agentbadge",
         "description": "Show HN: AgentBadge – Agent Readiness Scoring for APIs (SEO for AI Agents)",
         "category": "AI & Machine Learning",
@@ -308,6 +318,16 @@
         "cors": "unknown",
         "url": "https://agentmemoryleaderboard.ai/leaderboard/academic/textual",
         "discovered_at": "2026-08-13"
+    },
+    {
+        "name": "Agentnativeregistry",
+        "description": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agentnativeregistry.com/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Agentpen",
@@ -1318,6 +1338,16 @@
         "cors": "unknown",
         "url": "https://app.station-house.net",
         "discovered_at": "2026-11-07"
+    },
+    {
+        "name": "App",
+        "description": "Show HN: An AI plays the wizard in Wizard of Oz UX prototyping",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://app.uxwoz.com/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Apply-tracker",
@@ -4197,6 +4227,16 @@
         "discovered_at": "2026-12-19"
     },
     {
+        "name": "Givemebackmydata",
+        "description": "Show HN: Give Me Back My Data (remove your info from AI training across sites)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://givemebackmydata.com/",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Gizmodo",
         "description": "As Meta Flounders, It Reportedly Plans to Open Source Its New AI Models",
         "category": "AI & Machine Learning",
@@ -4324,6 +4364,16 @@
         "cors": "unknown",
         "url": "https://greatai.dev/clinic",
         "discovered_at": "2026-11-21"
+    },
+    {
+        "name": "Gridcheck",
+        "description": "Show HN: GridCheck – Test AI models on power grid and circuit design tasks",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://gridcheck.ai/#try",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Grigio",
@@ -5192,6 +5242,16 @@
         "cors": "unknown",
         "url": "https://kagento.io",
         "discovered_at": "2026-03-28"
+    },
+    {
+        "name": "Kantiai",
+        "description": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kantiai.com/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Keenable",
@@ -7750,6 +7810,16 @@
         "cors": "unknown",
         "url": "https://publora.com",
         "discovered_at": "2026-06-11"
+    },
+    {
+        "name": "Pulseagent",
+        "description": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pulseagent.io/leaderboard",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Pulseos",
@@ -90211,6 +90281,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Wyun100",
+        "description": "Production Guardrails from Shipping AI Video Adapters to Open-Source Editors",
+        "category": "E-Commerce",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/6-production-guardrails-from-shipping-ai-video-adapters-to-open-source-editors/",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Xbox Reviews Scraper",
         "description": "Scrape user reviews from Xbox game store pages, including ratings, review text, helpful votes, and more. Ideal for sentiment analysis, market research, and tracking player feedback. Easy setup with...",
         "category": "E-Commerce",
@@ -91999,6 +92079,16 @@
         "cors": "unknown",
         "url": "https://www.trykeet.com/",
         "discovered_at": "2026-08-12"
+    },
+    {
+        "name": "Upskill",
+        "description": "Show HN: a tiny app to track your learning in CS",
+        "category": "Education",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://upskill.sh/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Whami",
@@ -94096,6 +94186,16 @@
         "discovered_at": "2026-07-12"
     },
     {
+        "name": "Play",
+        "description": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://play.gamingcouch.com",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Playdowntime",
         "description": "Show HN: My journey into game development with AI",
         "category": "Entertainment",
@@ -94365,6 +94465,16 @@
         "discovered_at": "2026-06-05"
     },
     {
+        "name": "Spillover",
+        "description": "Show HN: Spillover, an app for music source separation based on Stem Fission",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://spillover.igerman.cc/",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Spinorama",
         "description": "Show HN: A Wheel of Fortune game you can run in the browser",
         "category": "Entertainment",
@@ -94491,6 +94601,16 @@
         "cors": "unknown",
         "url": "https://throw-cards.org/",
         "discovered_at": "2026-05-22"
+    },
+    {
+        "name": "Tiltedpint",
+        "description": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tiltedpint.com/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Timelooptv",
@@ -94689,6 +94809,16 @@
         "cors": "unknown",
         "url": "https://aikstockdata.com/en/api",
         "discovered_at": "2026-09-09"
+    },
+    {
+        "name": "Alicjalab",
+        "description": "I Built a Crypto Backtester",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://alicjalab.com/en/indices/test-trading-strategy",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Alpha Vantage",
@@ -96041,6 +96171,16 @@
         "cors": "unknown",
         "url": "http://api2.bigoven.com/swagger/docs/partner",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Atewithme-demo",
+        "description": "Show HN: Atewithme – A food journal for what you ate, with whom, where and why",
+        "category": "Food & Drink",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://atewithme-demo.netlify.app/entries.html",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Bocalito",
@@ -99380,6 +99520,16 @@
         "discovered_at": "2026-05-18"
     },
     {
+        "name": "Song-map",
+        "description": "Show HN: Free practice tool with visual song maps and an instrument mixer",
+        "category": "Maps & Transport",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://song-map.com/",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Ssgoi",
         "description": "Show HN: Ssgoi – Native app-like page transitions for mobile web",
         "category": "Maps & Transport",
@@ -101094,6 +101244,16 @@
         "cors": "unknown",
         "url": "https://hooked.news/",
         "discovered_at": "2026-05-06"
+    },
+    {
+        "name": "Hq3",
+        "description": "Show HN: HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)",
+        "category": "News",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hq3.cc.cd/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Humpday",
@@ -111681,6 +111841,16 @@
         "cors": "unknown",
         "url": "https://flowfile.io/",
         "discovered_at": "2026-10-27"
+    },
+    {
+        "name": "Flowhdl",
+        "description": "Show HN: FlowHDL, open-source graph-based design for FPGAs and ASICs",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://flowhdl.org/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Fluidcad",
@@ -124653,6 +124823,16 @@
         "discovered_at": "2026-12-03"
     },
     {
+        "name": "Tik2text",
+        "description": "Show HN: Tik2Text – No-Signup TikTok/Douyin Transcription API, Remote MCP, Skill",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tik2text.com/developers",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Tikz",
         "description": "Show HN: TikZ Editor – WYSIWYG editor for figures in LaTeX",
         "category": "Other",
@@ -127970,6 +128150,16 @@
         "cors": "unknown",
         "url": "https://narcis.ai/tools",
         "discovered_at": "2026-08-01"
+    },
+    {
+        "name": "Navii",
+        "description": "Show HN: Navii – An open-source avatar API for users without profile photos",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://navii.dev/",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Neonglow",
@@ -139195,6 +139385,16 @@
         "discovered_at": "2026-08-04"
     },
     {
+        "name": "Infra",
+        "description": "Apache Software Foundation breached through its own public demo",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://infra.apache.org/blog/security-notice-2026.html",
+        "discovered_at": "2026-12-30"
+    },
+    {
         "name": "Ipinsights",
         "description": "Show HN: Ipinsights.io – Free IP threat intelligence with API",
         "category": "Security",
@@ -143028,6 +143228,16 @@
         "cors": "unknown",
         "url": "https://wordlegion.bonnaf.com/?lang=en&src=hn",
         "discovered_at": "2026-10-05"
+    },
+    {
+        "name": "Wordloom-app",
+        "description": "Show HN: Wordloom – Free web and SwiftUI English vocab app (28k words)",
+        "category": "Text & Language",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://wordloom-app.pages.dev/practice",
+        "discovered_at": "2026-12-30"
     },
     {
         "name": "Wordnamefire",
