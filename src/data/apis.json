@@ -7622,6 +7622,16 @@
         "discovered_at": "2026-11-03"
     },
     {
+        "name": "Prereasoner",
+        "description": "Show HN: Open-source, interpretable AI model for databases and spreadsheets",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://prereasoner.com/interpretable/",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Prevail",
         "description": "Prevail – open-source AI \"life OS\" (not for your job)",
         "category": "AI & Machine Learning",
@@ -8030,6 +8040,16 @@
         "cors": "unknown",
         "url": "https://rauno.ai",
         "discovered_at": "2026-05-15"
+    },
+    {
+        "name": "Realdetector",
+        "description": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://realdetector.ai/agents",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Rebecca-powell",
@@ -9190,6 +9210,16 @@
         "discovered_at": "2026-08-11"
     },
     {
+        "name": "Stoicmarcus",
+        "description": "A Blind Test for Your AI Assistant",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://stoicmarcus.substack.com/p/a-blind-test-for-your-ai-assistant",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Stokegate",
         "description": "Stoke – Kill switch for runaway AI agents (Rust, budget caps)",
         "category": "AI & Machine Learning",
@@ -9488,6 +9518,16 @@
         "cors": "unknown",
         "url": "https://tabularis.dev/",
         "discovered_at": "2026-06-26"
+    },
+    {
+        "name": "Tailoredchess",
+        "description": "Free personalized chess training platform with AI analysis",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tailoredchess.com/",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Tailortojob",
@@ -13886,6 +13926,16 @@
         "cors": "unknown",
         "url": "https://youtubereporting.googleapis.com/$discovery/rest?version=v1",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "Adashape",
+        "description": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.adashape.com",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Agentsaegis",
@@ -58207,6 +58257,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Banners",
+        "description": "Show HN: Gitreel embeddable GitHub Unwrapped style card",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.banners.sh/",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Barcode Generator",
         "description": "Generate high-quality barcode images for a list of values in popular formats like Code 128, EAN-13, UPC, and more. This actor takes an array of input values and a selected barcode type, then outputs a",
         "category": "Development",
@@ -93141,6 +93201,16 @@
         "discovered_at": "2026-12-21"
     },
     {
+        "name": "Bittorrented",
+        "description": "Show HN: Earn cash for seeding our AI music",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bittorrented.com/free-music/seed",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Blog",
         "description": "From one prompt to a playable game with a public URL",
         "category": "Entertainment",
@@ -94353,6 +94423,16 @@
         "cors": "unknown",
         "url": "https://ray-hosting.com/en-US",
         "discovered_at": "2026-06-15"
+    },
+    {
+        "name": "Retrotechcollector",
+        "description": "Show HN: A catalogue and marketplace for old computers, consoles and games",
+        "category": "Entertainment",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://retrotechcollector.app",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Rjam",
@@ -97802,6 +97882,16 @@
         "cors": "unknown",
         "url": "https://heyski.io/",
         "discovered_at": "2026-07-31"
+    },
+    {
+        "name": "Homesong",
+        "description": "Show HN: Homesong – Free private hi-res/FLAC/DSD music cloud for Apple devices",
+        "category": "IoT & Hardware",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://homesong.app/",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Hpcwire",
@@ -106833,6 +106923,16 @@
         "discovered_at": "2026-03-21"
     },
     {
+        "name": "Barebone",
+        "description": "Show HN: Barebone – Make apps on your phone, for your phone",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://barebone.dev",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Barndoor",
         "description": "Barndoor acquires Diaphora, creators of open-source workflow runtime Frags",
         "category": "Other",
@@ -106881,6 +106981,16 @@
         "cors": "unknown",
         "url": "https://baxel.art",
         "discovered_at": "2026-11-28"
+    },
+    {
+        "name": "Bbboxstudio-a01d8",
+        "description": "Show HN: BBBoxStudio – Free box dieline generator with real board thickness",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://bbboxstudio-a01d8.web.app",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Bbc",
@@ -111193,6 +111303,16 @@
         "discovered_at": "2026-06-12"
     },
     {
+        "name": "Eventmy",
+        "description": "Show HN: Personalized Event Discovery",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://eventmy.com/",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Eventsend",
         "description": "Show HN: EventSend – Event tracking and routing for solo founders and SaaS teams",
         "category": "Other",
@@ -114763,6 +114883,16 @@
         "discovered_at": "2026-08-16"
     },
     {
+        "name": "Joyap",
+        "description": "Show HN: Joy – Free Mac menu bar app that shows what fills your disk",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://joyap.netlify.app/",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Jsonexlab",
         "description": "Show HN: I built 7 B2B APIs and 5 MCP servers for compliance and trade",
         "category": "Other",
@@ -115343,6 +115473,16 @@
         "discovered_at": "2026-11-29"
     },
     {
+        "name": "Kylekukshtel",
+        "description": "Training-Free Weight Edits for Pixel-Grid Alignment in Krea 2",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://kylekukshtel.com/weight-space-programming-pixel-art-krea2-grid-alignment",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Kypaku",
         "description": "Show HN: A program for researching one-dimensional cellular automata",
         "category": "Other",
@@ -115431,6 +115571,16 @@
         "cors": "unknown",
         "url": "https://landscape.bairui.dev/",
         "discovered_at": "2026-06-13"
+    },
+    {
+        "name": "Lang-d",
+        "description": "Show HN: Offline Pure-JS HTML for Editable PPTX, Docx (OMML), XLSX and API Specs",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://lang-d.github.io/agentpulse-suite/",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Langevinai",
@@ -119243,6 +119393,16 @@
         "discovered_at": "2026-02-23"
     },
     {
+        "name": "Pawbar",
+        "description": "Show HN: Pawbar, a status bar made of kitty windows",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pawbar.codelif.in",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Payo",
         "description": "Show HN: A personal CRM for events, meetups, IRL",
         "category": "Other",
@@ -119981,6 +120141,16 @@
         "cors": "unknown",
         "url": "https://www.predictionhunt.com/api/docs",
         "discovered_at": "2026-04-06"
+    },
+    {
+        "name": "Predictionsfor",
+        "description": "Show HN: I collected 2027 predictions from 977 public posts",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://predictionsfor.com/2027/all",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Prefab",
@@ -121831,6 +122001,16 @@
         "cors": "unknown",
         "url": "https://sandbox-cli.vercel.app",
         "discovered_at": "2026-07-26"
+    },
+    {
+        "name": "Sandrodb",
+        "description": "Show HN: SandroDB my own toy relational database written in Rust",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sandrodb.thyago.dev",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Satteri",
@@ -123783,6 +123963,16 @@
         "discovered_at": "2026-04-09"
     },
     {
+        "name": "Strict",
+        "description": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Stripe",
         "description": "Selective Test Execution at Stripe: Fast CI for a 50M-Line Ruby Monorepo",
         "category": "Other",
@@ -123861,6 +124051,16 @@
         "cors": "unknown",
         "url": "https://submarius.com",
         "discovered_at": "2026-06-21"
+    },
+    {
+        "name": "Substate",
+        "description": "Show HN: Substate – Wake an agent whose edits overlap with others",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://substate.dev/",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Substrate",
@@ -124041,6 +124241,16 @@
         "cors": "unknown",
         "url": "https://support.google.com/gemini/answer/17004136?hl=en",
         "discovered_at": "2026-10-10"
+    },
+    {
+        "name": "Support",
+        "description": "Show HN: Firefox Reader View for clutter-free web pages",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Suprnova",
@@ -125383,6 +125593,16 @@
         "discovered_at": "2026-07-01"
     },
     {
+        "name": "Trykelvin",
+        "description": "Kelvin: Open-source editor for KiCad 10",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://trykelvin.app/",
+        "discovered_at": "2026-12-31"
+    },
+    {
         "name": "Trymystartup",
         "description": "Show HN: Reviews of your startup unlock when you write one for another founder",
         "category": "Other",
@@ -126051,6 +126271,16 @@
         "cors": "unknown",
         "url": "https://viablesystems.ai/writing/why-we-decided-to-open-source-relate",
         "discovered_at": "2026-10-19"
+    },
+    {
+        "name": "Viahorizon",
+        "description": "Show HN: A lakeside plot in Poland, rendered in the browser from open Lidar",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Vibeleaderboard",
@@ -128427,6 +128657,16 @@
         "cors": "unknown",
         "url": "https://quat.chat/",
         "discovered_at": "2026-09-04"
+    },
+    {
+        "name": "Reclaimthenet",
+        "description": "California outlaws free AI tools that won't tag your pictures",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Removelogofromphotos",
@@ -145878,6 +146118,16 @@
         "cors": "unknown",
         "url": "https://videotranscriber.ai/youtube-transcript-generator",
         "discovered_at": "2026-10-12"
+    },
+    {
+        "name": "Viewergap",
+        "description": "Show HN: ViewerGap – Mine YouTube comments into video ideas via Data API v3",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://viewergap.com",
+        "discovered_at": "2026-12-31"
     },
     {
         "name": "Vimeo",
