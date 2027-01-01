@@ -270,6 +270,16 @@
         "discovered_at": "2026-08-20"
     },
     {
+        "name": "Agenthire",
+        "description": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://agenthire.cc",
+        "discovered_at": "2027-01-01"
+    },
+    {
         "name": "Agenticweb",
         "description": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
         "category": "AI & Machine Learning",
@@ -2068,6 +2078,16 @@
         "cors": "unknown",
         "url": "https://www.businessinsider.com/anthropic-mythos-latest-ai-model-too-powerful-to-be-released-2026-4",
         "discovered_at": "2026-04-08"
+    },
+    {
+        "name": "Byok",
+        "description": "Show HN: BYOK Chat – Native macOS and iOS AI chat with your own API keys",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://byok.pro/",
+        "discovered_at": "2027-01-01"
     },
     {
         "name": "Bytesalt",
@@ -8040,6 +8060,16 @@
         "cors": "unknown",
         "url": "https://rauno.ai",
         "discovered_at": "2026-05-15"
+    },
+    {
+        "name": "Readbinarymind",
+        "description": "Binary Mind: What happens when superhuman AI becomes free or is fenced off first",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://readbinarymind.com/",
+        "discovered_at": "2027-01-01"
     },
     {
         "name": "Realdetector",
@@ -95108,6 +95138,16 @@
         "discovered_at": "2026-12-20"
     },
     {
+        "name": "Eulerpool",
+        "description": "Show HN: I Built Eulerpool Financial Data API",
+        "category": "Finance",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://eulerpool.com/financial-data-api",
+        "discovered_at": "2027-01-01"
+    },
+    {
         "name": "ExchangeRate-API",
         "description": "Free currency exchange rates updated daily",
         "category": "Finance",
@@ -117013,6 +117053,16 @@
         "discovered_at": "2026-07-30"
     },
     {
+        "name": "Metro-sim",
+        "description": "Show HN: Drive Pune's metro trains in the browser with Opus 5.6 and Three.js",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://metro-sim.unmesh.dev/",
+        "discovered_at": "2027-01-01"
+    },
+    {
         "name": "Micro",
         "description": "Show HN: Micro – apps without ads, algorithms or tracking",
         "category": "Other",
@@ -118181,6 +118231,16 @@
         "cors": "unknown",
         "url": "https://notifai.net/",
         "discovered_at": "2026-05-28"
+    },
+    {
+        "name": "Novag3",
+        "description": "Show HN: Genealogy MCP to search and retrieve 1.4B historical records",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://novag3.com/",
+        "discovered_at": "2027-01-01"
     },
     {
         "name": "Novc",
@@ -119671,6 +119731,16 @@
         "cors": "unknown",
         "url": "https://phulin.me/blog/simtower",
         "discovered_at": "2026-05-01"
+    },
+    {
+        "name": "Physionlabs",
+        "description": "Free 5k hosted training credits",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://physionlabs.ai/nexcloud/icml",
+        "discovered_at": "2027-01-01"
     },
     {
         "name": "Pi-gpui",
@@ -124853,6 +124923,16 @@
         "discovered_at": "2026-07-02"
     },
     {
+        "name": "Theramayana",
+        "description": "Show HN: An Interactive Ramayana Exploration",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://theramayana.app/",
+        "discovered_at": "2027-01-01"
+    },
+    {
         "name": "Thestandard",
         "description": "Thailand to charge $13 entry fee",
         "category": "Other",
@@ -126381,6 +126461,16 @@
         "cors": "unknown",
         "url": "https://www.vnoc.dev/",
         "discovered_at": "2026-12-29"
+    },
+    {
+        "name": "Vnymay",
+        "description": "Show HN: I built a local-first typesetting studio, Manicule",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://vnymay.github.io/Manicule/",
+        "discovered_at": "2027-01-01"
     },
     {
         "name": "Vocalspark",
@@ -140738,6 +140828,16 @@
         "cors": "unknown",
         "url": "https://orbeo.me",
         "discovered_at": "2026-12-03"
+    },
+    {
+        "name": "P2chat",
+        "description": "Show HN: I built my own perfect Discord replacement",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://p2chat.michaelwflaherty.com/",
+        "discovered_at": "2027-01-01"
     },
     {
         "name": "Photon",
