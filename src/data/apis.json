@@ -5794,6 +5794,16 @@
         "discovered_at": "2026-03-12"
     },
     {
+        "name": "Local",
+        "description": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
+        "category": "AI & Machine Learning",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.local.link",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Local-host",
         "description": "Show HN: Connecting Captions Local Private AI Interpreter",
         "category": "AI & Machine Learning",
@@ -14825,6 +14835,16 @@
         "discovered_at": "2026-08-14"
     },
     {
+        "name": "Tailr-oxzj",
+        "description": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
+        "category": "Animals",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tailr-oxzj.onrender.com/",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Taskandpurpose",
         "description": "Drones built to look like birds evaded detection at Air Force tech exercise",
         "category": "Animals",
@@ -16282,6 +16302,16 @@
         "discovered_at": "2026-11-07"
     },
     {
+        "name": "Tokencap",
+        "description": "Show HN: TokenCap – budget caps and cache for AI API costs",
+        "category": "Blockchain",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tokencap.omidahn.workers.dev/demo",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Tokendiet",
         "description": "Show HN: Free plugin that finds where your code overpays for LLM APIs",
         "category": "Blockchain",
@@ -17465,6 +17495,16 @@
         "cors": "unknown",
         "url": "https://wallofdecks.com",
         "discovered_at": "2026-12-14"
+    },
+    {
+        "name": "Whimsy",
+        "description": "Show HN: I typeset 27,000 books to make a new literature archive",
+        "category": "Books",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://whimsy.fm/archive",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Whisperbar",
@@ -25170,6 +25210,16 @@
         "discovered_at": "2026-10-07"
     },
     {
+        "name": "Pi-hole",
+        "description": "Calling all pioneers Help us test Pi-hole v7.0",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://pi-hole.net/blog/2027/01/01/calling-all-pioneers-help-us-test-pi-hole-v7-0/",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Pigeonfs",
         "description": "Show HN: Pigeon – email API for the mail your app sends",
         "category": "Communication",
@@ -25238,6 +25288,16 @@
         "cors": "unknown",
         "url": "https://promptmatics.vercel.app/",
         "discovered_at": "2026-09-04"
+    },
+    {
+        "name": "Prontaro",
+        "description": "Show HN: Prontaro – dedicated static IPv4 for outbound calls and inbound tunnels",
+        "category": "Communication",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://prontaro.com/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Public",
@@ -65229,6 +65289,16 @@
         "https": true,
         "cors": "yes",
         "url": "https://httpbin.org/"
+    },
+    {
+        "name": "Hub",
+        "description": "Capisce: Review Rust code as Python or TS",
+        "category": "Development",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hub.capisce.software/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Hugging Face Model Scraper",
@@ -106333,6 +106403,16 @@
         "discovered_at": "2026-10-30"
     },
     {
+        "name": "Appicongenerator",
+        "description": "Show HN: AppIconGenerator – free in-browser app icon and logo generator",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://appicongenerator.org",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Apple",
         "description": "AirPods 5",
         "category": "Other",
@@ -108603,6 +108683,16 @@
         "discovered_at": "2026-06-11"
     },
     {
+        "name": "Chronicle",
+        "description": "Chronicle is an open-source, local-first memex",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.chronicle.app/",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Ciphero",
         "description": "Show HN: Cassandra – free tool to check if you got affected by the Cursor hack",
         "category": "Other",
@@ -109481,6 +109571,16 @@
         "cors": "unknown",
         "url": "https://ctaio.dev/en/jobs/",
         "discovered_at": "2026-08-04"
+    },
+    {
+        "name": "Ctrlshift3",
+        "description": "Show HN: Ctrl+Shift+3 – Text only, no vanity metrics community with CLI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://ctrlshift3.com/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Cubbycad",
@@ -111361,6 +111461,16 @@
         "cors": "unknown",
         "url": "https://eventsend.io/",
         "discovered_at": "2026-09-30"
+    },
+    {
+        "name": "Evoluteur",
+        "description": "Small, free web apps in the mystic arts",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://evoluteur.github.io/esoterica.html",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Exactonce",
@@ -116863,6 +116973,16 @@
         "discovered_at": "2026-06-26"
     },
     {
+        "name": "Mectors",
+        "description": "An AI-native business stack with Rust, WASM and deterministic workflows",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Medium",
         "description": "I Built a Public REST API from Scratch on Supabase Edge Functions",
         "category": "Other",
@@ -117061,6 +117181,16 @@
         "cors": "unknown",
         "url": "https://metro-sim.unmesh.dev/",
         "discovered_at": "2027-01-01"
+    },
+    {
+        "name": "Michaeltesch",
+        "description": "Show HN: I made an improved octave clone using OSS projects for TDD",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://michaeltesch.com/blog/eigenkleid/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Micro",
@@ -117431,6 +117561,16 @@
         "cors": "unknown",
         "url": "https://monghoul.com/",
         "discovered_at": "2026-05-14"
+    },
+    {
+        "name": "Monicahq",
+        "description": "Open source should be more open in the age of AI",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Monity",
@@ -121191,6 +121331,16 @@
         "cors": "unknown",
         "url": "https://www.reco.ai/blog/salesforce-experience-site-pentest-apex-predator",
         "discovered_at": "2026-05-06"
+    },
+    {
+        "name": "Recuity",
+        "description": "Show HN: Build a live job index from company career websites",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://recuity.ai/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Redact API",
@@ -125083,6 +125233,16 @@
         "discovered_at": "2026-04-25"
     },
     {
+        "name": "Tico",
+        "description": "Show HN: Tico – Run Autonomous Companies",
+        "category": "Other",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://tico.dev/",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Ticticboom",
         "description": "Show HN: I had no idea I twirled my hair 25 times an hour until my Mac told me",
         "category": "Other",
@@ -127891,6 +128051,16 @@
         "cors": "unknown",
         "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/TransferService-v3.json",
         "discovered_at": "2026-02-23"
+    },
+    {
+        "name": "5chan",
+        "description": "5chan – Decentralized, open source imageboard",
+        "category": "Photography",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://5chan.app/#/faq",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Ai",
@@ -138632,6 +138802,16 @@
         "discovered_at": "2026-08-13"
     },
     {
+        "name": "Livescience",
+        "description": "China completes first piloted test of all-electric passenger plane",
+        "category": "Science",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://www.livescience.com/technology/engineering/china-completes-first-piloted-test-of-all-electric-passenger-plane",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Luma",
         "description": "Show HN: Luma – A New Workspace for Frida",
         "category": "Science",
@@ -140014,6 +140194,16 @@
         "discovered_at": "2026-10-04"
     },
     {
+        "name": "Sneakcode",
+        "description": "Best way to practice for CyberSecurity Interviews",
+        "category": "Security",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://sneakcode.dev",
+        "discovered_at": "2027-01-02"
+    },
+    {
         "name": "Stellastra",
         "description": "Stellastra makes it easy to get reviews for your cybersecurity solution in real-time with its platform-agnostic REST API.",
         "category": "Security",
@@ -140649,6 +140839,16 @@
         "cors": "unknown",
         "url": "https://hackmyip.com/sheets/how-i-made-my-site-recommendable-by-chatgpt",
         "discovered_at": "2026-05-28"
+    },
+    {
+        "name": "Hellomargin",
+        "description": "Show HN: Margin, a Telegram Assistant",
+        "category": "Social",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://hellomargin.app",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Hustlerbingo",
@@ -144741,6 +144941,16 @@
         "cors": "unknown",
         "url": "https://www.aivideototext.org/",
         "discovered_at": "2026-11-17"
+    },
+    {
+        "name": "Alternativeto",
+        "description": "Show HN: Mako – Self-hosted media server written in Rust",
+        "category": "Video & Media",
+        "auth": "apiKey",
+        "https": true,
+        "cors": "unknown",
+        "url": "https://alternativeto.net/software/mako-media-server/about/",
+        "discovered_at": "2027-01-02"
     },
     {
         "name": "Anthillnet",
